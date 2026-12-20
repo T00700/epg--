@@ -3,69 +3,6 @@
   <channel id="東森亞洲衛視台">
     <display-name>東森亞洲衛視台</display-name>
   </channel>
-  <programme start="20261219060000 +0800" stop="20261219070000 +0800" channel="東森亞洲衛視台">
-    <title>台灣啟示錄</title>
-  </programme>
-  <programme start="20261219070000 +0800" stop="20261219080000 +0800" channel="東森亞洲衛視台">
-    <title>全民星攻略</title>
-  </programme>
-  <programme start="20261219080000 +0800" stop="20261219090000 +0800" channel="東森亞洲衛視台">
-    <title>超級總動員第十七季</title>
-  </programme>
-  <programme start="20261219090000 +0800" stop="20261219100000 +0800" channel="東森亞洲衛視台">
-    <title>夢想街57號-預約你的夢想</title>
-  </programme>
-  <programme start="20261219100000 +0800" stop="20261219110000 +0800" channel="東森亞洲衛視台">
-    <title>小姐不熙娣</title>
-  </programme>
-  <programme start="20261219110000 +0800" stop="20261219120000 +0800" channel="東森亞洲衛視台">
-    <title>兩岸大視野</title>
-  </programme>
-  <programme start="20261219120000 +0800" stop="20261219130000 +0800" channel="東森亞洲衛視台">
-    <title>超級總動員 YOYO寶貝萬花筒</title>
-  </programme>
-  <programme start="20261219130000 +0800" stop="20261219140000 +0800" channel="東森亞洲衛視台">
-    <title>哈囉 你有事嗎</title>
-  </programme>
-  <programme start="20261219140000 +0800" stop="20261219150000 +0800" channel="東森亞洲衛視台">
-    <title>醫師好辣</title>
-  </programme>
-  <programme start="20261219150000 +0800" stop="20261219160000 +0800" channel="東森亞洲衛視台">
-    <title>全民星攻略</title>
-  </programme>
-  <programme start="20261219160000 +0800" stop="20261219180000 +0800" channel="東森亞洲衛視台">
-    <title>請問今晚住誰家</title>
-  </programme>
-  <programme start="20261219180000 +0800" stop="20261219190000 +0800" channel="東森亞洲衛視台">
-    <title>兩岸大視野</title>
-  </programme>
-  <programme start="20261219190000 +0800" stop="20261219200000 +0800" channel="東森亞洲衛視台">
-    <title>哈囉 你有事嗎</title>
-  </programme>
-  <programme start="20261219200000 +0800" stop="20261219220000 +0800" channel="東森亞洲衛視台">
-    <title>Hidden Trip2</title>
-  </programme>
-  <programme start="20261219220000 +0800" stop="20261219230000 +0800" channel="東森亞洲衛視台">
-    <title>台灣啟示錄</title>
-  </programme>
-  <programme start="20261219230000 +0800" stop="20261220000000 +0800" channel="東森亞洲衛視台">
-    <title>一起打卡吧!</title>
-  </programme>
-  <programme start="20261220000000 +0800" stop="20261220010000 +0800" channel="東森亞洲衛視台">
-    <title>醫師好辣</title>
-  </programme>
-  <programme start="20261220010000 +0800" stop="20261220020000 +0800" channel="東森亞洲衛視台">
-    <title>樂活好正點</title>
-  </programme>
-  <programme start="20261220020000 +0800" stop="20261220040000 +0800" channel="東森亞洲衛視台">
-    <title>效廉出發吧</title>
-  </programme>
-  <programme start="20261220040000 +0800" stop="20261220050000 +0800" channel="東森亞洲衛視台">
-    <title>Hidden Trip2</title>
-  </programme>
-  <programme start="20261220050000 +0800" stop="20261220060000 +0800" channel="東森亞洲衛視台">
-    <title>進擊的台灣</title>
-  </programme>
   <programme start="20261220060000 +0800" stop="20261220070000 +0800" channel="東森亞洲衛視台">
     <title>夢想街57號-預約你的夢想</title>
   </programme>
@@ -340,6 +277,78 @@
     <title>夢想街57號-預約你的夢想</title>
   </programme>
   <programme start="20261224050000 +0800" stop="20261224060000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261224060000 +0800" stop="20261224070000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261224070000 +0800" stop="20261224080000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261224080000 +0800" stop="20261224090000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261224090000 +0800" stop="20261224100000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261224100000 +0800" stop="20261224110000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261224110000 +0800" stop="20261224120000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261224120000 +0800" stop="20261224130000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261224130000 +0800" stop="20261224140000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261224140000 +0800" stop="20261224150000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261224150000 +0800" stop="20261224160000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261224160000 +0800" stop="20261224170000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261224170000 +0800" stop="20261224180000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261224180000 +0800" stop="20261224190000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="東森亞洲衛視台">
+    <title>全民星攻略</title>
+  </programme>
+  <programme start="20261224200000 +0800" stop="20261224210000 +0800" channel="東森亞洲衛視台">
+    <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
+  </programme>
+  <programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261224220000 +0800" stop="20261224230000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261224230000 +0800" stop="20261225000000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261225000000 +0800" stop="20261225010000 +0800" channel="東森亞洲衛視台">
+    <title>2分之一強</title>
+  </programme>
+  <programme start="20261225010000 +0800" stop="20261225020000 +0800" channel="東森亞洲衛視台">
+    <title>醫師好辣</title>
+  </programme>
+  <programme start="20261225020000 +0800" stop="20261225030000 +0800" channel="東森亞洲衛視台">
+    <title>效廉出發吧！今天去哪玩</title>
+  </programme>
+  <programme start="20261225030000 +0800" stop="20261225040000 +0800" channel="東森亞洲衛視台">
+    <title>小姐不熙娣</title>
+  </programme>
+  <programme start="20261225040000 +0800" stop="20261225050000 +0800" channel="東森亞洲衛視台">
+    <title>夢想街57號-預約你的夢想</title>
+  </programme>
+  <programme start="20261225050000 +0800" stop="20261225060000 +0800" channel="東森亞洲衛視台">
     <title>花甲少年趣旅行 吃喝玩樂全攻略</title>
   </programme>
 </tv>

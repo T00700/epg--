@@ -6,1628 +6,216 @@
   <channel id="东方财经">
     <display-name lang="zh">东方财经</display-name>
   </channel>
-  <programme start="20261214060000 +0800" stop="20261214063000 +0800" channel="第一财经">
+  <programme start="20261221060000 +0800" stop="20261221063000 +0800" channel="第一财经">
     <title lang="zh">两说</title>
     <desc lang="zh">两说</desc>
   </programme>
-  <programme start="20261214063000 +0800" stop="20261214070000 +0800" channel="第一财经">
+  <programme start="20261221063000 +0800" stop="20261221070000 +0800" channel="第一财经">
     <title lang="zh">投资有看头</title>
     <desc lang="zh">投资有看头</desc>
   </programme>
-  <programme start="20261214070000 +0800" stop="20261214080000 +0800" channel="第一财经">
+  <programme start="20261221070000 +0800" stop="20261221080000 +0800" channel="第一财经">
     <title lang="zh">公司与行业(重播)</title>
     <desc lang="zh">公司与行业(重播)</desc>
   </programme>
-  <programme start="20261214080000 +0800" stop="20261214090000 +0800" channel="第一财经">
+  <programme start="20261221080000 +0800" stop="20261221090000 +0800" channel="第一财经">
     <title lang="zh">今日股市(重播)</title>
     <desc lang="zh">今日股市(重播)</desc>
   </programme>
-  <programme start="20261214090000 +0800" stop="20261214120000 +0800" channel="第一财经">
+  <programme start="20261221090000 +0800" stop="20261221120000 +0800" channel="第一财经">
     <title lang="zh">市场零距离</title>
     <desc lang="zh">市场零距离</desc>
   </programme>
-  <programme start="20261214120000 +0800" stop="20261214123000 +0800" channel="第一财经">
+  <programme start="20261221120000 +0800" stop="20261221123000 +0800" channel="第一财经">
     <title lang="zh">对话引领区</title>
     <desc lang="zh">对话引领区</desc>
   </programme>
-  <programme start="20261214123000 +0800" stop="20261214130000 +0800" channel="第一财经">
+  <programme start="20261221123000 +0800" stop="20261221130000 +0800" channel="第一财经">
     <title lang="zh">出海：从虹桥出发</title>
     <desc lang="zh">出海：从虹桥出发</desc>
   </programme>
-  <programme start="20261214130000 +0800" stop="20261214160500 +0800" channel="第一财经">
+  <programme start="20261221130000 +0800" stop="20261221160500 +0800" channel="第一财经">
     <title lang="zh">市场零距离</title>
     <desc lang="zh">市场零距离</desc>
   </programme>
-  <programme start="20261214160500 +0800" stop="20261214163500 +0800" channel="第一财经">
+  <programme start="20261221160500 +0800" stop="20261221164000 +0800" channel="第一财经">
     <title lang="zh">投资有看头</title>
     <desc lang="zh">投资有看头</desc>
   </programme>
-  <programme start="20261214163500 +0800" stop="20261214171000 +0800" channel="第一财经">
+  <programme start="20261221164000 +0800" stop="20261221172000 +0800" channel="第一财经">
     <title lang="zh">陆家嘴金融沙龙</title>
     <desc lang="zh">陆家嘴金融沙龙</desc>
   </programme>
-  <programme start="20261214171000 +0800" stop="20261214180000 +0800" channel="第一财经">
-    <title lang="zh">财经视频集萃</title>
-    <desc lang="zh">财经视频集萃</desc>
-  </programme>
-  <programme start="20261214180000 +0800" stop="20261214190000 +0800" channel="第一财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261214190000 +0800" stop="20261214200000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业</title>
-    <desc lang="zh">公司与行业</desc>
-  </programme>
-  <programme start="20261214200000 +0800" stop="20261214210000 +0800" channel="第一财经">
-    <title lang="zh">谈股论金</title>
-    <desc lang="zh">谈股论金</desc>
-  </programme>
-  <programme start="20261214210000 +0800" stop="20261214214200 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261214214200 +0800" stop="20261214220300 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261214220300 +0800" stop="20261214223000 +0800" channel="第一财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261214223000 +0800" stop="20261214233000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261214233000 +0800" stop="20261215000000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261215000000 +0800" stop="20261215004000 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线(重播)</title>
-    <desc lang="zh">财经夜行线(重播)</desc>
-  </programme>
-  <programme start="20261215004000 +0800" stop="20261215010000 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261215010000 +0800" stop="20261215015600 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261215060000 +0800" stop="20261215063000 +0800" channel="第一财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261215063000 +0800" stop="20261215070000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261215070000 +0800" stop="20261215080000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261215080000 +0800" stop="20261215090000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261215090000 +0800" stop="20261215120500 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261215120500 +0800" stop="20261215123000 +0800" channel="第一财经">
-    <title lang="zh">“十五五”规划下的券商使命</title>
-    <desc lang="zh">“十五五”规划下的券商使命</desc>
-  </programme>
-  <programme start="20261215123000 +0800" stop="20261215130000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261215130000 +0800" stop="20261215160500 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261215160500 +0800" stop="20261215163500 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261215163500 +0800" stop="20261215172500 +0800" channel="第一财经">
-    <title lang="zh">价值投研社</title>
-    <desc lang="zh">价值投研社</desc>
-  </programme>
-  <programme start="20261215172500 +0800" stop="20261215174000 +0800" channel="第一财经">
-    <title lang="zh">顶级投资人</title>
-    <desc lang="zh">顶级投资人</desc>
-  </programme>
-  <programme start="20261215174000 +0800" stop="20261215180000 +0800" channel="第一财经">
-    <title lang="zh">“十五五”规划下的券商使命</title>
-    <desc lang="zh">“十五五”规划下的券商使命</desc>
-  </programme>
-  <programme start="20261215180000 +0800" stop="20261215190000 +0800" channel="第一财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215200000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业</title>
-    <desc lang="zh">公司与行业</desc>
-  </programme>
-  <programme start="20261215200000 +0800" stop="20261215210000 +0800" channel="第一财经">
-    <title lang="zh">谈股论金</title>
-    <desc lang="zh">谈股论金</desc>
-  </programme>
-  <programme start="20261215210000 +0800" stop="20261215214100 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261215214100 +0800" stop="20261215220500 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261215220500 +0800" stop="20261215223000 +0800" channel="第一财经">
-    <title lang="zh">财经视频集萃</title>
-    <desc lang="zh">财经视频集萃</desc>
-  </programme>
-  <programme start="20261215223000 +0800" stop="20261215233000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261215233000 +0800" stop="20261216000000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261216000000 +0800" stop="20261216004500 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线(重播)</title>
-    <desc lang="zh">财经夜行线(重播)</desc>
-  </programme>
-  <programme start="20261216004500 +0800" stop="20261216011500 +0800" channel="第一财经">
-    <title lang="zh">价值投研社</title>
-    <desc lang="zh">价值投研社</desc>
-  </programme>
-  <programme start="20261216011500 +0800" stop="20261216014000 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261216014000 +0800" stop="20261216023600 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261216060000 +0800" stop="20261216063000 +0800" channel="第一财经">
-    <title lang="zh">顶级投资人</title>
-    <desc lang="zh">顶级投资人</desc>
-  </programme>
-  <programme start="20261216063000 +0800" stop="20261216070000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261216070000 +0800" stop="20261216080000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261216080000 +0800" stop="20261216090000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261216090000 +0800" stop="20261216120500 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261216120500 +0800" stop="20261216123000 +0800" channel="第一财经">
-    <title lang="zh">“十五五”规划下的券商使命</title>
-    <desc lang="zh">“十五五”规划下的券商使命</desc>
-  </programme>
-  <programme start="20261216123000 +0800" stop="20261216130000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261216130000 +0800" stop="20261216160500 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261216160500 +0800" stop="20261216163500 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261216163500 +0800" stop="20261216165000 +0800" channel="第一财经">
-    <title lang="zh">机构年度策略荟</title>
-    <desc lang="zh">机构年度策略荟</desc>
-  </programme>
-  <programme start="20261216165000 +0800" stop="20261216171000 +0800" channel="第一财经">
-    <title lang="zh">总部面对面</title>
-    <desc lang="zh">总部面对面</desc>
-  </programme>
-  <programme start="20261216171000 +0800" stop="20261216174000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261216174000 +0800" stop="20261216180000 +0800" channel="第一财经">
-    <title lang="zh">“十五五”规划下的券商使命</title>
-    <desc lang="zh">“十五五”规划下的券商使命</desc>
-  </programme>
-  <programme start="20261216180000 +0800" stop="20261216190000 +0800" channel="第一财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261216190000 +0800" stop="20261216200000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业</title>
-    <desc lang="zh">公司与行业</desc>
-  </programme>
-  <programme start="20261216200000 +0800" stop="20261216210000 +0800" channel="第一财经">
-    <title lang="zh">谈股论金</title>
-    <desc lang="zh">谈股论金</desc>
-  </programme>
-  <programme start="20261216210000 +0800" stop="20261216214100 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261216214100 +0800" stop="20261216220400 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261216220400 +0800" stop="20261216223000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261216223000 +0800" stop="20261216233000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261216233000 +0800" stop="20261217000000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217004000 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线(重播)</title>
-    <desc lang="zh">财经夜行线(重播)</desc>
-  </programme>
-  <programme start="20261217004000 +0800" stop="20261217011500 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261217011500 +0800" stop="20261217014000 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261217014000 +0800" stop="20261217024100 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261217060000 +0800" stop="20261217063000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261217063000 +0800" stop="20261217070000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261217070000 +0800" stop="20261217080000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261217080000 +0800" stop="20261217090000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261217090000 +0800" stop="20261217120000 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261217120000 +0800" stop="20261217122500 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261217122500 +0800" stop="20261217130000 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261217130000 +0800" stop="20261217160500 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261217160500 +0800" stop="20261217163500 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261217163500 +0800" stop="20261217170500 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261217170500 +0800" stop="20261217173500 +0800" channel="第一财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261217173500 +0800" stop="20261217180000 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261217180000 +0800" stop="20261217190000 +0800" channel="第一财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261217190000 +0800" stop="20261217200000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业</title>
-    <desc lang="zh">公司与行业</desc>
-  </programme>
-  <programme start="20261217200000 +0800" stop="20261217210000 +0800" channel="第一财经">
-    <title lang="zh">谈股论金</title>
-    <desc lang="zh">谈股论金</desc>
-  </programme>
-  <programme start="20261217210000 +0800" stop="20261217214100 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261217214100 +0800" stop="20261217221000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261217221000 +0800" stop="20261217223000 +0800" channel="第一财经">
-    <title lang="zh">顶级投资人</title>
-    <desc lang="zh">顶级投资人</desc>
-  </programme>
-  <programme start="20261217223000 +0800" stop="20261217233000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261218000000 +0800" stop="20261218004500 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线(重播)</title>
-    <desc lang="zh">财经夜行线(重播)</desc>
-  </programme>
-  <programme start="20261218004500 +0800" stop="20261218011500 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261218011500 +0800" stop="20261218014000 +0800" channel="第一财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261218014000 +0800" stop="20261218024100 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261218060000 +0800" stop="20261218063000 +0800" channel="第一财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261218063000 +0800" stop="20261218070000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261218070000 +0800" stop="20261218080000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261218080000 +0800" stop="20261218090000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261218090000 +0800" stop="20261218120000 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261218120000 +0800" stop="20261218123500 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261218123500 +0800" stop="20261218130000 +0800" channel="第一财经">
-    <title lang="zh">财经视频集萃</title>
-    <desc lang="zh">财经视频集萃</desc>
-  </programme>
-  <programme start="20261218130000 +0800" stop="20261218160500 +0800" channel="第一财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261218160500 +0800" stop="20261218163500 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261218163500 +0800" stop="20261218171000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261218171000 +0800" stop="20261218180000 +0800" channel="第一财经">
-    <title lang="zh">价值投研社</title>
-    <desc lang="zh">价值投研社</desc>
-  </programme>
-  <programme start="20261218180000 +0800" stop="20261218190000 +0800" channel="第一财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261218190000 +0800" stop="20261218200000 +0800" channel="第一财经">
-    <title lang="zh">公司与行业</title>
-    <desc lang="zh">公司与行业</desc>
-  </programme>
-  <programme start="20261218200000 +0800" stop="20261218210000 +0800" channel="第一财经">
-    <title lang="zh">谈股论金</title>
-    <desc lang="zh">谈股论金</desc>
-  </programme>
-  <programme start="20261218210000 +0800" stop="20261218214100 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261218214100 +0800" stop="20261218223000 +0800" channel="第一财经">
-    <title lang="zh">财经视频集萃</title>
-    <desc lang="zh">财经视频集萃</desc>
-  </programme>
-  <programme start="20261218223000 +0800" stop="20261218233000 +0800" channel="第一财经">
-    <title lang="zh">今日股市(重播)</title>
-    <desc lang="zh">今日股市(重播)</desc>
-  </programme>
-  <programme start="20261218233000 +0800" stop="20261219000000 +0800" channel="第一财经">
-    <title lang="zh">投资有看头</title>
-    <desc lang="zh">投资有看头</desc>
-  </programme>
-  <programme start="20261219000000 +0800" stop="20261219004000 +0800" channel="第一财经">
-    <title lang="zh">财经夜行线(重播)</title>
-    <desc lang="zh">财经夜行线(重播)</desc>
-  </programme>
-  <programme start="20261219004000 +0800" stop="20261219011500 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261219011500 +0800" stop="20261219014500 +0800" channel="第一财经">
-    <title lang="zh">财经视频集萃</title>
-    <desc lang="zh">财经视频集萃</desc>
-  </programme>
-  <programme start="20261219014500 +0800" stop="20261219024100 +0800" channel="第一财经">
-    <title lang="zh">公司与行业(重播)</title>
-    <desc lang="zh">公司与行业(重播)</desc>
-  </programme>
-  <programme start="20261219060000 +0800" stop="20261219064000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261219064000 +0800" stop="20261219070000 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261219070000 +0800" stop="20261219073000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261219073000 +0800" stop="20261219080000 +0800" channel="第一财经">
-    <title lang="zh">2026全球数商大会</title>
-    <desc lang="zh">2026全球数商大会</desc>
-  </programme>
-  <programme start="20261219080000 +0800" stop="20261219083000 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261219083000 +0800" stop="20261219092000 +0800" channel="第一财经">
-    <title lang="zh">价值投研社</title>
-    <desc lang="zh">价值投研社</desc>
-  </programme>
-  <programme start="20261219092000 +0800" stop="20261219100000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261219100000 +0800" stop="20261219103000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261219103000 +0800" stop="20261219105000 +0800" channel="第一财经">
-    <title lang="zh">总部面对面</title>
-    <desc lang="zh">总部面对面</desc>
-  </programme>
-  <programme start="20261219105000 +0800" stop="20261219112000 +0800" channel="第一财经">
-    <title lang="zh">驭势2027：机构年度策略荟</title>
-    <desc lang="zh">驭势2027：机构年度策略荟</desc>
-  </programme>
-  <programme start="20261219112000 +0800" stop="20261219120000 +0800" channel="第一财经">
-    <title lang="zh">“十五五”规划下的券商使命</title>
-    <desc lang="zh">“十五五”规划下的券商使命</desc>
-  </programme>
-  <programme start="20261219120000 +0800" stop="20261219123500 +0800" channel="第一财经">
+  <programme start="20261221172000 +0800" stop="20261221180000 +0800" channel="第一财经">
     <title lang="zh">未来商业秀</title>
     <desc lang="zh">未来商业秀</desc>
   </programme>
-  <programme start="20261219123500 +0800" stop="20261219125000 +0800" channel="第一财经">
-    <title lang="zh">顶级投资人</title>
-    <desc lang="zh">顶级投资人</desc>
+  <programme start="20261221180000 +0800" stop="20261221190000 +0800" channel="第一财经">
+    <title lang="zh">今日股市</title>
+    <desc lang="zh">今日股市</desc>
   </programme>
-  <programme start="20261219125000 +0800" stop="20261219132000 +0800" channel="第一财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
+  <programme start="20261221190000 +0800" stop="20261221200000 +0800" channel="第一财经">
+    <title lang="zh">公司与行业</title>
+    <desc lang="zh">公司与行业</desc>
   </programme>
-  <programme start="20261219132000 +0800" stop="20261219140000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
+  <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="第一财经">
+    <title lang="zh">谈股论金</title>
+    <desc lang="zh">谈股论金</desc>
   </programme>
-  <programme start="20261219140000 +0800" stop="20261219143000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
+  <programme start="20261221210000 +0800" stop="20261221214200 +0800" channel="第一财经">
+    <title lang="zh">财经夜行线</title>
+    <desc lang="zh">财经夜行线</desc>
   </programme>
-  <programme start="20261219143000 +0800" stop="20261219144500 +0800" channel="第一财经">
-    <title lang="zh">机构年度策略荟</title>
-    <desc lang="zh">机构年度策略荟</desc>
-  </programme>
-  <programme start="20261219144500 +0800" stop="20261219153000 +0800" channel="第一财经">
-    <title lang="zh">价值投研社</title>
-    <desc lang="zh">价值投研社</desc>
-  </programme>
-  <programme start="20261219153000 +0800" stop="20261219160500 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261219160500 +0800" stop="20261219165000 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261219165000 +0800" stop="20261219172000 +0800" channel="第一财经">
-    <title lang="zh">驭势2027：机构年度策略荟</title>
-    <desc lang="zh">驭势2027：机构年度策略荟</desc>
-  </programme>
-  <programme start="20261219172000 +0800" stop="20261219174500 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261219174500 +0800" stop="20261219180000 +0800" channel="第一财经">
-    <title lang="zh">第一声音</title>
-    <desc lang="zh">第一声音</desc>
-  </programme>
-  <programme start="20261219180000 +0800" stop="20261219185500 +0800" channel="第一财经">
-    <title lang="zh">第六交易日</title>
-    <desc lang="zh">第六交易日</desc>
-  </programme>
-  <programme start="20261219185500 +0800" stop="20261219192500 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261219192500 +0800" stop="20261219200000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261219200000 +0800" stop="20261219204000 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261219204000 +0800" stop="20261219210000 +0800" channel="第一财经">
-    <title lang="zh">总部面对面</title>
-    <desc lang="zh">总部面对面</desc>
-  </programme>
-  <programme start="20261219210000 +0800" stop="20261219214000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261219214000 +0800" stop="20261219220000 +0800" channel="第一财经">
-    <title lang="zh">首席策略荟</title>
-    <desc lang="zh">首席策略荟</desc>
-  </programme>
-  <programme start="20261219220000 +0800" stop="20261219222900 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261219222900 +0800" stop="20261219230000 +0800" channel="第一财经">
-    <title lang="zh">未来商业秀</title>
-    <desc lang="zh">未来商业秀</desc>
-  </programme>
-  <programme start="20261219230000 +0800" stop="20261219233000 +0800" channel="第一财经">
-    <title lang="zh">中国经济论坛</title>
-    <desc lang="zh">中国经济论坛</desc>
-  </programme>
-  <programme start="20261219233000 +0800" stop="20261220000000 +0800" channel="第一财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261220000000 +0800" stop="20261220005000 +0800" channel="第一财经">
-    <title lang="zh">价值投研社</title>
-    <desc lang="zh">价值投研社</desc>
-  </programme>
-  <programme start="20261220005000 +0800" stop="20261220011500 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261220011500 +0800" stop="20261220014000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261220014000 +0800" stop="20261220023000 +0800" channel="第一财经">
-    <title lang="zh">第六交易日</title>
-    <desc lang="zh">第六交易日</desc>
-  </programme>
-  <programme start="20261220060000 +0800" stop="20261220064500 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261220064500 +0800" stop="20261220070000 +0800" channel="第一财经">
+  <programme start="20261221214200 +0800" stop="20261221220300 +0800" channel="第一财经">
     <title lang="zh">“十五五”规划下的券商使命</title>
     <desc lang="zh">“十五五”规划下的券商使命</desc>
   </programme>
-  <programme start="20261220070000 +0800" stop="20261220073000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
+  <programme start="20261221220300 +0800" stop="20261221223000 +0800" channel="第一财经">
+    <title lang="zh">对话引领区</title>
+    <desc lang="zh">对话引领区</desc>
   </programme>
-  <programme start="20261220073000 +0800" stop="20261220081500 +0800" channel="第一财经">
-    <title lang="zh">2026全球数商大会</title>
-    <desc lang="zh">2026全球数商大会</desc>
+  <programme start="20261221223000 +0800" stop="20261221233000 +0800" channel="第一财经">
+    <title lang="zh">今日股市(重播)</title>
+    <desc lang="zh">今日股市(重播)</desc>
   </programme>
-  <programme start="20261220081500 +0800" stop="20261220083000 +0800" channel="第一财经">
-    <title lang="zh">顶级投资人</title>
-    <desc lang="zh">顶级投资人</desc>
+  <programme start="20261221233000 +0800" stop="20261222000000 +0800" channel="第一财经">
+    <title lang="zh">投资有看头</title>
+    <desc lang="zh">投资有看头</desc>
   </programme>
-  <programme start="20261220083000 +0800" stop="20261220090000 +0800" channel="第一财经">
-    <title lang="zh">中国经济论坛</title>
-    <desc lang="zh">中国经济论坛</desc>
+  <programme start="20261222000000 +0800" stop="20261222004000 +0800" channel="第一财经">
+    <title lang="zh">财经夜行线(重播)</title>
+    <desc lang="zh">财经夜行线(重播)</desc>
   </programme>
-  <programme start="20261220090000 +0800" stop="20261220100000 +0800" channel="第一财经">
-    <title lang="zh">第六交易日</title>
-    <desc lang="zh">第六交易日</desc>
-  </programme>
-  <programme start="20261220100000 +0800" stop="20261220103000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261220103000 +0800" stop="20261220110000 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261220110000 +0800" stop="20261220112500 +0800" channel="第一财经">
-    <title lang="zh">驭势2027：机构年度策略荟</title>
-    <desc lang="zh">驭势2027：机构年度策略荟</desc>
-  </programme>
-  <programme start="20261220112500 +0800" stop="20261220115000 +0800" channel="第一财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261220115000 +0800" stop="20261220120500 +0800" channel="第一财经">
-    <title lang="zh">第一声音</title>
-    <desc lang="zh">第一声音</desc>
-  </programme>
-  <programme start="20261220120500 +0800" stop="20261220125000 +0800" channel="第一财经">
-    <title lang="zh">2026全球数商大会</title>
-    <desc lang="zh">2026全球数商大会</desc>
-  </programme>
-  <programme start="20261220125000 +0800" stop="20261220132000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261220132000 +0800" stop="20261220140000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261220140000 +0800" stop="20261220143000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261220143000 +0800" stop="20261220150000 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261220150000 +0800" stop="20261220152000 +0800" channel="第一财经">
-    <title lang="zh">总部面对面</title>
-    <desc lang="zh">总部面对面</desc>
-  </programme>
-  <programme start="20261220152000 +0800" stop="20261220155000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261220155000 +0800" stop="20261220162500 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261220162500 +0800" stop="20261220170000 +0800" channel="第一财经">
-    <title lang="zh">未来商业秀</title>
-    <desc lang="zh">未来商业秀</desc>
-  </programme>
-  <programme start="20261220170000 +0800" stop="20261220173000 +0800" channel="第一财经">
+  <programme start="20261222004000 +0800" stop="20261222010000 +0800" channel="第一财经">
     <title lang="zh">“十五五”规划下的券商使命</title>
     <desc lang="zh">“十五五”规划下的券商使命</desc>
   </programme>
-  <programme start="20261220173000 +0800" stop="20261220180000 +0800" channel="第一财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
+  <programme start="20261222010000 +0800" stop="20261222015600 +0800" channel="第一财经">
+    <title lang="zh">公司与行业(重播)</title>
+    <desc lang="zh">公司与行业(重播)</desc>
   </programme>
-  <programme start="20261220180000 +0800" stop="20261220190000 +0800" channel="第一财经">
-    <title lang="zh">第六交易日</title>
-    <desc lang="zh">第六交易日</desc>
-  </programme>
-  <programme start="20261220190000 +0800" stop="20261220193000 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261220193000 +0800" stop="20261220201000 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261220201000 +0800" stop="20261220203000 +0800" channel="第一财经">
-    <title lang="zh">顶级投资人</title>
-    <desc lang="zh">顶级投资人</desc>
-  </programme>
-  <programme start="20261220203000 +0800" stop="20261220210000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261220210000 +0800" stop="20261220212500 +0800" channel="第一财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261220212500 +0800" stop="20261220221500 +0800" channel="第一财经">
-    <title lang="zh">价值投研社</title>
-    <desc lang="zh">价值投研社</desc>
-  </programme>
-  <programme start="20261220221500 +0800" stop="20261220224000 +0800" channel="第一财经">
-    <title lang="zh">科创Z世代</title>
-    <desc lang="zh">科创Z世代</desc>
-  </programme>
-  <programme start="20261220224000 +0800" stop="20261220232000 +0800" channel="第一财经">
-    <title lang="zh">出海：从虹桥出发</title>
-    <desc lang="zh">出海：从虹桥出发</desc>
-  </programme>
-  <programme start="20261220232000 +0800" stop="20261221001000 +0800" channel="第一财经">
-    <title lang="zh">第六交易日</title>
-    <desc lang="zh">第六交易日</desc>
-  </programme>
-  <programme start="20261221001000 +0800" stop="20261221005500 +0800" channel="第一财经">
-    <title lang="zh">2026全球数商大会</title>
-    <desc lang="zh">2026全球数商大会</desc>
-  </programme>
-  <programme start="20261221005500 +0800" stop="20261221012500 +0800" channel="第一财经">
-    <title lang="zh">两说</title>
-    <desc lang="zh">两说</desc>
-  </programme>
-  <programme start="20261221012500 +0800" stop="20261221015000 +0800" channel="第一财经">
-    <title lang="zh">创时代-引领区观察</title>
-    <desc lang="zh">创时代-引领区观察</desc>
-  </programme>
-  <programme start="20261221015000 +0800" stop="20261221022800 +0800" channel="第一财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261214060000 +0800" stop="20261214070000 +0800" channel="东方财经">
+  <programme start="20261221060000 +0800" stop="20261221070000 +0800" channel="东方财经">
     <title lang="zh">今日股市</title>
     <desc lang="zh">今日股市</desc>
   </programme>
-  <programme start="20261214070000 +0800" stop="20261214080000 +0800" channel="东方财经">
+  <programme start="20261221070000 +0800" stop="20261221080000 +0800" channel="东方财经">
     <title lang="zh">创赢未来</title>
     <desc lang="zh">创赢未来</desc>
   </programme>
-  <programme start="20261214080000 +0800" stop="20261214083000 +0800" channel="东方财经">
+  <programme start="20261221080000 +0800" stop="20261221083000 +0800" channel="东方财经">
     <title lang="zh">文化访谈录</title>
     <desc lang="zh">文化访谈录</desc>
   </programme>
-  <programme start="20261214083000 +0800" stop="20261214090000 +0800" channel="东方财经">
+  <programme start="20261221083000 +0800" stop="20261221090000 +0800" channel="东方财经">
     <title lang="zh">创时代</title>
     <desc lang="zh">创时代</desc>
   </programme>
-  <programme start="20261214090000 +0800" stop="20261214120000 +0800" channel="东方财经">
+  <programme start="20261221090000 +0800" stop="20261221120000 +0800" channel="东方财经">
     <title lang="zh">市场零距离</title>
     <desc lang="zh">市场零距离</desc>
   </programme>
-  <programme start="20261214120000 +0800" stop="20261214123000 +0800" channel="东方财经">
+  <programme start="20261221120000 +0800" stop="20261221123000 +0800" channel="东方财经">
     <title lang="zh">直击引领区</title>
     <desc lang="zh">直击引领区</desc>
   </programme>
-  <programme start="20261214123000 +0800" stop="20261214124500 +0800" channel="东方财经">
+  <programme start="20261221123000 +0800" stop="20261221124500 +0800" channel="东方财经">
     <title lang="zh">632观察</title>
     <desc lang="zh">632观察</desc>
   </programme>
-  <programme start="20261214124500 +0800" stop="20261214130000 +0800" channel="东方财经">
+  <programme start="20261221124500 +0800" stop="20261221130000 +0800" channel="东方财经">
     <title lang="zh">科创先行者</title>
     <desc lang="zh">科创先行者</desc>
   </programme>
-  <programme start="20261214130000 +0800" stop="20261214150000 +0800" channel="东方财经">
+  <programme start="20261221130000 +0800" stop="20261221150000 +0800" channel="东方财经">
     <title lang="zh">市场零距离</title>
     <desc lang="zh">市场零距离</desc>
   </programme>
-  <programme start="20261214150000 +0800" stop="20261214151000 +0800" channel="东方财经">
+  <programme start="20261221150000 +0800" stop="20261221151000 +0800" channel="东方财经">
     <title lang="zh">直击引领区</title>
     <desc lang="zh">直击引领区</desc>
   </programme>
-  <programme start="20261214151000 +0800" stop="20261214170000 +0800" channel="东方财经">
+  <programme start="20261221151000 +0800" stop="20261221170000 +0800" channel="东方财经">
     <title lang="zh">纪录片</title>
     <desc lang="zh">纪录片</desc>
   </programme>
-  <programme start="20261214170000 +0800" stop="20261214173000 +0800" channel="东方财经">
+  <programme start="20261221170000 +0800" stop="20261221173000 +0800" channel="东方财经">
     <title lang="zh">直击引领区</title>
     <desc lang="zh">直击引领区</desc>
   </programme>
-  <programme start="20261214173000 +0800" stop="20261214180000 +0800" channel="东方财经">
+  <programme start="20261221173000 +0800" stop="20261221180000 +0800" channel="东方财经">
     <title lang="zh">创时代</title>
     <desc lang="zh">创时代</desc>
   </programme>
-  <programme start="20261214180000 +0800" stop="20261214183000 +0800" channel="东方财经">
+  <programme start="20261221180000 +0800" stop="20261221183000 +0800" channel="东方财经">
     <title lang="zh">浦东新脸谱</title>
     <desc lang="zh">浦东新脸谱</desc>
   </programme>
-  <programme start="20261214183000 +0800" stop="20261214190000 +0800" channel="东方财经">
+  <programme start="20261221183000 +0800" stop="20261221190000 +0800" channel="东方财经">
     <title lang="zh">几何书房</title>
     <desc lang="zh">几何书房</desc>
   </programme>
-  <programme start="20261214190000 +0800" stop="20261214191500 +0800" channel="东方财经">
+  <programme start="20261221190000 +0800" stop="20261221191500 +0800" channel="东方财经">
     <title lang="zh">新闻制高点</title>
     <desc lang="zh">新闻制高点</desc>
   </programme>
-  <programme start="20261214191500 +0800" stop="20261214193000 +0800" channel="东方财经">
+  <programme start="20261221191500 +0800" stop="20261221193000 +0800" channel="东方财经">
     <title lang="zh">632观察</title>
     <desc lang="zh">632观察</desc>
   </programme>
-  <programme start="20261214193000 +0800" stop="20261214194500 +0800" channel="东方财经">
+  <programme start="20261221193000 +0800" stop="20261221194500 +0800" channel="东方财经">
     <title lang="zh">科创先行者</title>
     <desc lang="zh">科创先行者</desc>
   </programme>
-  <programme start="20261214194500 +0800" stop="20261214200000 +0800" channel="东方财经">
+  <programme start="20261221194500 +0800" stop="20261221200000 +0800" channel="东方财经">
     <title lang="zh">直击引领区</title>
     <desc lang="zh">直击引领区</desc>
   </programme>
-  <programme start="20261214200000 +0800" stop="20261214203000 +0800" channel="东方财经">
+  <programme start="20261221200000 +0800" stop="20261221203000 +0800" channel="东方财经">
     <title lang="zh">文化访谈录</title>
     <desc lang="zh">文化访谈录</desc>
   </programme>
-  <programme start="20261214203000 +0800" stop="20261214210000 +0800" channel="东方财经">
+  <programme start="20261221203000 +0800" stop="20261221210000 +0800" channel="东方财经">
     <title lang="zh">创时代</title>
     <desc lang="zh">创时代</desc>
   </programme>
-  <programme start="20261214210000 +0800" stop="20261214214000 +0800" channel="东方财经">
+  <programme start="20261221210000 +0800" stop="20261221214000 +0800" channel="东方财经">
     <title lang="zh">财经夜行线</title>
     <desc lang="zh">财经夜行线</desc>
   </programme>
-  <programme start="20261214214000 +0800" stop="20261214220000 +0800" channel="东方财经">
+  <programme start="20261221214000 +0800" stop="20261221220000 +0800" channel="东方财经">
     <title lang="zh">首席评论</title>
     <desc lang="zh">首席评论</desc>
   </programme>
-  <programme start="20261214220000 +0800" stop="20261214221500 +0800" channel="东方财经">
+  <programme start="20261221220000 +0800" stop="20261221221500 +0800" channel="东方财经">
     <title lang="zh">新闻制高点</title>
     <desc lang="zh">新闻制高点</desc>
   </programme>
-  <programme start="20261214221500 +0800" stop="20261214223000 +0800" channel="东方财经">
+  <programme start="20261221221500 +0800" stop="20261221223000 +0800" channel="东方财经">
     <title lang="zh">632观察</title>
     <desc lang="zh">632观察</desc>
   </programme>
-  <programme start="20261214223000 +0800" stop="20261214224500 +0800" channel="东方财经">
+  <programme start="20261221223000 +0800" stop="20261221224500 +0800" channel="东方财经">
     <title lang="zh">科创先行者</title>
     <desc lang="zh">科创先行者</desc>
   </programme>
-  <programme start="20261214224500 +0800" stop="20261214230000 +0800" channel="东方财经">
+  <programme start="20261221224500 +0800" stop="20261221230000 +0800" channel="东方财经">
     <title lang="zh">文化访谈录</title>
     <desc lang="zh">文化访谈录</desc>
   </programme>
-  <programme start="20261214230000 +0800" stop="20261214233000 +0800" channel="东方财经">
+  <programme start="20261221230000 +0800" stop="20261221233000 +0800" channel="东方财经">
     <title lang="zh">直击引领区</title>
     <desc lang="zh">直击引领区</desc>
   </programme>
-  <programme start="20261214233000 +0800" stop="20261215000000 +0800" channel="东方财经">
+  <programme start="20261221233000 +0800" stop="20261222000000 +0800" channel="东方财经">
     <title lang="zh">浦东新脸谱</title>
     <desc lang="zh">浦东新脸谱</desc>
   </programme>
-  <programme start="20261215000000 +0800" stop="20261215013000 +0800" channel="东方财经">
+  <programme start="20261222000000 +0800" stop="20261222013000 +0800" channel="东方财经">
     <title lang="zh">纪录片</title>
     <desc lang="zh">纪录片</desc>
   </programme>
-  <programme start="20261215013000 +0800" stop="20261215020000 +0800" channel="东方财经">
+  <programme start="20261222013000 +0800" stop="20261222020000 +0800" channel="东方财经">
     <title lang="zh">创时代</title>
     <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261215060000 +0800" stop="20261215070000 +0800" channel="东方财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261215070000 +0800" stop="20261215080000 +0800" channel="东方财经">
-    <title lang="zh">创赢未来</title>
-    <desc lang="zh">创赢未来</desc>
-  </programme>
-  <programme start="20261215080000 +0800" stop="20261215083000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261215083000 +0800" stop="20261215090000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261215090000 +0800" stop="20261215120000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261215120000 +0800" stop="20261215123000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261215123000 +0800" stop="20261215124500 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261215124500 +0800" stop="20261215130000 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261215130000 +0800" stop="20261215150000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261215150000 +0800" stop="20261215151000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261215151000 +0800" stop="20261215170000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261215170000 +0800" stop="20261215173000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261215173000 +0800" stop="20261215180000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261215180000 +0800" stop="20261215183000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261215183000 +0800" stop="20261215190000 +0800" channel="东方财经">
-    <title lang="zh">几何书房</title>
-    <desc lang="zh">几何书房</desc>
-  </programme>
-  <programme start="20261215190000 +0800" stop="20261215191500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261215191500 +0800" stop="20261215193000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261215193000 +0800" stop="20261215194500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261215194500 +0800" stop="20261215200000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261215200000 +0800" stop="20261215203000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261215203000 +0800" stop="20261215210000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261215210000 +0800" stop="20261215214000 +0800" channel="东方财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261215214000 +0800" stop="20261215220000 +0800" channel="东方财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261215220000 +0800" stop="20261215221500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261215221500 +0800" stop="20261215223000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261215223000 +0800" stop="20261215224500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261215224500 +0800" stop="20261215230000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261215230000 +0800" stop="20261215233000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261215233000 +0800" stop="20261216000000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261216000000 +0800" stop="20261216013000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261216013000 +0800" stop="20261216020000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261216060000 +0800" stop="20261216070000 +0800" channel="东方财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261216070000 +0800" stop="20261216080000 +0800" channel="东方财经">
-    <title lang="zh">创赢未来</title>
-    <desc lang="zh">创赢未来</desc>
-  </programme>
-  <programme start="20261216080000 +0800" stop="20261216083000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261216083000 +0800" stop="20261216090000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261216090000 +0800" stop="20261216120000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261216120000 +0800" stop="20261216123000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261216123000 +0800" stop="20261216124500 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261216124500 +0800" stop="20261216130000 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261216130000 +0800" stop="20261216150000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261216150000 +0800" stop="20261216151000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261216151000 +0800" stop="20261216170000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261216170000 +0800" stop="20261216173000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261216173000 +0800" stop="20261216180000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261216180000 +0800" stop="20261216183000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261216183000 +0800" stop="20261216190000 +0800" channel="东方财经">
-    <title lang="zh">几何书房</title>
-    <desc lang="zh">几何书房</desc>
-  </programme>
-  <programme start="20261216190000 +0800" stop="20261216191500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261216191500 +0800" stop="20261216193000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261216193000 +0800" stop="20261216194500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261216194500 +0800" stop="20261216200000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261216200000 +0800" stop="20261216203000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261216203000 +0800" stop="20261216210000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261216210000 +0800" stop="20261216214000 +0800" channel="东方财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261216214000 +0800" stop="20261216220000 +0800" channel="东方财经">
-    <title lang="zh">首席评论</title>
-    <desc lang="zh">首席评论</desc>
-  </programme>
-  <programme start="20261216220000 +0800" stop="20261216221500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261216221500 +0800" stop="20261216223000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261216223000 +0800" stop="20261216224500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261216224500 +0800" stop="20261216230000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261216230000 +0800" stop="20261216233000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261216233000 +0800" stop="20261217000000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261217000000 +0800" stop="20261217013000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261217013000 +0800" stop="20261217020000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261217060000 +0800" stop="20261217070000 +0800" channel="东方财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261217070000 +0800" stop="20261217080000 +0800" channel="东方财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261217080000 +0800" stop="20261217083000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261217083000 +0800" stop="20261217090000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261217090000 +0800" stop="20261217120000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261217120000 +0800" stop="20261217123000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261217123000 +0800" stop="20261217124500 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261217124500 +0800" stop="20261217130000 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261217130000 +0800" stop="20261217150000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261217150000 +0800" stop="20261217151000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261217151000 +0800" stop="20261217170000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261217170000 +0800" stop="20261217173000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261217173000 +0800" stop="20261217180000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261217180000 +0800" stop="20261217183000 +0800" channel="东方财经">
-    <title lang="zh">引领区文化会客厅</title>
-    <desc lang="zh">引领区文化会客厅</desc>
-  </programme>
-  <programme start="20261217183000 +0800" stop="20261217190000 +0800" channel="东方财经">
-    <title lang="zh">几何书房</title>
-    <desc lang="zh">几何书房</desc>
-  </programme>
-  <programme start="20261217190000 +0800" stop="20261217191500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261217191500 +0800" stop="20261217193000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261217193000 +0800" stop="20261217194500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261217194500 +0800" stop="20261217200000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261217200000 +0800" stop="20261217203000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261217203000 +0800" stop="20261217210000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261217210000 +0800" stop="20261217214000 +0800" channel="东方财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261217214000 +0800" stop="20261217220000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261217220000 +0800" stop="20261217221500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261217221500 +0800" stop="20261217223000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261217223000 +0800" stop="20261217224500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261217224500 +0800" stop="20261217230000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261217230000 +0800" stop="20261217233000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261217233000 +0800" stop="20261218000000 +0800" channel="东方财经">
-    <title lang="zh">引领区文化会客厅</title>
-    <desc lang="zh">引领区文化会客厅</desc>
-  </programme>
-  <programme start="20261218000000 +0800" stop="20261218013000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261218013000 +0800" stop="20261218020000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261218060000 +0800" stop="20261218070000 +0800" channel="东方财经">
-    <title lang="zh">今日股市</title>
-    <desc lang="zh">今日股市</desc>
-  </programme>
-  <programme start="20261218070000 +0800" stop="20261218080000 +0800" channel="东方财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261218080000 +0800" stop="20261218083000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261218083000 +0800" stop="20261218090000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261218090000 +0800" stop="20261218120000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261218120000 +0800" stop="20261218123000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261218123000 +0800" stop="20261218124500 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261218124500 +0800" stop="20261218130000 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261218130000 +0800" stop="20261218150000 +0800" channel="东方财经">
-    <title lang="zh">市场零距离</title>
-    <desc lang="zh">市场零距离</desc>
-  </programme>
-  <programme start="20261218150000 +0800" stop="20261218151000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261218151000 +0800" stop="20261218170000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261218170000 +0800" stop="20261218173000 +0800" channel="东方财经">
-    <title lang="zh">科创新视野</title>
-    <desc lang="zh">科创新视野</desc>
-  </programme>
-  <programme start="20261218173000 +0800" stop="20261218180000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261218180000 +0800" stop="20261218190000 +0800" channel="东方财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261218190000 +0800" stop="20261218191500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261218191500 +0800" stop="20261218193000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261218193000 +0800" stop="20261218194500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261218194500 +0800" stop="20261218200000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261218200000 +0800" stop="20261218203000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261218203000 +0800" stop="20261218210000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261218210000 +0800" stop="20261218214000 +0800" channel="东方财经">
-    <title lang="zh">财经夜行线</title>
-    <desc lang="zh">财经夜行线</desc>
-  </programme>
-  <programme start="20261218214000 +0800" stop="20261218220000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261218220000 +0800" stop="20261218221500 +0800" channel="东方财经">
-    <title lang="zh">新闻制高点</title>
-    <desc lang="zh">新闻制高点</desc>
-  </programme>
-  <programme start="20261218221500 +0800" stop="20261218223000 +0800" channel="东方财经">
-    <title lang="zh">632观察</title>
-    <desc lang="zh">632观察</desc>
-  </programme>
-  <programme start="20261218223000 +0800" stop="20261218224500 +0800" channel="东方财经">
-    <title lang="zh">科创先行者</title>
-    <desc lang="zh">科创先行者</desc>
-  </programme>
-  <programme start="20261218224500 +0800" stop="20261218230000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261218230000 +0800" stop="20261219000000 +0800" channel="东方财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261219000000 +0800" stop="20261219013000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261219013000 +0800" stop="20261219020000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261219060000 +0800" stop="20261219070000 +0800" channel="东方财经">
-    <title lang="zh">创赢未来</title>
-    <desc lang="zh">创赢未来</desc>
-  </programme>
-  <programme start="20261219070000 +0800" stop="20261219073000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261219073000 +0800" stop="20261219080000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261219080000 +0800" stop="20261219083000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261219083000 +0800" stop="20261219090000 +0800" channel="东方财经">
-    <title lang="zh">几何书房</title>
-    <desc lang="zh">几何书房</desc>
-  </programme>
-  <programme start="20261219090000 +0800" stop="20261219093000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261219093000 +0800" stop="20261219100000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261219100000 +0800" stop="20261219103000 +0800" channel="东方财经">
-    <title lang="zh">浦东新脸谱</title>
-    <desc lang="zh">浦东新脸谱</desc>
-  </programme>
-  <programme start="20261219103000 +0800" stop="20261219111500 +0800" channel="东方财经">
-    <title lang="zh">中国经济论坛</title>
-    <desc lang="zh">中国经济论坛</desc>
-  </programme>
-  <programme start="20261219111500 +0800" stop="20261219113000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261219113000 +0800" stop="20261219120000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261219120000 +0800" stop="20261219130000 +0800" channel="东方财经">
-    <title lang="zh">创赢未来</title>
-    <desc lang="zh">创赢未来</desc>
-  </programme>
-  <programme start="20261219130000 +0800" stop="20261219150000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261219150000 +0800" stop="20261219153000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261219153000 +0800" stop="20261219160000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261219160000 +0800" stop="20261219164500 +0800" channel="东方财经">
-    <title lang="zh">中国经济论坛</title>
-    <desc lang="zh">中国经济论坛</desc>
-  </programme>
-  <programme start="20261219164500 +0800" stop="20261219173000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261219173000 +0800" stop="20261219180000 +0800" channel="东方财经">
-    <title lang="zh">EYE浦东</title>
-    <desc lang="zh">EYE浦东</desc>
-  </programme>
-  <programme start="20261219180000 +0800" stop="20261219190000 +0800" channel="东方财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261219190000 +0800" stop="20261219193000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261219193000 +0800" stop="20261219200000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261219200000 +0800" stop="20261219203000 +0800" channel="东方财经">
-    <title lang="zh">经济人物访谈录</title>
-    <desc lang="zh">经济人物访谈录</desc>
-  </programme>
-  <programme start="20261219203000 +0800" stop="20261219210000 +0800" channel="东方财经">
-    <title lang="zh">引领区文化会客厅</title>
-    <desc lang="zh">引领区文化会客厅</desc>
-  </programme>
-  <programme start="20261219210000 +0800" stop="20261219213000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261219213000 +0800" stop="20261219223000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261219223000 +0800" stop="20261219230000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261219230000 +0800" stop="20261219233000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261219233000 +0800" stop="20261220000000 +0800" channel="东方财经">
-    <title lang="zh">几何书房</title>
-    <desc lang="zh">几何书房</desc>
-  </programme>
-  <programme start="20261220000000 +0800" stop="20261220013000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261220013000 +0800" stop="20261220020000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261220060000 +0800" stop="20261220070000 +0800" channel="东方财经">
-    <title lang="zh">创赢未来</title>
-    <desc lang="zh">创赢未来</desc>
-  </programme>
-  <programme start="20261220070000 +0800" stop="20261220073000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261220073000 +0800" stop="20261220080000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261220080000 +0800" stop="20261220083000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261220083000 +0800" stop="20261220090000 +0800" channel="东方财经">
-    <title lang="zh">几何书房</title>
-    <desc lang="zh">几何书房</desc>
-  </programme>
-  <programme start="20261220090000 +0800" stop="20261220093000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261220093000 +0800" stop="20261220100000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261220100000 +0800" stop="20261220103000 +0800" channel="东方财经">
-    <title lang="zh">浦东新脸谱</title>
-    <desc lang="zh">浦东新脸谱</desc>
-  </programme>
-  <programme start="20261220103000 +0800" stop="20261220111500 +0800" channel="东方财经">
-    <title lang="zh">中国经济论坛</title>
-    <desc lang="zh">中国经济论坛</desc>
-  </programme>
-  <programme start="20261220111500 +0800" stop="20261220113000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261220113000 +0800" stop="20261220120000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261220120000 +0800" stop="20261220130000 +0800" channel="东方财经">
-    <title lang="zh">创赢未来</title>
-    <desc lang="zh">创赢未来</desc>
-  </programme>
-  <programme start="20261220130000 +0800" stop="20261220150000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261220150000 +0800" stop="20261220153000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261220153000 +0800" stop="20261220160000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261220160000 +0800" stop="20261220164500 +0800" channel="东方财经">
-    <title lang="zh">中国经济论坛</title>
-    <desc lang="zh">中国经济论坛</desc>
-  </programme>
-  <programme start="20261220164500 +0800" stop="20261220170000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261220170000 +0800" stop="20261220173000 +0800" channel="东方财经">
-    <title lang="zh">科创新视野</title>
-    <desc lang="zh">科创新视野</desc>
-  </programme>
-  <programme start="20261220173000 +0800" stop="20261220180000 +0800" channel="东方财经">
-    <title lang="zh">EYE浦东</title>
-    <desc lang="zh">EYE浦东</desc>
-  </programme>
-  <programme start="20261220180000 +0800" stop="20261220190000 +0800" channel="东方财经">
-    <title lang="zh">对话引领区</title>
-    <desc lang="zh">对话引领区</desc>
-  </programme>
-  <programme start="20261220190000 +0800" stop="20261220193000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
-  </programme>
-  <programme start="20261220193000 +0800" stop="20261220200000 +0800" channel="东方财经">
-    <title lang="zh">直击引领区</title>
-    <desc lang="zh">直击引领区</desc>
-  </programme>
-  <programme start="20261220200000 +0800" stop="20261220203000 +0800" channel="东方财经">
-    <title lang="zh">引领区文化会客厅</title>
-    <desc lang="zh">引领区文化会客厅</desc>
-  </programme>
-  <programme start="20261220203000 +0800" stop="20261220210000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261220210000 +0800" stop="20261220213000 +0800" channel="东方财经">
-    <title lang="zh">浦东新脸谱</title>
-    <desc lang="zh">浦东新脸谱</desc>
-  </programme>
-  <programme start="20261220213000 +0800" stop="20261220223000 +0800" channel="东方财经">
-    <title lang="zh">陆家嘴金融沙龙</title>
-    <desc lang="zh">陆家嘴金融沙龙</desc>
-  </programme>
-  <programme start="20261220223000 +0800" stop="20261220230000 +0800" channel="东方财经">
-    <title lang="zh">东方艺术长廊</title>
-    <desc lang="zh">东方艺术长廊</desc>
-  </programme>
-  <programme start="20261220230000 +0800" stop="20261220233000 +0800" channel="东方财经">
-    <title lang="zh">创时代</title>
-    <desc lang="zh">创时代</desc>
-  </programme>
-  <programme start="20261220233000 +0800" stop="20261221000000 +0800" channel="东方财经">
-    <title lang="zh">几何书房</title>
-    <desc lang="zh">几何书房</desc>
-  </programme>
-  <programme start="20261221000000 +0800" stop="20261221013000 +0800" channel="东方财经">
-    <title lang="zh">纪录片</title>
-    <desc lang="zh">纪录片</desc>
-  </programme>
-  <programme start="20261221013000 +0800" stop="20261221020000 +0800" channel="东方财经">
-    <title lang="zh">文化访谈录</title>
-    <desc lang="zh">文化访谈录</desc>
   </programme>
 </tv>
