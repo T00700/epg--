@@ -1,11 +1,14 @@
-
 <?php
 /**
- * EPG M3U 替换 / 生成工具（PHP 7.1 兼容版）
- * - 上传 M3U → 替换 / 补全 tvg-id 和 tvg-name
- * - 上传 TXT → 解析频道列表生成 M3U
- * 简体输出 → 简体目录匹配 + url-tvg → swepg.xml.gz
- * 繁体输出 → 繁体目录匹配 + url-tvg → twepg.xml.gz
+ * EPG M3U 替换 / 生成工具
+ * 兼容 PHP 7.1+
+ *
+ * 功能：
+ *   1. 上传 M3U → 替换 / 补全 tvg-id 和 tvg-name（含多源候选匹配）
+ *   2. 上传 TXT → 解析频道列表生成 M3U
+ *   3. 简体输出 → 简体目录匹配 + url-tvg → swepg.xml.gz
+ *   4. 繁体输出 → 繁体目录匹配 + url-tvg → twepg.xml.gz
+ *   5. 已有 tvg-id / tvg-name 也重新校验替换（不限于空值）
  */
 
 // ============ 配置 ============
@@ -95,7 +98,9 @@ function convertToSimplified(string $text): string {
 function convertToTraditional(string $text): string {
     global $TW_REPLACE_FROM, $TW_REPLACE_TO;
     if ($text === '') return '';
+    // 1. 先统一为简体（消除输入歧义）
     $text = convertToSimplified($text);
+    // 2. 简转繁
     $usedIntl = false;
     if (class_exists('Transliterator')) {
         $t = @Transliterator::create('Simplified-Traditional');
@@ -105,6 +110,7 @@ function convertToTraditional(string $text): string {
         $map = getSTMap();
         if (!empty($map)) $text = strtr($text, $map);
     }
+    // 3. 台湾正体化特殊替换
     return str_replace($TW_REPLACE_FROM, $TW_REPLACE_TO, $text);
 }
 
@@ -113,7 +119,7 @@ function convertToTraditional(string $text): string {
 function normalizeName(string $name): string {
     $name = preg_replace('/\s+/u', '', $name);
     $name = mb_strtolower($name, 'UTF-8');
-    return convertToSimplified($name);
+    return convertToSimplified($name); // 跨简繁归一化，提高匹配率
 }
 
 function generateCandidates(string $content): array {
@@ -153,7 +159,7 @@ function findBestMatch(string $targetName, array $indexes, int $threshold): arra
         return [$indexes['exact'][$targetNorm], 100];
     }
     $fc = mb_substr($targetNorm, 0, 1, 'UTF-8');
-    $pool = $indexes['byFirstChar'][$fc] ?? null;
+    $pool = isset($indexes['byFirstChar'][$fc]) ? $indexes['byFirstChar'][$fc] : null;
     if ($pool === null) {
         $pool = [];
         foreach ($indexes['exact'] as $norm => $original) {
@@ -188,48 +194,79 @@ function processM3u(string $m3uContent, array $indexes, int $threshold, string $
     $matched = 0;
     $addedId = 0;
     $addedName = 0;
+    $replacedId = 0;
+    $replacedName = 0;
 
     foreach ($lines as $line) {
         if (strpos(ltrim($line), '#EXTINF') === 0) {
             $total++;
-            $channelName = '';
-            if (preg_match('/tvg-name="([^"]*)"/', $line, $m)) $channelName = trim($m[1]);
-            if ($channelName === '') {
-                $lastComma = strrpos($line, ',');
-                if ($lastComma !== false) $channelName = trim(substr($line, $lastComma + 1));
+
+            // ★ 收集多个候选名称来源（tvg-name 值、tvg-id 值、显示名）
+            $nameCandidates = [];
+
+            if (preg_match('/tvg-name="([^"]*)"/', $line, $m)) {
+                $v = trim($m[1]);
+                if ($v !== '') $nameCandidates[] = $v;
             }
+            if (preg_match('/tvg-id="([^"]*)"/', $line, $m)) {
+                $v = trim($m[1]);
+                if ($v !== '') $nameCandidates[] = $v;
+            }
+            $lastComma = strrpos($line, ',');
+            if ($lastComma !== false) {
+                $displayName = trim(substr($line, $lastComma + 1));
+                if ($displayName !== '') $nameCandidates[] = $displayName;
+            }
+            $nameCandidates = array_values(array_unique($nameCandidates));
+
+            // ★ 多源逐一匹配，取相似度最高（相同则取名称更长）的结果
             $matchedName = '';
-            if ($channelName !== '') {
-                $tmp = findBestMatch($channelName, $indexes, $threshold);
-                $matchedName = $tmp[0];
-                if ($matchedName !== '') $matched++;
+            $bestPercent = 0;
+            $bestLen = 0;
+            foreach ($nameCandidates as $cand) {
+                $tmp = findBestMatch($cand, $indexes, $threshold);
+                if ($tmp[0] !== '') {
+                    $len = mb_strlen($tmp[0], 'UTF-8');
+                    if ($tmp[1] > $bestPercent || ($tmp[1] == $bestPercent && $len > $bestLen)) {
+                        $matchedName = $tmp[0];
+                        $bestPercent = $tmp[1];
+                        $bestLen = $len;
+                    }
+                }
             }
+            if ($matchedName !== '') $matched++;
             $safe = $matchedName !== '' ? str_replace('"', '\\"', $matchedName) : '';
 
-            // tvg-id 存在 → 匹配成功才替换
-            if (preg_match('/tvg-id="[^"]*"/', $line)) {
-                if ($matchedName !== '') {
+            // ---- 处理 tvg-id（已有值也校验替换）----
+            if (preg_match('/tvg-id="([^"]*)"/', $line, $m)) {
+                $oldVal = trim($m[1]);
+                if ($matchedName !== '' && $oldVal !== $matchedName) {
                     $line = preg_replace_callback('/tvg-id="[^"]*"/', function() use ($safe) {
                         return 'tvg-id="' . $safe . '"';
                     }, $line, 1);
+                    if ($oldVal === '') $addedId++;
+                    else $replacedId++;
                 }
             } else {
-                // tvg-id 缺失 → 插入到 #EXTINF:xxx 之后
+                // 属性完全缺失 → 插入到 #EXTINF:xxx 之后
                 $line = preg_replace_callback('/^(#EXTINF:[^,\s]+)/', function($m) use ($safe) {
                     return $m[1] . ' tvg-id="' . $safe . '"';
                 }, $line, 1);
                 $addedId++;
             }
 
-            // tvg-name 存在 → 匹配成功才替换
-            if (preg_match('/tvg-name="[^"]*"/', $line)) {
-                if ($matchedName !== '') {
+            // ---- 处理 tvg-name（已有值也校验替换）----
+            if (preg_match('/tvg-name="([^"]*)"/', $line, $m)) {
+                $oldVal = trim($m[1]);
+                if ($matchedName !== '' && $oldVal !== $matchedName) {
                     $line = preg_replace_callback('/tvg-name="[^"]*"/', function() use ($safe) {
                         return 'tvg-name="' . $safe . '"';
                     }, $line, 1);
+                    if ($oldVal === '') $addedName++;
+                    else $replacedName++;
                 }
             } else {
-                // tvg-name 缺失 → 紧跟 tvg-id 后插入
+                // 紧跟 tvg-id 后面插入
                 $line = preg_replace_callback('/(tvg-id="[^"]*")/', function($m) use ($safe) {
                     return $m[1] . ' tvg-name="' . $safe . '"';
                 }, $line, 1);
@@ -241,7 +278,7 @@ function processM3u(string $m3uContent, array $indexes, int $threshold, string $
 
     $result = implode("\n", $outputLines);
 
-    // 简繁输出 + 强制 url-tvg
+    // ★ 简繁输出 + 强制 url-tvg
     if ($outputMode === 'traditional' || $outputMode === 'simplified') {
         $newEpgUrl = $epgUrls[$outputMode];
 
@@ -263,7 +300,10 @@ function processM3u(string $m3uContent, array $indexes, int $threshold, string $
     }
 
     if (PHP_SAPI === 'cli') {
-        fwrite(STDERR, "频道总数：{$total}，匹配成功：{$matched}，补 tvg-id：{$addedId}，补 tvg-name：{$addedName}，模式：{$outputMode}\n");
+        fwrite(STDERR, "频道总数：{$total}，匹配成功：{$matched}\n"
+            . "  补 tvg-id：{$addedId}，替换 tvg-id：{$replacedId}\n"
+            . "  补 tvg-name：{$addedName}，替换 tvg-name：{$replacedName}\n"
+            . "  模式：{$outputMode}\n");
     }
     return $result;
 }
@@ -302,7 +342,7 @@ function parseTxtToChannels(string $content): array {
 function generateM3uFromChannels(array $channels, array $indexes, int $threshold, string $outputMode): string {
     global $epgUrls;
 
-    $epgUrl = $epgUrls[$outputMode] ?? $epgUrls['traditional'];
+    $epgUrl = isset($epgUrls[$outputMode]) ? $epgUrls[$outputMode] : $epgUrls['traditional'];
     $lines = ['#EXTM3U url-tvg="' . $epgUrl . '"'];
 
     $matchedCount = 0;
@@ -381,7 +421,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
     $file = $_FILES['m3u_file'];
     if ($file['error'] !== UPLOAD_ERR_OK) die("上传失败，错误码：" . $file['error']);
 
-    $outputMode = $_POST['output_mode'] ?? 'traditional';
+    $outputMode = isset($_POST['output_mode']) ? $_POST['output_mode'] : 'traditional';
     if (!in_array($outputMode, ['traditional', 'simplified', 'original'], true)) {
         $outputMode = 'traditional';
     }
@@ -393,7 +433,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
     $content = file_get_contents($file['tmp_name']);
     $filename = $file['name'];
     $ext = strtolower(pathinfo($filename, PATHINFO_EXTENSION));
-    $suffix = ['traditional' => '_tw', 'simplified' => '_cn', 'original' => '_orig'][$outputMode] ?? '_tw';
+    $suffixMap = ['traditional' => '_tw', 'simplified' => '_cn', 'original' => '_orig'];
+    $suffix = isset($suffixMap[$outputMode]) ? $suffixMap[$outputMode] : '_tw';
 
     if ($ext === 'txt') {
         $channels = parseTxtToChannels($content);
@@ -417,7 +458,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
 <head><meta charset="utf-8"><title>EPG M3U 替换 / 生成工具</title></head>
 <body>
 <h2>上传 M3U 或 TXT 文件，替换 / 补全 / 生成 tvg-id 与 tvg-name</h2>
-<p>• <b>上传 M3U</b>：替换 / 补全 tvg-id 和 tvg-name<br>
+<p>• <b>上传 M3U</b>：替换 / 补全 tvg-id 和 tvg-name（已有值也会校验并替换为目录标准名）<br>
    • <b>上传 TXT</b>：解析频道列表生成 M3U</p>
 <p>• 简体输出 → <code>#EXTM3U url-tvg="https://github.com/zzq1234567890/epg/raw/refs/heads/main/swepg.xml.gz"</code><br>
    • 繁体输出 → <code>#EXTM3U url-tvg="https://github.com/zzq1234567890/epg/raw/refs/heads/main/twepg.xml.gz"</code></p>
@@ -435,5 +476,6 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
         <button type="submit">处理并下载</button>
     </p>
 </form>
+<p style="color:#888">提示：TXT 中没有 URL 时，会生成占位符 <code>http://0.0.0.0/频道名.m3u8</code>。</p>
 </body>
 </html>
