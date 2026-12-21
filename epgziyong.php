@@ -56,6 +56,19 @@ function fixXmlContent($content) {
     // 1. 移除或转义非法字符
     $content = preg_replace('/[^\x{0009}\x{000A}\x{000D}\x{0020}-\x{D7FF}\x{E000}-\x{FFFD}\x{10000}-\x{10FFFF}]/u', '', $content);
     
+    // 1.5 转义文本中未转义的伪标签, 如 <桌遊新樂園> (不在 EPG 标签白名单内的 <...>)
+    $knownTags = ['tv','channel','display-name','programme','title','desc','sub-title','category','icon','episode-num','date','credits','actor','director','rating','value','star-rating','review','language','orig-language','length','country','premiere','new','subtitles','audio','video','present','colour','aspect','quality','previously-shown','last-chance'];
+    $content = preg_replace_callback('/<([^<>]*)>/u', function ($m) use ($knownTags) {
+        $inner = $m[1];
+        if ($inner !== '' && ($inner[0] === '?' || $inner[0] === '!')) {
+            return $m[0];
+        }
+        if (preg_match('/^\/?([A-Za-z][\w.-]*)/', $inner, $mm) && in_array($mm[1], $knownTags, true)) {
+            return $m[0];
+        }
+        return '&lt;' . str_replace('&', '&amp;', $inner) . '&gt;';
+    }, $content);
+
     // 2. 转义未转义的 & 符号（除了已有的实体）
     $content = preg_replace('/&(?!amp;|lt;|gt;|apos;|quot;|#\d+;)/', '&amp;', $content);
     
