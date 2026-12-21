@@ -98,6 +98,7 @@
   </programme>
   <programme start="20261221180000 +0800" stop="20261221184300 +0800" channel="澳視澳門 91台">
     <title lang="zh">動感教菁</title>
+    <live/>
   </programme>
   <programme start="20261221184300 +0800" stop="20261221185000 +0800" channel="澳視澳門 91台">
     <title lang="zh">2026世界大事記</title>
@@ -332,6 +333,7 @@
   </programme>
   <programme start="20261221183000 +0800" stop="20261221191500 +0800" channel="澳視葡文 92台">
     <title lang="zh">João e o Pé de Feijão: Depois do Para Sempre</title>
+    <live/>
   </programme>
   <programme start="20261221191500 +0800" stop="20261221200000 +0800" channel="澳視葡文 92台">
     <title lang="zh">A Fazenda</title>
@@ -497,6 +499,7 @@
   </programme>
   <programme start="20261221183000 +0800" stop="20261221185000 +0800" channel="澳門資訊 94台">
     <title lang="zh">異國故鄉</title>
+    <live/>
   </programme>
   <programme start="20261221185000 +0800" stop="20261221190000 +0800" channel="澳門資訊 94台">
     <title lang="zh">“你問我答”粵澳法律直播間 </title>
@@ -514,7 +517,7 @@
     <title lang="zh">錄播澳視新聞</title>
   </programme>
   <programme start="20261221210000 +0800" stop="20261221213000 +0800" channel="澳門資訊 94台">
-    <title lang="zh">澳視新聞</title>
+    <title lang="zh">新聞報道</title>
   </programme>
   <programme start="20261221213000 +0800" stop="20261221220000 +0800" channel="澳門資訊 94台">
     <title lang="zh">錄播澳視新聞</title>
@@ -722,6 +725,7 @@
   </programme>
   <programme start="20261221181500 +0800" stop="20261221194500 +0800" channel="澳門體育 93台">
     <title lang="zh">愛知．名古屋第20屆亞運會：男足4強</title>
+    <live/>
   </programme>
   <programme start="20261221194500 +0800" stop="20261221200000 +0800" channel="澳門體育 93台">
     <title lang="zh">澳門經典車小百科</title>
@@ -815,6 +819,7 @@
   </programme>
   <programme start="20261221182500 +0800" stop="20261221200000 +0800" channel="澳門綜藝 95台">
     <title lang="zh">遇見你，真香</title>
+    <live/>
   </programme>
   <programme start="20261221200000 +0800" stop="20261221210000 +0800" channel="澳門綜藝 95台">
     <title lang="zh">小小少年</title>
@@ -911,7 +916,6 @@
   </programme>
   <programme start="20261221053000 +0800" stop="20261221060000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">馬交遊﹕澳門Chill 好玩</title>
-    <live/>
   </programme>
   <programme start="20261221060000 +0800" stop="20261221063000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">記憶的印記</title>
@@ -990,6 +994,7 @@
   </programme>
   <programme start="20261221184000 +0800" stop="20261221190000 +0800" channel="澳門-Macau 96台">
     <title lang="zh">澳門早晨精華錄</title>
+    <live/>
   </programme>
   <programme start="20261221190000 +0800" stop="20261221192200 +0800" channel="澳門-Macau 96台">
     <title lang="zh">趨記茶餐廳</title>

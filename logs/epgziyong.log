@@ -1,11 +1,19 @@
 处理文件: ./epgdongsenasia.xml
 处理文件: ./epgpudong.xml
+XML解析失败: ./epgpudong.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epgpudong.xml
+加载失败: ./epgpudong.xml
 处理文件: ./epgkankanlive.xml
 处理文件: ./epgbtime.xml
 处理文件: ./epgkankantv.xml
 跳过不存在的文件: ./epglifetv.xml
 处理文件: ./epgtdm.xml
 处理文件: ./epglotus.xml
+XML解析失败: ./epglotus.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epglotus.xml
+加载失败: ./epglotus.xml
 处理文件: ./epghkst.xml
 处理文件: ./epgkai1.xml
 处理文件: ./epgfenghuangxiu.xml
@@ -13,6 +21,10 @@
 处理文件: ./epghenan.xml
 处理文件: ./epgguangdong.xml
 处理文件: ./epgjiangsu.xml
+XML解析失败: ./epgjiangsu.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epgjiangsu.xml
+加载失败: ./epgjiangsu.xml
 处理文件: ./epgshandong.xml
 处理文件: ./epgshanghai23.xml
 XML解析失败: ./epgshanghai23.xml - 行 1, 列 1: Document is empty
@@ -34,20 +46,16 @@ XML解析失败: ./epgshanghai23.xml - 行 1, 列 1: Document is empty
 处理文件: ./epgshandong.xml
 处理文件: ./epgcatchplay.xml
 处理文件: ./epganywhere.xml
-处理文件: ./epgmytvsuper.xml
-XML解析失败: ./epgmytvsuper.xml - 行 37287, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37287 and desc
-; 行 37288, 列 13: Opening and ending tag mismatch: desc line 37287 and programme
-; 行 37291, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37291 and desc
-; 行 37292, 列 13: Opening and ending tag mismatch: desc line 37291 and programme
-; 行 37311, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37311 and desc
-; 行 37312, 列 13: Opening and ending tag mismatch: desc line 37311 and programme
-; 行 37315, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37315 and desc
-; 行 37316, 列 13: Opening and ending tag mismatch: desc line 37315 and programme
-; 行 119154, 列 6: Opening and ending tag mismatch: programme line 37313 and tv
+XML解析失败: ./epganywhere.xml - 行 1, 列 1: Document is empty
 
-重试解析也失败: ./epgmytvsuper.xml
-加载失败: ./epgmytvsuper.xml
+重试解析也失败: ./epganywhere.xml
+加载失败: ./epganywhere.xml
+处理文件: ./epgmytvsuper.xml
 处理文件: ./epg4gtv2.xml
+XML解析失败: ./epg4gtv2.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epg4gtv2.xml
+加载失败: ./epg4gtv2.xml
 跳过不存在的文件: ./epgmacocable.xml
 处理文件: ./epgofiii.xml
 跳过不存在的文件: ./epgnewhebei.xml
@@ -58,11 +66,17 @@ XML解析失败: ./epgmytvsuper.xml - 行 37287, 列 114: Opening and ending tag
 处理文件: ./epgwedotv.xml
 处理节目表: ./epgdongsenasia.xml
 处理节目表: ./epgpudong.xml
+XML解析失败: ./epgpudong.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epgpudong.xml
 处理节目表: ./epgkankanlive.xml
 处理节目表: ./epgbtime.xml
 处理节目表: ./epgkankantv.xml
 处理节目表: ./epgtdm.xml
 处理节目表: ./epglotus.xml
+XML解析失败: ./epglotus.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epglotus.xml
 处理节目表: ./epghkst.xml
 处理节目表: ./epgkai1.xml
 处理节目表: ./epgfenghuangxiu.xml
@@ -70,6 +84,9 @@ XML解析失败: ./epgmytvsuper.xml - 行 37287, 列 114: Opening and ending tag
 处理节目表: ./epghenan.xml
 处理节目表: ./epgguangdong.xml
 处理节目表: ./epgjiangsu.xml
+XML解析失败: ./epgjiangsu.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epgjiangsu.xml
 处理节目表: ./epgshandong.xml
 处理节目表: ./epgshanghai23.xml
 XML解析失败: ./epgshanghai23.xml - 行 1, 列 1: Document is empty
@@ -84,19 +101,14 @@ XML解析失败: ./epgshanghai23.xml - 行 1, 列 1: Document is empty
 处理节目表: ./epgshandong.xml
 处理节目表: ./epgcatchplay.xml
 处理节目表: ./epganywhere.xml
-处理节目表: ./epgmytvsuper.xml
-XML解析失败: ./epgmytvsuper.xml - 行 37287, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37287 and desc
-; 行 37288, 列 13: Opening and ending tag mismatch: desc line 37287 and programme
-; 行 37291, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37291 and desc
-; 行 37292, 列 13: Opening and ending tag mismatch: desc line 37291 and programme
-; 行 37311, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37311 and desc
-; 行 37312, 列 13: Opening and ending tag mismatch: desc line 37311 and programme
-; 行 37315, 列 114: Opening and ending tag mismatch: 桌遊新樂園 line 37315 and desc
-; 行 37316, 列 13: Opening and ending tag mismatch: desc line 37315 and programme
-; 行 119154, 列 6: Opening and ending tag mismatch: programme line 37313 and tv
+XML解析失败: ./epganywhere.xml - 行 1, 列 1: Document is empty
 
-重试解析也失败: ./epgmytvsuper.xml
+重试解析也失败: ./epganywhere.xml
+处理节目表: ./epgmytvsuper.xml
 处理节目表: ./epg4gtv2.xml
+XML解析失败: ./epg4gtv2.xml - 行 1, 列 1: Document is empty
+
+重试解析也失败: ./epg4gtv2.xml
 处理节目表: ./epgofiii.xml
 处理节目表: ./epgastrogo.xml
 处理节目表: ./epgwedotv.xml
@@ -104,5 +116,5 @@ XML文件合并完成，已保存为 epgziyong.xml
 压缩文件已保存为 epgziyong.xml.gz
 
 合并统计:
-- 频道数量: 1217
-- 节目数量: 93211
+- 频道数量: 949
+- 节目数量: 64923
