@@ -1,10 +1,11 @@
+
 <?php
 /**
- * EPG M3U 替换 / 生成工具
+ * EPG M3U 替换 / 生成工具（PHP 7.1 兼容版）
  * - 上传 M3U → 替换 / 补全 tvg-id 和 tvg-name
  * - 上传 TXT → 解析频道列表生成 M3U
- * 简体输出 → 简体目录匹配，url-tvg → swepg.xml.gz
- * 繁体输出 → 繁体目录匹配，url-tvg → twepg.xml.gz
+ * 简体输出 → 简体目录匹配 + url-tvg → swepg.xml.gz
+ * 繁体输出 → 繁体目录匹配 + url-tvg → twepg.xml.gz
  */
 
 // ============ 配置 ============
@@ -199,26 +200,39 @@ function processM3u(string $m3uContent, array $indexes, int $threshold, string $
             }
             $matchedName = '';
             if ($channelName !== '') {
-                [$matchedName] = findBestMatch($channelName, $indexes, $threshold);
+                $tmp = findBestMatch($channelName, $indexes, $threshold);
+                $matchedName = $tmp[0];
                 if ($matchedName !== '') $matched++;
             }
             $safe = $matchedName !== '' ? str_replace('"', '\\"', $matchedName) : '';
 
+            // tvg-id 存在 → 匹配成功才替换
             if (preg_match('/tvg-id="[^"]*"/', $line)) {
                 if ($matchedName !== '') {
-                    $line = preg_replace_callback('/tvg-id="[^"]*"/', fn() => 'tvg-id="' . $safe . '"', $line, 1);
+                    $line = preg_replace_callback('/tvg-id="[^"]*"/', function() use ($safe) {
+                        return 'tvg-id="' . $safe . '"';
+                    }, $line, 1);
                 }
             } else {
-                $line = preg_replace_callback('/^(#EXTINF:[^,\s]+)/', fn($m) => $m[1] . ' tvg-id="' . $safe . '"', $line, 1);
+                // tvg-id 缺失 → 插入到 #EXTINF:xxx 之后
+                $line = preg_replace_callback('/^(#EXTINF:[^,\s]+)/', function($m) use ($safe) {
+                    return $m[1] . ' tvg-id="' . $safe . '"';
+                }, $line, 1);
                 $addedId++;
             }
 
+            // tvg-name 存在 → 匹配成功才替换
             if (preg_match('/tvg-name="[^"]*"/', $line)) {
                 if ($matchedName !== '') {
-                    $line = preg_replace_callback('/tvg-name="[^"]*"/', fn() => 'tvg-name="' . $safe . '"', $line, 1);
+                    $line = preg_replace_callback('/tvg-name="[^"]*"/', function() use ($safe) {
+                        return 'tvg-name="' . $safe . '"';
+                    }, $line, 1);
                 }
             } else {
-                $line = preg_replace_callback('/(tvg-id="[^"]*")/', fn($m) => $m[1] . ' tvg-name="' . $safe . '"', $line, 1);
+                // tvg-name 缺失 → 紧跟 tvg-id 后插入
+                $line = preg_replace_callback('/(tvg-id="[^"]*")/', function($m) use ($safe) {
+                    return $m[1] . ' tvg-name="' . $safe . '"';
+                }, $line, 1);
                 $addedName++;
             }
         }
@@ -227,15 +241,21 @@ function processM3u(string $m3uContent, array $indexes, int $threshold, string $
 
     $result = implode("\n", $outputLines);
 
+    // 简繁输出 + 强制 url-tvg
     if ($outputMode === 'traditional' || $outputMode === 'simplified') {
         $newEpgUrl = $epgUrls[$outputMode];
-        $result = preg_replace_callback('/^(#EXTM3U)(.*)$/m', function($m) use ($newEpgUrl) {
-            $line = $m[1] . $m[2];
-            if (preg_match('/url-tvg="[^"]*"/', $line)) {
-                return preg_replace('/url-tvg="[^"]*"/', 'url-tvg="' . $newEpgUrl . '"', $line);
-            }
-            return $m[1] . ' url-tvg="' . $newEpgUrl . '"' . $m[2];
-        }, $result, 1);
+
+        if (preg_match('/^#EXTM3U/m', $result)) {
+            $result = preg_replace_callback('/^(#EXTM3U)(.*)$/m', function($m) use ($newEpgUrl) {
+                $line = $m[1] . $m[2];
+                if (preg_match('/url-tvg="[^"]*"/', $line)) {
+                    return preg_replace('/url-tvg="[^"]*"/', 'url-tvg="' . $newEpgUrl . '"', $line);
+                }
+                return $m[1] . ' url-tvg="' . $newEpgUrl . '"' . $m[2];
+            }, $result, 1);
+        } else {
+            $result = '#EXTM3U url-tvg="' . $newEpgUrl . "\"\n" . $result;
+        }
 
         $result = ($outputMode === 'traditional')
             ? convertToTraditional($result)
@@ -250,14 +270,6 @@ function processM3u(string $m3uContent, array $indexes, int $threshold, string $
 
 // ============ TXT 解析 ============
 
-/**
- * 解析 TXT 频道列表，返回 [['name'=>'', 'url'=>'', 'group'=>''], ...]
- * 支持：
- *   - 分组标记：`央视,#genre#`
- *   - `频道名,URL`（逗号分隔）
- *   - `频道名 URL`（空格分隔）
- *   - 纯频道名（无 URL）
- */
 function parseTxtToChannels(string $content): array {
     $channels = [];
     $currentGroup = '';
@@ -268,36 +280,25 @@ function parseTxtToChannels(string $content): array {
         $line = trim($line);
         if ($line === '') continue;
 
-        // 分组标记
         if (preg_match('/^(.+?),\s*#genre#\s*$/i', $line, $m)) {
             $currentGroup = trim($m[1]);
             continue;
         }
-        // 跳过其他 # 注释
         if ($line[0] === '#') continue;
 
-        // 频道名,URL
         if (preg_match('/^(.+?),\s*(' . $urlPattern . ')$/i', $line, $m)) {
             $channels[] = ['name' => trim($m[1]), 'url' => trim($m[2]), 'group' => $currentGroup];
             continue;
         }
-        // 频道名 URL
         if (preg_match('/^(.+?)\s+(' . $urlPattern . ')$/i', $line, $m)) {
             $channels[] = ['name' => trim($m[1]), 'url' => trim($m[2]), 'group' => $currentGroup];
             continue;
         }
-        // 纯频道名
         $channels[] = ['name' => $line, 'url' => '', 'group' => $currentGroup];
     }
     return $channels;
 }
 
-/**
- * 根据频道列表生成 M3U
- * - 名称做简繁转换（URL 保持原样）
- * - 匹配不到目录名称时用原始名称
- * - 无 URL 时用占位符（http://0.0.0.0/<频道名>.m3u8）
- */
 function generateM3uFromChannels(array $channels, array $indexes, int $threshold, string $outputMode): string {
     global $epgUrls;
 
@@ -307,14 +308,13 @@ function generateM3uFromChannels(array $channels, array $indexes, int $threshold
     $matchedCount = 0;
     foreach ($channels as $ch) {
         $name = $ch['name'];
-        [$matchedName] = findBestMatch($name, $indexes, $threshold);
+        $tmp = findBestMatch($name, $indexes, $threshold);
+        $matchedName = $tmp[0];
 
-        // 匹配成功则用目录名称，否则用原始名称
         $tvgName = ($matchedName !== '') ? $matchedName : $name;
         if ($matchedName !== '') $matchedCount++;
-        $displayName = $name; // 显示名保持原样，转字体后输出
+        $displayName = $name;
 
-        // 简繁转换（只转名称/分组，URL 不动）
         if ($outputMode === 'traditional') {
             $tvgName = convertToTraditional($tvgName);
             $displayName = convertToTraditional($displayName);
@@ -334,7 +334,6 @@ function generateM3uFromChannels(array $channels, array $indexes, int $threshold
         if ($ch['url'] !== '') {
             $lines[] = $ch['url'];
         } else {
-            // 无 URL 时用占位符
             $lines[] = 'http://0.0.0.0/' . rawurlencode($tvgName) . '.m3u8';
         }
     }
@@ -397,12 +396,10 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
     $suffix = ['traditional' => '_tw', 'simplified' => '_cn', 'original' => '_orig'][$outputMode] ?? '_tw';
 
     if ($ext === 'txt') {
-        // TXT → M3U
         $channels = parseTxtToChannels($content);
         $result = generateM3uFromChannels($channels, $indexes, $similarityThreshold, $outputMode);
         $newFilename = basename($filename, '.txt') . $suffix . '.m3u';
     } else {
-        // M3U → M3U
         $result = processM3u($content, $indexes, $similarityThreshold, $outputMode);
         $newFilename = basename($filename, '.m3u') . $suffix . '.m3u';
     }
@@ -421,16 +418,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
 <body>
 <h2>上传 M3U 或 TXT 文件，替换 / 补全 / 生成 tvg-id 与 tvg-name</h2>
 <p>• <b>上传 M3U</b>：替换 / 补全 tvg-id 和 tvg-name<br>
-   • <b>上传 TXT</b>：解析频道列表生成 M3U（支持 <code>频道名,URL</code>、<code>频道名 URL</code>、<code>#genre#</code> 分组、纯频道名）</p>
-<p>• 简体输出 → 简体目录匹配 + 整份转简体 + url-tvg → swepg.xml.gz<br>
-   • 繁体输出 → 繁体目录匹配 + 整份转繁体 + url-tvg → twepg.xml.gz</p>
+   • <b>上传 TXT</b>：解析频道列表生成 M3U</p>
+<p>• 简体输出 → <code>#EXTM3U url-tvg="https://github.com/zzq1234567890/epg/raw/refs/heads/main/swepg.xml.gz"</code><br>
+   • 繁体输出 → <code>#EXTM3U url-tvg="https://github.com/zzq1234567890/epg/raw/refs/heads/main/twepg.xml.gz"</code></p>
 <form method="post" enctype="multipart/form-data">
     <p>
         <label>输出模式：</label>
         <select name="output_mode">
-            <option value="traditional">繁体（繁体目录匹配，url-tvg → twepg.xml.gz）</option>
-            <option value="simplified">简体（简体目录匹配，url-tvg → swepg.xml.gz）</option>
-            <option value="original">保持原样（繁体目录匹配，不改 url-tvg）</option>
+            <option value="traditional">繁体</option>
+            <option value="simplified">简体</option>
+            <option value="original">保持原样</option>
         </select>
     </p>
     <p>
@@ -438,6 +435,5 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
         <button type="submit">处理并下载</button>
     </p>
 </form>
-<p style="color:#888">提示：TXT 中没有 URL 时，会生成占位符 <code>http://0.0.0.0/频道名.m3u8</code>，方便后续替换。</p>
 </body>
 </html>
