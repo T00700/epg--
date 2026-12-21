@@ -22,8 +22,9 @@
 | ---- | ---- | ---- | ---- |
 | 簡體中文 | swepg.xml.gz | 大陸、新加坡、馬來西亞 | https://github.com/zzq1234567890/epg/raw/refs/heads/main/swepg.xml.gz |
 | 繁體中文 | twepg.xml.gz | 香港、澳門、台灣 | https://github.com/zzq1234567890/epg/raw/refs/heads/main/twepg.xml.gz |
-
-### （3）大陸用戶特別說明
+### （3）區域適配版本
+1. 現提供根據匹配本站epg的腳本 epgm3u.php.需要架設php環境,如phpstudy下載安裝,支持m3u或者txt上傳,自行根據需要選擇簡體或繁體的EPG；
+### （4）大陸用戶特別說明
 1. 建議選用 **epgnew.xml.gz** 檔案，該版本已剔除少量未滿十八歲不宜及區域限制類電視台的節目預告；
 2. 境外用戶可根據需求自由選擇。
 
