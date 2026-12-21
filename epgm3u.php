@@ -1,0 +1,339 @@
+<?php
+/**
+ * EPG M3U 替换工具
+ * 简体输出 → 简体目录匹配
+ * 繁体输出 → 繁体目录匹配
+ */
+
+// ============ 配置 ============
+$similarityThreshold = 75;
+
+$epgUrls = [
+    'traditional' => 'https://github.com/zzq1234567890/epg/raw/refs/heads/main/twepg.xml.gz',
+    'simplified'  => 'https://github.com/zzq1234567890/epg/raw/refs/heads/main/swepg.xml.gz',
+];
+
+$directoryUrls = [
+    'simplified'  => 'https://raw.githubusercontent.com/zzq1234567890/epg/refs/heads/main/%E7%AE%80%E4%BD%93%E7%94%B5%E8%A7%86%E5%8F%B0%E7%9B%AE%E5%BD%95.txt',
+    'traditional' => 'https://raw.githubusercontent.com/zzq1234567890/epg/refs/heads/main/%E7%B9%81%E9%AB%94%E9%9B%BB%E8%A6%96%E5%8F%B0%E7%9B%AE%E9%8C%84.txt',
+];
+$directoryUrls['original'] = $directoryUrls['traditional'];
+
+// ============ 简繁转换（保持不变） ============
+$TW_REPLACE_FROM = ['臺', '採', '裏', '着', '檯', '訊息'];
+$TW_REPLACE_TO   = ['台', '采', '裡', '著', '台', '消息'];
+
+$openccCacheDir = sys_get_temp_dir() . '/opencc_maps';
+$stMap = null;
+$tsMap = null;
+
+function loadOpenCCMap(string $url, string $cacheFile): array {
+    $content = false;
+    if (is_readable($cacheFile) && (time() - filemtime($cacheFile) < 86400)) {
+        $content = @file_get_contents($cacheFile);
+    }
+    if ($content === false) {
+        $ctx = stream_context_create(['http' => ['timeout' => 15]]);
+        $content = @file_get_contents($url, false, $ctx);
+        if ($content !== false) @file_put_contents($cacheFile, $content);
+        elseif (is_readable($cacheFile)) $content = file_get_contents($cacheFile);
+    }
+    if ($content === false) return [];
+    $map = [];
+    foreach (explode("\n", $content) as $line) {
+        $line = trim($line);
+        if ($line === '' || $line[0] === '#') continue;
+        $parts = preg_split('/\t+/', $line, 2);
+        if (count($parts) < 2) continue;
+        $key = trim($parts[0]);
+        $targets = preg_split('/\s+/', trim($parts[1]));
+        if (!empty($targets)) {
+            $target = $targets[0];
+            if ($key !== $target && $key !== '') $map[$key] = $target;
+        }
+    }
+    return $map;
+}
+
+function getSTMap(): array {
+    global $stMap, $openccCacheDir;
+    if ($stMap === null) {
+        if (!is_dir($openccCacheDir)) @mkdir($openccCacheDir, 0755, true);
+        $stMap = loadOpenCCMap(
+            'https://raw.githubusercontent.com/BYVoid/OpenCC/master/data/dictionary/STCharacters.txt',
+            $openccCacheDir . '/STCharacters.txt'
+        );
+    }
+    return $stMap;
+}
+
+function getTSMap(): array {
+    global $tsMap, $openccCacheDir;
+    if ($tsMap === null) {
+        if (!is_dir($openccCacheDir)) @mkdir($openccCacheDir, 0755, true);
+        $tsMap = loadOpenCCMap(
+            'https://raw.githubusercontent.com/BYVoid/OpenCC/master/data/dictionary/TSCharacters.txt',
+            $openccCacheDir . '/TSCharacters.txt'
+        );
+    }
+    return $tsMap;
+}
+
+function convertToSimplified(string $text): string {
+    if ($text === '') return '';
+    if (class_exists('Transliterator')) {
+        $t = @Transliterator::create('Traditional-Simplified');
+        if ($t) return $t->transliterate($text);
+    }
+    $map = getTSMap();
+    return empty($map) ? $text : strtr($text, $map);
+}
+
+function convertToTraditional(string $text): string {
+    global $TW_REPLACE_FROM, $TW_REPLACE_TO;
+    if ($text === '') return '';
+    $text = convertToSimplified($text);
+    $usedIntl = false;
+    if (class_exists('Transliterator')) {
+        $t = @Transliterator::create('Simplified-Traditional');
+        if ($t) { $text = $t->transliterate($text); $usedIntl = true; }
+    }
+    if (!$usedIntl) {
+        $map = getSTMap();
+        if (!empty($map)) $text = strtr($text, $map);
+    }
+    return str_replace($TW_REPLACE_FROM, $TW_REPLACE_TO, $text);
+}
+
+// ============ 名称匹配（保持不变） ============
+
+function normalizeName(string $name): string {
+    $name = preg_replace('/\s+/u', '', $name);
+    $name = mb_strtolower($name, 'UTF-8');
+    return convertToSimplified($name); // 跨简繁归一化，提高匹配率
+}
+
+function generateCandidates(string $content): array {
+    $candidates = [];
+    $lines = preg_split('/\r\n|\r|\n/', $content);
+    foreach ($lines as $line) {
+        $line = trim($line);
+        if ($line === '') continue;
+        $tokens = preg_split('/\s+/u', $line);
+        $n = count($tokens);
+        foreach ($tokens as $t) $candidates[] = $t;
+        for ($i = 0; $i < $n; $i++) {
+            if ($i + 1 < $n) $candidates[] = $tokens[$i] . ' ' . $tokens[$i + 1];
+            if ($i + 2 < $n) $candidates[] = $tokens[$i] . ' ' . $tokens[$i + 1] . ' ' . $tokens[$i + 2];
+        }
+    }
+    return array_values(array_unique($candidates));
+}
+
+function buildIndexes(array $candidates): array {
+    $exact = [];
+    $byFirstChar = [];
+    foreach ($candidates as $c) {
+        $norm = normalizeName($c);
+        if ($norm === '' || isset($exact[$norm])) continue;
+        $exact[$norm] = $c;
+        $fc = mb_substr($norm, 0, 1, 'UTF-8');
+        $byFirstChar[$fc][] = ['norm' => $norm, 'original' => $c];
+    }
+    return ['exact' => $exact, 'byFirstChar' => $byFirstChar];
+}
+
+function findBestMatch(string $targetName, array $indexes, int $threshold): array {
+    $targetNorm = normalizeName($targetName);
+    if ($targetNorm === '') return ['', 0];
+    if (isset($indexes['exact'][$targetNorm])) {
+        return [$indexes['exact'][$targetNorm], 100];
+    }
+    $fc = mb_substr($targetNorm, 0, 1, 'UTF-8');
+    $pool = $indexes['byFirstChar'][$fc] ?? null;
+    if ($pool === null) {
+        $pool = [];
+        foreach ($indexes['exact'] as $norm => $original) {
+            $pool[] = ['norm' => $norm, 'original' => $original];
+        }
+    }
+    $targetLen = mb_strlen($targetNorm, 'UTF-8');
+    $bestName = '';
+    $bestPercent = 0;
+    foreach ($pool as $item) {
+        $len = mb_strlen($item['norm'], 'UTF-8');
+        $maxLen = max($targetLen, $len);
+        if ($maxLen > 0 && abs($targetLen - $len) / $maxLen > 0.5) continue;
+        similar_text($targetNorm, $item['norm'], $percent);
+        if ($percent > $bestPercent) {
+            $bestPercent = $percent;
+            $bestName = $item['original'];
+            if ($percent >= 99) break;
+        }
+    }
+    return $bestPercent >= $threshold ? [$bestName, $bestPercent] : ['', $bestPercent];
+}
+
+// ============ M3U 处理（保持不变） ============
+
+function processM3u(string $m3uContent, array $indexes, int $threshold, string $outputMode): string {
+    global $epgUrls;
+
+    $lines = preg_split('/\r\n|\r|\n/', $m3uContent);
+    $outputLines = [];
+    $total = 0;
+    $matched = 0;
+    $addedId = 0;
+    $addedName = 0;
+
+    foreach ($lines as $line) {
+        if (strpos(ltrim($line), '#EXTINF') === 0) {
+            $total++;
+
+            $channelName = '';
+            if (preg_match('/tvg-name="([^"]*)"/', $line, $m)) {
+                $channelName = trim($m[1]);
+            }
+            if ($channelName === '') {
+                $lastComma = strrpos($line, ',');
+                if ($lastComma !== false) $channelName = trim(substr($line, $lastComma + 1));
+            }
+
+            $matchedName = '';
+            if ($channelName !== '') {
+                [$matchedName] = findBestMatch($channelName, $indexes, $threshold);
+                if ($matchedName !== '') $matched++;
+            }
+            $safe = $matchedName !== '' ? str_replace('"', '\\"', $matchedName) : '';
+
+            // tvg-id
+            if (preg_match('/tvg-id="[^"]*"/', $line)) {
+                if ($matchedName !== '') {
+                    $line = preg_replace_callback('/tvg-id="[^"]*"/', function() use ($safe) {
+                        return 'tvg-id="' . $safe . '"';
+                    }, $line, 1);
+                }
+            } else {
+                $line = preg_replace_callback('/^(#EXTINF:[^,\s]+)/', function($m) use ($safe) {
+                    return $m[1] . ' tvg-id="' . $safe . '"';
+                }, $line, 1);
+                $addedId++;
+            }
+
+            // tvg-name（紧跟 tvg-id）
+            if (preg_match('/tvg-name="[^"]*"/', $line)) {
+                if ($matchedName !== '') {
+                    $line = preg_replace_callback('/tvg-name="[^"]*"/', function() use ($safe) {
+                        return 'tvg-name="' . $safe . '"';
+                    }, $line, 1);
+                }
+            } else {
+                $line = preg_replace_callback('/(tvg-id="[^"]*")/', function($m) use ($safe) {
+                    return $m[1] . ' tvg-name="' . $safe . '"';
+                }, $line, 1);
+                $addedName++;
+            }
+        }
+        $outputLines[] = $line;
+    }
+
+    $result = implode("\n", $outputLines);
+
+    // 简繁输出 + url-tvg 更新
+    if ($outputMode === 'traditional' || $outputMode === 'simplified') {
+        $newEpgUrl = $epgUrls[$outputMode];
+        $result = preg_replace_callback('/^(#EXTM3U)(.*)$/m', function($m) use ($newEpgUrl) {
+            $line = $m[1] . $m[2];
+            if (preg_match('/url-tvg="[^"]*"/', $line)) {
+                return preg_replace('/url-tvg="[^"]*"/', 'url-tvg="' . $newEpgUrl . '"', $line);
+            }
+            return $m[1] . ' url-tvg="' . $newEpgUrl . '"' . $m[2];
+        }, $result, 1);
+
+        $result = ($outputMode === 'traditional')
+            ? convertToTraditional($result)
+            : convertToSimplified($result);
+    }
+
+    if (PHP_SAPI === 'cli') {
+        fwrite(STDERR, "频道总数：{$total}，匹配成功：{$matched}，补 tvg-id：{$addedId}，补 tvg-name：{$addedName}，模式：{$outputMode}\n");
+    }
+    return $result;
+}
+
+// ============ 入口 ============
+
+@set_time_limit(0);
+@ini_set('memory_limit', '512M');
+
+// ---------- CLI ----------
+if (PHP_SAPI === 'cli') {
+    $outputMode = 'traditional';
+    $inputFile = null;
+    for ($i = 1; $i < $argc; $i++) {
+        if ($argv[$i] === '--simple' || $argv[$i] === '-s') $outputMode = 'simplified';
+        elseif ($argv[$i] === '--trad' || $argv[$i] === '-t') $outputMode = 'traditional';
+        elseif ($argv[$i] === '--original' || $argv[$i] === '-o') $outputMode = 'original';
+        else $inputFile = $argv[$i];
+    }
+
+    $dirContent = @file_get_contents($directoryUrls[$outputMode]);
+    if ($dirContent === false) die("错误：无法获取远程目录文件。\n");
+    $indexes = buildIndexes(generateCandidates($dirContent));
+
+    $m3uContent = ($inputFile && is_readable($inputFile)) ? file_get_contents($inputFile) : stream_get_contents(STDIN);
+    if (empty($m3uContent)) die("未提供M3U内容。\n");
+    echo processM3u($m3uContent, $indexes, $similarityThreshold, $outputMode);
+    exit(0);
+}
+
+// ---------- Web：POST 处理 ----------
+if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_FILES['m3u_file'])) {
+    $file = $_FILES['m3u_file'];
+    if ($file['error'] !== UPLOAD_ERR_OK) die("上传失败，错误码：" . $file['error']);
+
+    $outputMode = $_POST['output_mode'] ?? 'traditional';
+    if (!in_array($outputMode, ['traditional', 'simplified', 'original'], true)) {
+        $outputMode = 'traditional';
+    }
+
+    // ★ 根据输出模式加载对应目录
+    $dirContent = @file_get_contents($directoryUrls[$outputMode]);
+    if ($dirContent === false) die("错误：无法获取远程目录文件。");
+    $indexes = buildIndexes(generateCandidates($dirContent));
+
+    $m3uContent = file_get_contents($file['tmp_name']);
+    $result = processM3u($m3uContent, $indexes, $similarityThreshold, $outputMode);
+
+    $suffix = ['traditional' => '_tw', 'simplified' => '_cn', 'original' => '_orig'][$outputMode];
+    header('Content-Type: audio/x-mpegurl; charset=utf-8');
+    header('Content-Disposition: attachment; filename="' . basename($file['name'], '.m3u') . $suffix . '.m3u"');
+    echo $result;
+    exit;
+}
+
+// ---------- Web：GET 显示表单（不加载目录） ----------
+?>
+<!DOCTYPE html>
+<html>
+<head><meta charset="utf-8"><title>EPG M3U 替换工具</title></head>
+<body>
+<h2>上传 M3U 文件，替换 / 补全 tvg-id 与 tvg-name</h2>
+<p>简体输出 → 使用 <code>简体电视台目录.txt</code> 匹配<br>
+繁体输出 → 使用 <code>繁體電視台目錄.txt</code> 匹配</p>
+<form method="post" enctype="multipart/form-data">
+    <p>
+        <label>输出模式：</label>
+        <select name="output_mode">
+            <option value="traditional">繁体（繁体目录匹配，url-tvg → twepg.xml.gz）</option>
+            <option value="simplified">简体（简体目录匹配，url-tvg → swepg.xml.gz）</option>
+            <option value="original">保持原样（繁体目录匹配，不改 url-tvg）</option>
+        </select>
+    </p>
+    <p>
+        <input type="file" name="m3u_file" accept=".m3u,.m3u8,text/plain" required>
+        <button type="submit">处理并下载</button>
+    </p>
+</form>
+</body>
+</html>
