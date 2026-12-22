@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="pudong-epg" source-info-name="浦东观察">
+  <channel id="浦东电视台直播">
+    <display-name lang="zh">浦东电视台直播</display-name>
+  </channel>
+  <programme start="20261222070000 +0800" stop="20261222073000 +0800" channel="浦东电视台直播">
+    <title lang="zh">早安</title>
+  </programme>
+  <programme start="20261222073000 +0800" stop="20261222080000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261222080000 +0800" stop="20261222120000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：平凡之路（32-35）</title>
+  </programme>
+  <programme start="20261222120000 +0800" stop="20261222123000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261222123000 +0800" stop="20261222130000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《食安360》《平安浦东》</title>
+  </programme>
+  <programme start="20261222130000 +0800" stop="20261222170000 +0800" channel="浦东电视台直播">
+    <title lang="zh">设备检修</title>
+  </programme>
+  <programme start="20261222170000 +0800" stop="20261222180000 +0800" channel="浦东电视台直播">
+    <title lang="zh">动画片</title>
+  </programme>
+  <programme start="20261222180000 +0800" stop="20261222183000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《东方艺术长廊》</title>
+  </programme>
+  <programme start="20261222183000 +0800" stop="20261222190000 +0800" channel="浦东电视台直播">
+    <title lang="zh">动画片</title>
+  </programme>
+  <programme start="20261222190000 +0800" stop="20261222193000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《新闻联播》</title>
+  </programme>
+  <programme start="20261222193000 +0800" stop="20261222200000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新闻》</title>
+  </programme>
+  <programme start="20261222200000 +0800" stop="20261222203000 +0800" channel="浦东电视台直播">
+    <title lang="zh">《浦东新脸谱》</title>
+  </programme>
+  <programme start="20261222203000 +0800" stop="20261223003000 +0800" channel="浦东电视台直播">
+    <title lang="zh">连续剧：一代匠师（29-32）</title>
+  </programme>
+</tv>
