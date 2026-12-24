@@ -87,14 +87,14 @@ GRTN生活頻道
 體育休閒
 優漫卡通
 江蘇國際
-山東衛視
-齊魯頻道
-山東生活頻道
-山東體育休閒頻道
-山東綜藝頻道
-山東農科頻道
-山東文旅頻道
 山東少兒頻道
+MyVideo體育台
+DAZN體育台
+博斯運動一台
+博斯網球台
+博斯高球台
+智林體育台
+甘霖體育台
 TVBS新聞台
 民視新聞台
 東森新聞
@@ -107,13 +107,6 @@ FRANCE 24
 亞洲新聞台
 NHK新聞資訊台
 德國之聲電視台
-DAZN體育台
-MyVideo體育台
-博斯運動一台
-博斯網球台
-博斯高球台
-智林體育台
-甘霖體育台
 CBeebies
 MOMO親子台
 BBC Earth
@@ -143,6 +136,7 @@ mbc 2
 福建文旅體育
 福建少兒頻道
 海峽衛視
+2026 SBS歌謠大戰 30th
 TVBS 55 新聞台
 TVBS 56
 台視新聞
@@ -191,7 +185,6 @@ Good TV
 龍華偶像台
 我們與惡的距離S1
 八尺門的辯護人
-俗女養成記S1
 讓我看見你是誰
 16個夏天
 加油喜事
@@ -219,7 +212,6 @@ Good TV
 九州縹緲錄
 陸貞傳奇
 錦衣夜行
-向風而行
 時光之城
 戀人的謊言
 母儀天下
@@ -315,6 +307,7 @@ cgtn英文記錄片
 遼寧衛視
 安徽衛視
 河北衛視
+山東衛視
 天津衛視
 吉林衛視
 陝西衛視
@@ -1533,9 +1526,11 @@ Stadium Astro
 ARENA BOLA
 ARENA BOLA 2
 Sukan+
+Astro Premier League 4
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
+Astro Premier League 3
 Astro Football
 Astro Badminton
 Astro Sports Plus
@@ -1592,3 +1587,4 @@ RTVI US FAST
 Black Enterprise Streaming Network
 EntrepreneurTV
 Valuetainment
+UATV Espa?ol

@@ -9,195 +9,6 @@
   <channel id="鳳凰香港">
     <display-name>鳳凰香港</display-name>
   </channel>
-  <programme start="20261224000000 +0800" stop="20261224005700 +0800" channel="鳳凰資訊">
-    <title>鳳凰洲際快車</title>
-  </programme>
-  <programme start="20261224005700 +0800" stop="20261224010000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224010000 +0800" stop="20261224012700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0100</title>
-  </programme>
-  <programme start="20261224012700 +0800" stop="20261224013000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224013000 +0800" stop="20261224020000 +0800" channel="鳳凰資訊">
-    <title>金石財經</title>
-  </programme>
-  <programme start="20261224020000 +0800" stop="20261224022700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0100</title>
-  </programme>
-  <programme start="20261224022700 +0800" stop="20261224023000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="鳳凰資訊">
-    <title>臨工集團 鳳凰財經日報</title>
-  </programme>
-  <programme start="20261224030000 +0800" stop="20261224032700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0100</title>
-  </programme>
-  <programme start="20261224032700 +0800" stop="20261224033000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="鳳凰資訊">
-    <title>總編輯時間</title>
-  </programme>
-  <programme start="20261224040000 +0800" stop="20261224042700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0100</title>
-  </programme>
-  <programme start="20261224042700 +0800" stop="20261224043000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224043000 +0800" stop="20261224045700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0100</title>
-  </programme>
-  <programme start="20261224045700 +0800" stop="20261224050000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224050000 +0800" stop="20261224052700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0100</title>
-  </programme>
-  <programme start="20261224052700 +0800" stop="20261224053000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224053000 +0800" stop="20261224060000 +0800" channel="鳳凰資訊">
-    <title>以岭葯業 新聞今日談</title>
-  </programme>
-  <programme start="20261224060000 +0800" stop="20261224062700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0100</title>
-  </programme>
-  <programme start="20261224062700 +0800" stop="20261224063000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224063000 +0800" stop="20261224070000 +0800" channel="鳳凰資訊">
-    <title>鳳凰聚焦</title>
-  </programme>
-  <programme start="20261224070000 +0800" stop="20261224075700 +0800" channel="鳳凰資訊">
-    <title>長隆 鳳凰早班車</title>
-  </programme>
-  <programme start="20261224075700 +0800" stop="20261224080000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224080000 +0800" stop="20261224085700 +0800" channel="鳳凰資訊">
-    <title>長隆 鳳凰早班車</title>
-  </programme>
-  <programme start="20261224085700 +0800" stop="20261224090000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224090000 +0800" stop="20261224092700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 0900</title>
-  </programme>
-  <programme start="20261224092700 +0800" stop="20261224093000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224093000 +0800" stop="20261224100000 +0800" channel="鳳凰資訊">
-    <title>金石財經</title>
-  </programme>
-  <programme start="20261224100000 +0800" stop="20261224105700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 1000</title>
-  </programme>
-  <programme start="20261224105700 +0800" stop="20261224110000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224110000 +0800" stop="20261224112700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 1100</title>
-  </programme>
-  <programme start="20261224112700 +0800" stop="20261224113000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="鳳凰資訊">
-    <title>總編輯時間</title>
-  </programme>
-  <programme start="20261224120000 +0800" stop="20261224125500 +0800" channel="鳳凰資訊">
-    <title>中國旅遊集團 中旅松花湖度假區 鳳凰午間專列</title>
-  </programme>
-  <programme start="20261224125500 +0800" stop="20261224130000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224130000 +0800" stop="20261224132700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 1300</title>
-  </programme>
-  <programme start="20261224132700 +0800" stop="20261224133000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="鳳凰資訊">
-    <title>金石財經</title>
-  </programme>
-  <programme start="20261224140000 +0800" stop="20261224142700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 1400</title>
-  </programme>
-  <programme start="20261224142700 +0800" stop="20261224143000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224143000 +0800" stop="20261224150000 +0800" channel="鳳凰資訊">
-    <title>總編輯時間</title>
-  </programme>
-  <programme start="20261224150000 +0800" stop="20261224155700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 1500</title>
-  </programme>
-  <programme start="20261224155700 +0800" stop="20261224160000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224160000 +0800" stop="20261224165700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 1600</title>
-  </programme>
-  <programme start="20261224165700 +0800" stop="20261224170000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224170000 +0800" stop="20261224172700 +0800" channel="鳳凰資訊">
-    <title>鳳凰正點播報 1700</title>
-  </programme>
-  <programme start="20261224172700 +0800" stop="20261224173000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224173000 +0800" stop="20261224180000 +0800" channel="鳳凰資訊">
-    <title>金石財經</title>
-  </programme>
-  <programme start="20261224180000 +0800" stop="20261224182700 +0800" channel="鳳凰資訊">
-    <title>陽光保險 鳳凰焦點新聞 1800</title>
-  </programme>
-  <programme start="20261224182700 +0800" stop="20261224183000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="鳳凰資訊">
-    <title>以岭葯業 新聞今日談</title>
-  </programme>
-  <programme start="20261224190000 +0800" stop="20261224195700 +0800" channel="鳳凰資訊">
-    <title>賽輪輪胎 華聞大直播</title>
-  </programme>
-  <programme start="20261224195700 +0800" stop="20261224200000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224200000 +0800" stop="20261224202700 +0800" channel="鳳凰資訊">
-    <title>陽光保險 鳳凰焦點新聞 2000</title>
-  </programme>
-  <programme start="20261224202700 +0800" stop="20261224203000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="鳳凰資訊">
-    <title>臨工集團 鳳凰財經日報</title>
-  </programme>
-  <programme start="20261224210000 +0800" stop="20261224215500 +0800" channel="鳳凰資訊">
-    <title>時事直通車</title>
-  </programme>
-  <programme start="20261224215500 +0800" stop="20261224220000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="鳳凰資訊">
-    <title>總編輯時間</title>
-  </programme>
-  <programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="鳳凰資訊">
-    <title>以岭葯業 新聞今日談</title>
-  </programme>
-  <programme start="20261224230000 +0800" stop="20261224232700 +0800" channel="鳳凰資訊">
-    <title>陽光保險 鳳凰焦點新聞 2300</title>
-  </programme>
-  <programme start="20261224232700 +0800" stop="20261224233000 +0800" channel="鳳凰資訊">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="鳳凰資訊">
-    <title>總編輯時間</title>
-  </programme>
   <programme start="20261225000000 +0800" stop="20261225005700 +0800" channel="鳳凰資訊">
     <title>鳳凰洲際快車</title>
   </programme>
@@ -384,158 +195,203 @@
   <programme start="20261225232700 +0800" stop="20261225233000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261225233000 +0800" stop="20261225155959 +0800" channel="鳳凰資訊">
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="鳳凰資訊">
     <title>總編輯時間</title>
   </programme>
-  <programme start="20261224000000 +0800" stop="20261224005700 +0800" channel="鳳凰中文">
+  <programme start="20261226000000 +0800" stop="20261226005700 +0800" channel="鳳凰資訊">
     <title>鳳凰洲際快車</title>
   </programme>
-  <programme start="20261224005700 +0800" stop="20261224010000 +0800" channel="鳳凰中文">
+  <programme start="20261226005700 +0800" stop="20261226010000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224010000 +0800" stop="20261224013000 +0800" channel="鳳凰中文">
-    <title>有報天天讀</title>
+  <programme start="20261226010000 +0800" stop="20261226012700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0100</title>
   </programme>
-  <programme start="20261224013000 +0800" stop="20261224020000 +0800" channel="鳳凰中文">
-    <title>濰柴動力 鳳凰大視野</title>
+  <programme start="20261226012700 +0800" stop="20261226013000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="鳳凰中文">
-    <title>紀錄大時代</title>
+  <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="鳳凰資訊">
+    <title>金石財經</title>
   </programme>
-  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="鳳凰中文">
-    <title>中國銀行（香港）亞洲財經透視</title>
+  <programme start="20261226020000 +0800" stop="20261226022700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0100</title>
   </programme>
-  <programme start="20261224030000 +0800" stop="20261224033000 +0800" channel="鳳凰中文">
-    <title>以岭葯業 新聞今日談</title>
+  <programme start="20261226022700 +0800" stop="20261226023000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="鳳凰中文">
-    <title>華潤 鳳凰聚焦</title>
+  <programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="鳳凰資訊">
+    <title>臨工集團 鳳凰財經日報</title>
   </programme>
-  <programme start="20261224040000 +0800" stop="20261224043000 +0800" channel="鳳凰中文">
-    <title>玉柴機器 石評天下</title>
+  <programme start="20261226030000 +0800" stop="20261226032700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0100</title>
   </programme>
-  <programme start="20261224043000 +0800" stop="20261224050000 +0800" channel="鳳凰中文">
-    <title>中國太平 鳳凰全球連線</title>
+  <programme start="20261226032700 +0800" stop="20261226033000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224050000 +0800" stop="20261224053000 +0800" channel="鳳凰中文">
-    <title>有報天天讀</title>
-  </programme>
-  <programme start="20261224053000 +0800" stop="20261224060000 +0800" channel="鳳凰中文">
-    <title>鳳凰衝擊播: 軍情觀察室</title>
-  </programme>
-  <programme start="20261224060000 +0800" stop="20261224063000 +0800" channel="鳳凰中文">
-    <title>紀錄大時代</title>
-  </programme>
-  <programme start="20261224063000 +0800" stop="20261224070000 +0800" channel="鳳凰中文">
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="鳳凰資訊">
     <title>總編輯時間</title>
   </programme>
-  <programme start="20261224070000 +0800" stop="20261224075700 +0800" channel="鳳凰中文">
-    <title>長隆 鳳凰早班車</title>
+  <programme start="20261226040000 +0800" stop="20261226042700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0100</title>
   </programme>
-  <programme start="20261224075700 +0800" stop="20261224080000 +0800" channel="鳳凰中文">
+  <programme start="20261226042700 +0800" stop="20261226043000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224080000 +0800" stop="20261224085700 +0800" channel="鳳凰中文">
-    <title>長隆 鳳凰早班車</title>
+  <programme start="20261226043000 +0800" stop="20261226045700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0100</title>
   </programme>
-  <programme start="20261224085700 +0800" stop="20261224090000 +0800" channel="鳳凰中文">
+  <programme start="20261226045700 +0800" stop="20261226050000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224090000 +0800" stop="20261224093000 +0800" channel="鳳凰中文">
-    <title>中國太平 鳳凰全球連線</title>
+  <programme start="20261226050000 +0800" stop="20261226052700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0100</title>
   </programme>
-  <programme start="20261224093000 +0800" stop="20261224100000 +0800" channel="鳳凰中文">
-    <title>濰柴動力 鳳凰大視野</title>
+  <programme start="20261226052700 +0800" stop="20261226053000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224100000 +0800" stop="20261224105700 +0800" channel="鳳凰中文">
+  <programme start="20261226053000 +0800" stop="20261226060000 +0800" channel="鳳凰資訊">
+    <title>以岭葯業 新聞今日談</title>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226062700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0100</title>
+  </programme>
+  <programme start="20261226062700 +0800" stop="20261226063000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226063000 +0800" stop="20261226070000 +0800" channel="鳳凰資訊">
+    <title>鳳凰聚焦</title>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226075500 +0800" channel="鳳凰資訊">
+    <title>長隆 鳳凰早班車</title>
+  </programme>
+  <programme start="20261226075500 +0800" stop="20261226080000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226080000 +0800" stop="20261226085500 +0800" channel="鳳凰資訊">
+    <title>長隆 鳳凰早班車</title>
+  </programme>
+  <programme start="20261226085500 +0800" stop="20261226090000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226092700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 0900</title>
+  </programme>
+  <programme start="20261226092700 +0800" stop="20261226093000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226093000 +0800" stop="20261226100000 +0800" channel="鳳凰資訊">
+    <title>金石財經</title>
+  </programme>
+  <programme start="20261226100000 +0800" stop="20261226105700 +0800" channel="鳳凰資訊">
     <title>鳳凰正點播報 1000</title>
   </programme>
-  <programme start="20261224105700 +0800" stop="20261224110000 +0800" channel="鳳凰中文">
+  <programme start="20261226105700 +0800" stop="20261226110000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224110000 +0800" stop="20261224113000 +0800" channel="鳳凰中文">
-    <title>華潤 鳳凰聚焦</title>
+  <programme start="20261226110000 +0800" stop="20261226112700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 1100</title>
   </programme>
-  <programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="鳳凰中文">
-    <title>有報天天讀</title>
+  <programme start="20261226112700 +0800" stop="20261226113000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224120000 +0800" stop="20261224125500 +0800" channel="鳳凰中文">
+  <programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="鳳凰資訊">
+    <title>總編輯時間</title>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226125500 +0800" channel="鳳凰資訊">
     <title>中國旅遊集團 中旅松花湖度假區 鳳凰午間專列</title>
   </programme>
-  <programme start="20261224125500 +0800" stop="20261224130000 +0800" channel="鳳凰中文">
+  <programme start="20261226125500 +0800" stop="20261226130000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224130000 +0800" stop="20261224133000 +0800" channel="鳳凰中文">
+  <programme start="20261226130000 +0800" stop="20261226132700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 1300</title>
+  </programme>
+  <programme start="20261226132700 +0800" stop="20261226133000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="鳳凰資訊">
+    <title>風雲對話</title>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226142700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 1400</title>
+  </programme>
+  <programme start="20261226142700 +0800" stop="20261226143000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="鳳凰資訊">
     <title>總編輯時間</title>
   </programme>
-  <programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="鳳凰中文">
-    <title>中國一汽 發現大灣區</title>
-  </programme>
-  <programme start="20261224140000 +0800" stop="20261224143000 +0800" channel="鳳凰中文">
-    <title>冷暖人生</title>
-  </programme>
-  <programme start="20261224143000 +0800" stop="20261224150000 +0800" channel="鳳凰中文">
-    <title>濰柴動力 鳳凰大視野</title>
-  </programme>
-  <programme start="20261224150000 +0800" stop="20261224155700 +0800" channel="鳳凰中文">
+  <programme start="20261226150000 +0800" stop="20261226155700 +0800" channel="鳳凰資訊">
     <title>鳳凰正點播報 1500</title>
   </programme>
-  <programme start="20261224155700 +0800" stop="20261224160000 +0800" channel="鳳凰中文">
+  <programme start="20261226155700 +0800" stop="20261226160000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224160000 +0800" stop="20261224163000 +0800" channel="鳳凰中文">
-    <title>鳳凰衝擊播: 軍情觀察室</title>
+  <programme start="20261226160000 +0800" stop="20261226162700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 1600</title>
   </programme>
-  <programme start="20261224163000 +0800" stop="20261224170000 +0800" channel="鳳凰中文">
-    <title>紀錄大時代</title>
-  </programme>
-  <programme start="20261224170000 +0800" stop="20261224171500 +0800" channel="鳳凰中文">
-    <title>我的香港故事</title>
-  </programme>
-  <programme start="20261224171500 +0800" stop="20261224173000 +0800" channel="鳳凰中文">
-    <title>我的香港故事</title>
-  </programme>
-  <programme start="20261224173000 +0800" stop="20261224180000 +0800" channel="鳳凰中文">
-    <title>有報天天讀</title>
-  </programme>
-  <programme start="20261224180000 +0800" stop="20261224182700 +0800" channel="鳳凰中文">
-    <title>鳳凰焦點新聞 1800</title>
-  </programme>
-  <programme start="20261224182700 +0800" stop="20261224183000 +0800" channel="鳳凰中文">
+  <programme start="20261226162700 +0800" stop="20261226163000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="鳳凰中文">
+  <programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="鳳凰資訊">
+    <title>香港新視點</title>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226174500 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 1700</title>
+  </programme>
+  <programme start="20261226174500 +0800" stop="20261226180000 +0800" channel="鳳凰資訊">
+    <title>我的香港故事</title>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226182700 +0800" channel="鳳凰資訊">
+    <title>陽光保險 鳳凰焦點新聞 1800</title>
+  </programme>
+  <programme start="20261226182700 +0800" stop="20261226183000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="鳳凰資訊">
     <title>以岭葯業 新聞今日談</title>
   </programme>
-  <programme start="20261224190000 +0800" stop="20261224193000 +0800" channel="鳳凰中文">
-    <title>中國銀行（香港）亞洲財經透視</title>
+  <programme start="20261226190000 +0800" stop="20261226191300 +0800" channel="鳳凰資訊">
+    <title>賽輪輪胎 華聞大直播</title>
   </programme>
-  <programme start="20261224193000 +0800" stop="20261224200000 +0800" channel="鳳凰中文">
-    <title>總編輯時間</title>
+  <programme start="20261226191300 +0800" stop="20261226191500 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224200000 +0800" stop="20261224203000 +0800" channel="鳳凰中文">
-    <title>濰柴動力 鳳凰大視野</title>
+  <programme start="20261226191500 +0800" stop="20261226200000 +0800" channel="鳳凰資訊">
+    <title>中國建設銀行 中國深度財經</title>
   </programme>
-  <programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="鳳凰中文">
-    <title>鳳凰衝擊播: 中遠海運 風雲對話</title>
+  <programme start="20261226200000 +0800" stop="20261226202700 +0800" channel="鳳凰資訊">
+    <title>陽光保險 鳳凰焦點新聞 2000</title>
   </programme>
-  <programme start="20261224210000 +0800" stop="20261224215500 +0800" channel="鳳凰中文">
+  <programme start="20261226202700 +0800" stop="20261226203000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226203000 +0800" stop="20261226210000 +0800" channel="鳳凰資訊">
+    <title>口子窖 問答神州</title>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226215500 +0800" channel="鳳凰資訊">
     <title>時事直通車</title>
   </programme>
-  <programme start="20261224215500 +0800" stop="20261224220000 +0800" channel="鳳凰中文">
+  <programme start="20261226215500 +0800" stop="20261226220000 +0800" channel="鳳凰資訊">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="鳳凰中文">
-    <title>華潤 鳳凰聚焦</title>
+  <programme start="20261226220000 +0800" stop="20261226222700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 2200</title>
   </programme>
-  <programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="鳳凰中文">
-    <title>中國太平 鳳凰全球連線</title>
+  <programme start="20261226222700 +0800" stop="20261226223000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="鳳凰中文">
-    <title>中國銀行（香港）亞洲財經透視</title>
-  </programme>
-  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="鳳凰中文">
+  <programme start="20261226223000 +0800" stop="20261226230000 +0800" channel="鳳凰資訊">
     <title>以岭葯業 新聞今日談</title>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261226232700 +0800" channel="鳳凰資訊">
+    <title>鳳凰正點播報 2300</title>
+  </programme>
+  <programme start="20261226232700 +0800" stop="20261226233000 +0800" channel="鳳凰資訊">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226233000 +0800" stop="20261226155959 +0800" channel="鳳凰資訊">
+    <title>香港新視點</title>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225005700 +0800" channel="鳳凰中文">
     <title>鳳凰洲際快車</title>
@@ -681,155 +537,155 @@
   <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="鳳凰中文">
     <title>中國銀行（香港）亞洲財經透視</title>
   </programme>
-  <programme start="20261225233000 +0800" stop="20261225155959 +0800" channel="鳳凰中文">
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="鳳凰中文">
     <title>以岭葯業 新聞今日談</title>
   </programme>
-  <programme start="20261224000000 +0800" stop="20261224003000 +0800" channel="鳳凰香港">
-    <title>華潤 鳳凰聚焦</title>
+  <programme start="20261226000000 +0800" stop="20261226005700 +0800" channel="鳳凰中文">
+    <title>鳳凰洲際快車</title>
   </programme>
-  <programme start="20261224003000 +0800" stop="20261224010000 +0800" channel="鳳凰香港">
+  <programme start="20261226005700 +0800" stop="20261226010000 +0800" channel="鳳凰中文">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="鳳凰中文">
+    <title>有報天天讀</title>
+  </programme>
+  <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="鳳凰中文">
+    <title>濰柴動力 鳳凰大視野</title>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="鳳凰中文">
+    <title>紀錄大時代</title>
+  </programme>
+  <programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="鳳凰中文">
+    <title>中國銀行（香港）亞洲財經透視</title>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226033000 +0800" channel="鳳凰中文">
     <title>以岭葯業 新聞今日談</title>
   </programme>
-  <programme start="20261224010000 +0800" stop="20261224013000 +0800" channel="鳳凰香港">
-    <title>時事亮亮點</title>
-  </programme>
-  <programme start="20261224013000 +0800" stop="20261224020000 +0800" channel="鳳凰香港">
-    <title>時事大破解</title>
-  </programme>
-  <programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="鳳凰香港">
-    <title>鳳凰全球連線</title>
-  </programme>
-  <programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="鳳凰香港">
-    <title>鳳凰大視野</title>
-  </programme>
-  <programme start="20261224030000 +0800" stop="20261224033000 +0800" channel="鳳凰香港">
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="鳳凰中文">
     <title>華潤 鳳凰聚焦</title>
   </programme>
-  <programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="鳳凰香港">
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="鳳凰中文">
+    <title>冷暖人生</title>
+  </programme>
+  <programme start="20261226043000 +0800" stop="20261226050000 +0800" channel="鳳凰中文">
+    <title>中國太平 鳳凰全球連線</title>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226053000 +0800" channel="鳳凰中文">
+    <title>有報天天讀</title>
+  </programme>
+  <programme start="20261226053000 +0800" stop="20261226060000 +0800" channel="鳳凰中文">
+    <title>鳳凰衝擊播: 空間觀策</title>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226063000 +0800" channel="鳳凰中文">
+    <title>紀錄大時代</title>
+  </programme>
+  <programme start="20261226063000 +0800" stop="20261226070000 +0800" channel="鳳凰中文">
     <title>總編輯時間</title>
   </programme>
-  <programme start="20261224040000 +0800" stop="20261224043000 +0800" channel="鳳凰香港">
-    <title>時事亮亮點</title>
+  <programme start="20261226070000 +0800" stop="20261226075500 +0800" channel="鳳凰中文">
+    <title>長隆 鳳凰早班車</title>
   </programme>
-  <programme start="20261224043000 +0800" stop="20261224050000 +0800" channel="鳳凰香港">
-    <title>近觀中國</title>
-  </programme>
-  <programme start="20261224050000 +0800" stop="20261224053000 +0800" channel="鳳凰香港">
-    <title>時事大破解</title>
-  </programme>
-  <programme start="20261224053000 +0800" stop="20261224060000 +0800" channel="鳳凰香港">
-    <title>以岭葯業 新聞今日談</title>
-  </programme>
-  <programme start="20261224060000 +0800" stop="20261224063000 +0800" channel="鳳凰香港">
-    <title>石評天下</title>
-  </programme>
-  <programme start="20261224063000 +0800" stop="20261224070000 +0800" channel="鳳凰香港">
-    <title>鳳凰大視野</title>
-  </programme>
-  <programme start="20261224070000 +0800" stop="20261224075700 +0800" channel="鳳凰香港">
-    <title>鳳凰早班車</title>
-  </programme>
-  <programme start="20261224075700 +0800" stop="20261224080000 +0800" channel="鳳凰香港">
+  <programme start="20261226075500 +0800" stop="20261226080000 +0800" channel="鳳凰中文">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224080000 +0800" stop="20261224085700 +0800" channel="鳳凰香港">
-    <title>鳳凰早班車</title>
+  <programme start="20261226080000 +0800" stop="20261226085500 +0800" channel="鳳凰中文">
+    <title>長隆 鳳凰早班車</title>
   </programme>
-  <programme start="20261224085700 +0800" stop="20261224090000 +0800" channel="鳳凰香港">
+  <programme start="20261226085500 +0800" stop="20261226090000 +0800" channel="鳳凰中文">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224090000 +0800" stop="20261224093000 +0800" channel="鳳凰香港">
-    <title>總編輯時間</title>
+  <programme start="20261226090000 +0800" stop="20261226093000 +0800" channel="鳳凰中文">
+    <title>中國太平 鳳凰全球連線</title>
   </programme>
-  <programme start="20261224093000 +0800" stop="20261224100000 +0800" channel="鳳凰香港">
-    <title>時事亮亮點</title>
+  <programme start="20261226093000 +0800" stop="20261226100000 +0800" channel="鳳凰中文">
+    <title>濰柴動力 鳳凰大視野</title>
   </programme>
-  <programme start="20261224100000 +0800" stop="20261224103000 +0800" channel="鳳凰香港">
-    <title>近觀中國</title>
+  <programme start="20261226100000 +0800" stop="20261226105700 +0800" channel="鳳凰中文">
+    <title>鳳凰正點播報 1000</title>
   </programme>
-  <programme start="20261224103000 +0800" stop="20261224110000 +0800" channel="鳳凰香港">
-    <title>鳳凰大視野</title>
+  <programme start="20261226105700 +0800" stop="20261226110000 +0800" channel="鳳凰中文">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224110000 +0800" stop="20261224113000 +0800" channel="鳳凰香港">
-    <title>時事大破解</title>
-  </programme>
-  <programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="鳳凰香港">
+  <programme start="20261226110000 +0800" stop="20261226113000 +0800" channel="鳳凰中文">
     <title>華潤 鳳凰聚焦</title>
   </programme>
-  <programme start="20261224120000 +0800" stop="20261224125500 +0800" channel="鳳凰香港">
-    <title>鳳凰午間專列</title>
+  <programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="鳳凰中文">
+    <title>文化大觀園</title>
   </programme>
-  <programme start="20261224125500 +0800" stop="20261224130000 +0800" channel="鳳凰香港">
+  <programme start="20261226120000 +0800" stop="20261226125500 +0800" channel="鳳凰中文">
+    <title>中國旅遊集團 中旅松花湖度假區 鳳凰午間專列</title>
+  </programme>
+  <programme start="20261226125500 +0800" stop="20261226130000 +0800" channel="鳳凰中文">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224130000 +0800" stop="20261224135700 +0800" channel="鳳凰香港">
-    <title>午間快綫</title>
-  </programme>
-  <programme start="20261224135700 +0800" stop="20261224140000 +0800" channel="鳳凰香港">
-    <title>鳳凰氣象站</title>
-  </programme>
-  <programme start="20261224140000 +0800" stop="20261224143000 +0800" channel="鳳凰香港">
+  <programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="鳳凰中文">
     <title>總編輯時間</title>
   </programme>
-  <programme start="20261224143000 +0800" stop="20261224150000 +0800" channel="鳳凰香港">
-    <title>時事亮亮點</title>
+  <programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="鳳凰中文">
+    <title>香港新視點</title>
   </programme>
-  <programme start="20261224150000 +0800" stop="20261224153000 +0800" channel="鳳凰香港">
-    <title>近觀中國</title>
+  <programme start="20261226140000 +0800" stop="20261226141500 +0800" channel="鳳凰中文">
+    <title>我的香港故事</title>
   </programme>
-  <programme start="20261224153000 +0800" stop="20261224160000 +0800" channel="鳳凰香港">
-    <title>時事大破解</title>
+  <programme start="20261226141500 +0800" stop="20261226143000 +0800" channel="鳳凰中文">
+    <title>我的香港故事</title>
   </programme>
-  <programme start="20261224160000 +0800" stop="20261224163000 +0800" channel="鳳凰香港">
-    <title>鳳凰大視野</title>
+  <programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="鳳凰中文">
+    <title>濰柴動力 鳳凰大視野</title>
   </programme>
-  <programme start="20261224163000 +0800" stop="20261224170000 +0800" channel="鳳凰香港">
-    <title>我們和牠們</title>
+  <programme start="20261226150000 +0800" stop="20261226155700 +0800" channel="鳳凰中文">
+    <title>鳳凰正點播報 1500</title>
   </programme>
-  <programme start="20261224170000 +0800" stop="20261224173000 +0800" channel="鳳凰香港">
-    <title>華潤 鳳凰聚焦</title>
+  <programme start="20261226155700 +0800" stop="20261226160000 +0800" channel="鳳凰中文">
+    <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224173000 +0800" stop="20261224180000 +0800" channel="鳳凰香港">
-    <title>香港熱廚房</title>
+  <programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="鳳凰中文">
+    <title>鳳凰衝擊播: 空間觀策</title>
   </programme>
-  <programme start="20261224180000 +0800" stop="20261224182700 +0800" channel="鳳凰香港">
+  <programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="鳳凰中文">
+    <title>紀錄大時代</title>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="鳳凰中文">
+    <title>中國茅台 近觀中國</title>
+  </programme>
+  <programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="鳳凰中文">
+    <title>築夢天下</title>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226182700 +0800" channel="鳳凰中文">
     <title>鳳凰焦點新聞 1800</title>
   </programme>
-  <programme start="20261224182700 +0800" stop="20261224183000 +0800" channel="鳳凰香港">
+  <programme start="20261226182700 +0800" stop="20261226183000 +0800" channel="鳳凰中文">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224183000 +0800" stop="20261224190000 +0800" channel="鳳凰香港">
+  <programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="鳳凰中文">
     <title>以岭葯業 新聞今日談</title>
   </programme>
-  <programme start="20261224190000 +0800" stop="20261224200000 +0800" channel="鳳凰香港">
-    <title>全球新聞報道</title>
+  <programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="鳳凰中文">
+    <title>我們和牠們</title>
   </programme>
-  <programme start="20261224200000 +0800" stop="20261224202800 +0800" channel="鳳凰香港">
-    <title>時事大破解</title>
+  <programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="鳳凰中文">
+    <title>玉柴機器 石評天下</title>
   </programme>
-  <programme start="20261224202800 +0800" stop="20261224203000 +0800" channel="鳳凰香港">
-    <title>中國銀行（香港）直達大灣區</title>
+  <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="鳳凰中文">
+    <title>冷暖人生</title>
   </programme>
-  <programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="鳳凰香港">
-    <title>軍情觀察室</title>
+  <programme start="20261226203000 +0800" stop="20261226210000 +0800" channel="鳳凰中文">
+    <title>漫長的顯影</title>
   </programme>
-  <programme start="20261224210000 +0800" stop="20261224215500 +0800" channel="鳳凰香港">
+  <programme start="20261226210000 +0800" stop="20261226215500 +0800" channel="鳳凰中文">
     <title>時事直通車</title>
   </programme>
-  <programme start="20261224215500 +0800" stop="20261224220000 +0800" channel="鳳凰香港">
+  <programme start="20261226215500 +0800" stop="20261226220000 +0800" channel="鳳凰中文">
     <title>鳳凰氣象站</title>
   </programme>
-  <programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="鳳凰香港">
-    <title>晚間專綫</title>
+  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="鳳凰中文">
+    <title>皇牌大放送</title>
   </programme>
-  <programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="鳳凰香港">
-    <title>鳳凰全球連線</title>
+  <programme start="20261226230000 +0800" stop="20261226233000 +0800" channel="鳳凰中文">
+    <title>玉柴機器 石評天下</title>
   </programme>
-  <programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="鳳凰香港">
-    <title>總編輯時間</title>
-  </programme>
-  <programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="鳳凰香港">
-    <title>中國銀行（香港）亞洲財經透視</title>
+  <programme start="20261226233000 +0800" stop="20261226155959 +0800" channel="鳳凰中文">
+    <title>以岭葯業 新聞今日談</title>
   </programme>
   <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="鳳凰香港">
     <title>華潤 鳳凰聚焦</title>
@@ -978,7 +834,145 @@
   <programme start="20261225230000 +0800" stop="20261225233000 +0800" channel="鳳凰香港">
     <title>總編輯時間</title>
   </programme>
-  <programme start="20261225233000 +0800" stop="20261225155959 +0800" channel="鳳凰香港">
+  <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="鳳凰香港">
     <title>中國銀行（香港）亞洲財經透視</title>
+  </programme>
+  <programme start="20261226000000 +0800" stop="20261226003000 +0800" channel="鳳凰香港">
+    <title>華潤 鳳凰聚焦</title>
+  </programme>
+  <programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="鳳凰香港">
+    <title>以岭葯業 新聞今日談</title>
+  </programme>
+  <programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="鳳凰香港">
+    <title>風雲對話</title>
+  </programme>
+  <programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="鳳凰香港">
+    <title>時事大破解</title>
+  </programme>
+  <programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="鳳凰香港">
+    <title>鳳凰全球連線</title>
+  </programme>
+  <programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="鳳凰香港">
+    <title>鳳凰大視野</title>
+  </programme>
+  <programme start="20261226030000 +0800" stop="20261226033000 +0800" channel="鳳凰香港">
+    <title>華潤 鳳凰聚焦</title>
+  </programme>
+  <programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="鳳凰香港">
+    <title>總編輯時間</title>
+  </programme>
+  <programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="鳳凰香港">
+    <title>風雲對話</title>
+  </programme>
+  <programme start="20261226043000 +0800" stop="20261226050000 +0800" channel="鳳凰香港">
+    <title>空間觀策</title>
+  </programme>
+  <programme start="20261226050000 +0800" stop="20261226053000 +0800" channel="鳳凰香港">
+    <title>時事大破解</title>
+  </programme>
+  <programme start="20261226053000 +0800" stop="20261226060000 +0800" channel="鳳凰香港">
+    <title>以岭葯業 新聞今日談</title>
+  </programme>
+  <programme start="20261226060000 +0800" stop="20261226063000 +0800" channel="鳳凰香港">
+    <title>近觀中國</title>
+  </programme>
+  <programme start="20261226063000 +0800" stop="20261226070000 +0800" channel="鳳凰香港">
+    <title>鳳凰大視野</title>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226075500 +0800" channel="鳳凰香港">
+    <title>鳳凰早班車</title>
+  </programme>
+  <programme start="20261226075500 +0800" stop="20261226080000 +0800" channel="鳳凰香港">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226080000 +0800" stop="20261226085500 +0800" channel="鳳凰香港">
+    <title>鳳凰早班車</title>
+  </programme>
+  <programme start="20261226085500 +0800" stop="20261226090000 +0800" channel="鳳凰香港">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226090000 +0800" stop="20261226093000 +0800" channel="鳳凰香港">
+    <title>總編輯時間</title>
+  </programme>
+  <programme start="20261226093000 +0800" stop="20261226100000 +0800" channel="鳳凰香港">
+    <title>風雲對話</title>
+  </programme>
+  <programme start="20261226100000 +0800" stop="20261226103000 +0800" channel="鳳凰香港">
+    <title>空間觀策</title>
+  </programme>
+  <programme start="20261226103000 +0800" stop="20261226110000 +0800" channel="鳳凰香港">
+    <title>鳳凰大視野</title>
+  </programme>
+  <programme start="20261226110000 +0800" stop="20261226113000 +0800" channel="鳳凰香港">
+    <title>時事大破解</title>
+  </programme>
+  <programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="鳳凰香港">
+    <title>華潤 鳳凰聚焦</title>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226125500 +0800" channel="鳳凰香港">
+    <title>鳳凰午間專列</title>
+  </programme>
+  <programme start="20261226125500 +0800" stop="20261226130000 +0800" channel="鳳凰香港">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226130000 +0800" stop="20261226135700 +0800" channel="鳳凰香港">
+    <title>午間快綫</title>
+  </programme>
+  <programme start="20261226135700 +0800" stop="20261226140000 +0800" channel="鳳凰香港">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="鳳凰香港">
+    <title>總編輯時間</title>
+  </programme>
+  <programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="鳳凰香港">
+    <title>風雲對話</title>
+  </programme>
+  <programme start="20261226150000 +0800" stop="20261226153000 +0800" channel="鳳凰香港">
+    <title>空間觀策</title>
+  </programme>
+  <programme start="20261226153000 +0800" stop="20261226160000 +0800" channel="鳳凰香港">
+    <title>時事大破解</title>
+  </programme>
+  <programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="鳳凰香港">
+    <title>鳳凰大視野</title>
+  </programme>
+  <programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="鳳凰香港">
+    <title>文化大觀園</title>
+  </programme>
+  <programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="鳳凰香港">
+    <title>華潤 鳳凰聚焦</title>
+  </programme>
+  <programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="鳳凰香港">
+    <title>別有洞天</title>
+  </programme>
+  <programme start="20261226180000 +0800" stop="20261226182700 +0800" channel="鳳凰香港">
+    <title>鳳凰焦點新聞 1800</title>
+  </programme>
+  <programme start="20261226182700 +0800" stop="20261226183000 +0800" channel="鳳凰香港">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="鳳凰香港">
+    <title>以岭葯業 新聞今日談</title>
+  </programme>
+  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="鳳凰香港">
+    <title>全球新聞報道</title>
+  </programme>
+  <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="鳳凰香港">
+    <title>香港新視點</title>
+  </programme>
+  <programme start="20261226203000 +0800" stop="20261226210000 +0800" channel="鳳凰香港">
+    <title>時事三對論</title>
+  </programme>
+  <programme start="20261226210000 +0800" stop="20261226215500 +0800" channel="鳳凰香港">
+    <title>時事直通車</title>
+  </programme>
+  <programme start="20261226215500 +0800" stop="20261226220000 +0800" channel="鳳凰香港">
+    <title>鳳凰氣象站</title>
+  </programme>
+  <programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="鳳凰香港">
+    <title>難忘經典系列:  大名鼎鼎靚聲唱家班演唱會</title>
+  </programme>
+  <programme start="20261226230000 +0800" stop="20261226155959 +0800" channel="鳳凰香港">
+    <title>皇牌大放送</title>
   </programme>
 </tv>

@@ -87,14 +87,14 @@ GRTN生活频道
 体育休闲
 优漫卡通
 江苏国际
-山东卫视
-齐鲁频道
-山东生活频道
-山东体育休闲频道
-山东综艺频道
-山东农科频道
-山东文旅频道
 山东少儿频道
+MyVideo体育台
+DAZN体育台
+博斯运动一台
+博斯网球台
+博斯高球台
+智林体育台
+甘霖体育台
 TVBS新闻台
 民视新闻台
 东森新闻
@@ -107,13 +107,6 @@ FRANCE 24
 亚洲新闻台
 NHK新闻资讯台
 德国之声电视台
-DAZN体育台
-MyVideo体育台
-博斯运动一台
-博斯网球台
-博斯高球台
-智林体育台
-甘霖体育台
 CBeebies
 MOMO亲子台
 BBC Earth
@@ -143,6 +136,7 @@ mbc 2
 福建文旅体育
 福建少儿频道
 海峡卫视
+2026 SBS歌谣大战 30th
 TVBS 55 新闻台
 TVBS 56
 台视新闻
@@ -191,7 +185,6 @@ Good TV
 龙华偶像台
 我们与恶的距离S1
 八尺门的辩护人
-俗女养成记S1
 让我看见你是谁
 16个夏天
 加油喜事
@@ -219,7 +212,6 @@ Good TV
 九州缥缈录
 陆贞传奇
 锦衣夜行
-向风而行
 时光之城
 恋人的谎言
 母仪天下
@@ -315,6 +307,7 @@ cgtn英文记录片
 辽宁卫视
 安徽卫视
 河北卫视
+山东卫视
 天津卫视
 吉林卫视
 陕西卫视
@@ -1533,9 +1526,11 @@ Stadium Astro
 ARENA BOLA
 ARENA BOLA 2
 Sukan+
+Astro Premier League 4
 Astro Grandstand
 Astro Premier League
 Astro Premier League 2
+Astro Premier League 3
 Astro Football
 Astro Badminton
 Astro Sports Plus
@@ -1592,3 +1587,4 @@ RTVI US FAST
 Black Enterprise Streaming Network
 EntrepreneurTV
 Valuetainment
+UATV Espa?ol

@@ -4,94 +4,6 @@
 <channel id="HOY 76"><display-name lang="zh">HOY 76</display-name></channel>
 <channel id="HOY 77"><display-name lang="zh">HOY 77</display-name></channel>
 <channel id="HOY 78"><display-name lang="zh">HOY 78</display-name></channel>
-<programme start="20261224013500 +0800" stop="20261224030500 +0800" channel="HOY 76">
-<title lang="zh">東亞超級籃球聯賽-香港東方 對 琉球黃金帝王</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224030500 +0800" stop="20261224040000 +0800" channel="HOY 76">
-<title lang="zh">Bloomberg 時段</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224040000 +0800" stop="20261224050000 +0800" channel="HOY 76">
-<title lang="zh">Bloomberg 時段</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224050000 +0800" stop="20261224060000 +0800" channel="HOY 76">
-<title lang="zh">Bloomberg 時段</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224060000 +0800" stop="20261224070000 +0800" channel="HOY 76">
-<title lang="zh">亞洲利曼盃</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224070000 +0800" stop="20261224080000 +0800" channel="HOY 76">
-<title lang="zh">CGTN 時段</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224080000 +0800" stop="20261224090000 +0800" channel="HOY 76">
-<title lang="zh">CGTN 時段</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224090000 +0800" stop="20261224110000 +0800" channel="HOY 76">
-<title lang="zh">瑞典超級足球聯賽- 加爾斯 對 華斯特拉斯</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224110000 +0800" stop="20261224130000 +0800" channel="HOY 76">
-<title lang="zh">亞洲聯賽冠軍盃二級聯賽-傑志  對  古晉城</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224130000 +0800" stop="20261224140000 +0800" channel="HOY 76">
-<title lang="zh">亞洲勒芒系列賽</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224140000 +0800" stop="20261224143000 +0800" channel="HOY 76">
-<title lang="zh">大眾參與 2026</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224143000 +0800" stop="20261224150000 +0800" channel="HOY 76">
-<title lang="zh">A-League 女足最精彩</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224150000 +0800" stop="20261224170000 +0800" channel="HOY 76">
-<title lang="zh">阿根廷甲組足球聯賽次階段附加賽準決賽-河床 對 獨立隊</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224170000 +0800" stop="20261224185500 +0800" channel="HOY 76">
-<title lang="zh">東亞超級籃球聯賽-台北富邦勇士  對 長崎維爾卡</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224185500 +0800" stop="20261224205000 +0800" channel="HOY 76">
-<title lang="zh">泰國甲組足球聯賽- 帕塔尼 對  春武里</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224205000 +0800" stop="20261224213500 +0800" channel="HOY 76">
-<title lang="zh">阿聯酋職業足球聯賽-阿爾納沙 對 科爾法簡</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224213500 +0800" stop="20261224215000 +0800" channel="HOY 76">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224215000 +0800" stop="20261224225000 +0800" channel="HOY 76">
-<title lang="zh">阿聯酋職業足球聯賽-阿爾納沙 對 科爾法簡</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224225000 +0800" stop="20261224230000 +0800" channel="HOY 76">
-<title lang="zh">Bloomberg 時段</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224230000 +0800" stop="20261224231500 +0800" channel="HOY 76">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224231500 +0800" stop="20261224233000 +0800" channel="HOY 76">
-<title lang="zh">Bloomberg 時段</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224233000 +0800" stop="20261225013500 +0800" channel="HOY 76">
-<title lang="zh">阿聯酋職業足球聯賽-FC沙迦  對  艾阿恩</title>
-<desc lang="zh"></desc>
-</programme>
 <programme start="20261225013500 +0800" stop="20261225020000 +0800" channel="HOY 76">
 <title lang="zh">Bloomberg 時段</title>
 <desc lang="zh"></desc>
@@ -180,176 +92,100 @@
 <title lang="zh">阿聯酋職業足球聯賽- 杜拜艾阿里 對   阿爾華達</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224001500 +0800" stop="20261224014500 +0800" channel="HOY 77">
-<title lang="zh">HOY 枱啦</title>
+<programme start="20261226013500 +0800" stop="20261226020000 +0800" channel="HOY 76">
+<title lang="zh">Bloomberg 時段</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224014500 +0800" stop="20261224021500 +0800" channel="HOY 77">
-<title lang="zh">東呃西騙</title>
+<programme start="20261226020000 +0800" stop="20261226030000 +0800" channel="HOY 76">
+<title lang="zh">Bloomberg 時段</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224021500 +0800" stop="20261224024500 +0800" channel="HOY 77">
-<title lang="zh">收舖後的秘密</title>
+<programme start="20261226030000 +0800" stop="20261226040000 +0800" channel="HOY 76">
+<title lang="zh">Bloomberg 時段</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224024500 +0800" stop="20261224030000 +0800" channel="HOY 77">
-<title lang="zh">HOY娛樂</title>
+<programme start="20261226040000 +0800" stop="20261226050000 +0800" channel="HOY 76">
+<title lang="zh">Bloomberg 時段</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224030000 +0800" stop="20261224060000 +0800" channel="HOY 77">
-<title lang="zh">魚樂無限</title>
+<programme start="20261226050000 +0800" stop="20261226060000 +0800" channel="HOY 76">
+<title lang="zh">Bloomberg 時段</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224060000 +0800" stop="20261224070000 +0800" channel="HOY 77">
-<title lang="zh">長相思 第一季</title>
+<programme start="20261226060000 +0800" stop="20261226070000 +0800" channel="HOY 76">
+<title lang="zh">亞洲勒芒系列賽</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224070000 +0800" stop="20261224073000 +0800" channel="HOY 77">
-<title lang="zh">HOY始做運動</title>
+<programme start="20261226070000 +0800" stop="20261226080000 +0800" channel="HOY 76">
+<title lang="zh">CGTN 時段</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224073000 +0800" stop="20261224080000 +0800" channel="HOY 77">
-<title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
+<programme start="20261226080000 +0800" stop="20261226090000 +0800" channel="HOY 76">
+<title lang="zh">CGTN 時段</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224080000 +0800" stop="20261224082500 +0800" channel="HOY 77">
-<title lang="zh">Cable早晨</title>
+<programme start="20261226090000 +0800" stop="20261226110000 +0800" channel="HOY 76">
+<title lang="zh">瑞典超級足球聯賽-哈馬比  對  哥登堡</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224082500 +0800" stop="20261224083000 +0800" channel="HOY 77">
-<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<programme start="20261226110000 +0800" stop="20261226130000 +0800" channel="HOY 76">
+<title lang="zh">亞洲聯賽冠軍盃二級聯賽-哈列迪亞  對 科威特SC</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224083000 +0800" stop="20261224085500 +0800" channel="HOY 77">
-<title lang="zh">Cable早晨</title>
+<programme start="20261226130000 +0800" stop="20261226150000 +0800" channel="HOY 76">
+<title lang="zh">沙特職業足球聯賽-艾科魯特 對 希拉爾</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224085500 +0800" stop="20261224090000 +0800" channel="HOY 77">
-<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<programme start="20261226150000 +0800" stop="20261226160000 +0800" channel="HOY 76">
+<title lang="zh">2026 FIM 世界越野摩托錦標賽</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224090000 +0800" stop="20261224093000 +0800" channel="HOY 77">
-<title lang="zh">東呃西騙</title>
+<programme start="20261226160000 +0800" stop="20261226180000 +0800" channel="HOY 76">
+<title lang="zh">東亞超級籃球聯賽-香港東方 對 桃園領航猿</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224093000 +0800" stop="20261224100000 +0800" channel="HOY 77">
-<title lang="zh">非一般婚禮</title>
+<programme start="20261226180000 +0800" stop="20261226182500 +0800" channel="HOY 76">
+<title lang="zh">第46屆黃金海岸馬拉松精華</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224100000 +0800" stop="20261224103000 +0800" channel="HOY 77">
-<title lang="zh">HOY始做運動</title>
+<programme start="20261226182500 +0800" stop="20261226185000 +0800" channel="HOY 76">
+<title lang="zh">第46屆黃金海岸馬拉松精華</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224103000 +0800" stop="20261224110000 +0800" channel="HOY 77">
-<title lang="zh">犯罪者們</title>
+<programme start="20261226185000 +0800" stop="20261226190000 +0800" channel="HOY 76">
+<title lang="zh">香港設計中心 呈獻：DFA設計獎2026</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224110000 +0800" stop="20261224120000 +0800" channel="HOY 77">
-<title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪</title>
+<programme start="20261226190000 +0800" stop="20261226193000 +0800" channel="HOY 76">
+<title lang="zh">歐洲大觀</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224120000 +0800" stop="20261224122500 +0800" channel="HOY 77">
-<title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
+<programme start="20261226193000 +0800" stop="20261226194500 +0800" channel="HOY 76">
+<title lang="zh">有線新聞</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224122500 +0800" stop="20261224123000 +0800" channel="HOY 77">
-<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<programme start="20261226194500 +0800" stop="20261226195500 +0800" channel="HOY 76">
+<title lang="zh">Green Touch</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="HOY 77">
-<title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
+<programme start="20261226195500 +0800" stop="20261226220000 +0800" channel="HOY 76">
+<title lang="zh">2026-2027賽季全國男⼦籃球聯賽-香港金牛 對 重慶蘇科雄獅</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224130000 +0800" stop="20261224133000 +0800" channel="HOY 77">
-<title lang="zh">一線搜查</title>
+<programme start="20261226220000 +0800" stop="20261226230000 +0800" channel="HOY 76">
+<title lang="zh">世界市場-亞洲</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="HOY 77">
-<title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title>
+<programme start="20261226230000 +0800" stop="20261226231500 +0800" channel="HOY 76">
+<title lang="zh">有線新聞</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224140000 +0800" stop="20261224142500 +0800" channel="HOY 77">
-<title lang="zh">港怡醫療呈獻 : 健康關注組</title>
+<programme start="20261226231500 +0800" stop="20261226233000 +0800" channel="HOY 76">
+<title lang="zh">Sports Life</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224142500 +0800" stop="20261224143000 +0800" channel="HOY 77">
-<title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224143000 +0800" stop="20261224160000 +0800" channel="HOY 77">
-<title lang="zh">HOY 枱啦</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224160000 +0800" stop="20261224163000 +0800" channel="HOY 77">
-<title lang="zh">恐龍大牧場</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224163000 +0800" stop="20261224170000 +0800" channel="HOY 77">
-<title lang="zh">神勇小白鼠</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224170000 +0800" stop="20261224173000 +0800" channel="HOY 77">
-<title lang="zh">友夫日記</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224173000 +0800" stop="20261224180000 +0800" channel="HOY 77">
-<title lang="zh">嵐美與阿寶</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224180000 +0800" stop="20261224185500 +0800" channel="HOY 77">
-<title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224185500 +0800" stop="20261224190000 +0800" channel="HOY 77">
-<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224190000 +0800" stop="20261224192000 +0800" channel="HOY 77">
-<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224192000 +0800" stop="20261224193000 +0800" channel="HOY 77">
-<title lang="zh">28Hse 搵樓App 特約 : 每日樓市</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224193000 +0800" stop="20261224200000 +0800" channel="HOY 77">
-<title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224200000 +0800" stop="20261224203000 +0800" channel="HOY 77">
-<title lang="zh">X Wallet 呈獻 : 你的保安 李寶安</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="HOY 77">
-<title lang="zh">一線搜查</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224210000 +0800" stop="20261224213000 +0800" channel="HOY 77">
-<title lang="zh">foodpanda 呈獻 : 煮題COOK之香港滋味</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224213000 +0800" stop="20261224215200 +0800" channel="HOY 77">
-<title lang="zh">港怡醫療呈獻 : 健康關注組</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224215200 +0800" stop="20261224220000 +0800" channel="HOY 77">
-<title lang="zh">周大福人壽呈獻 : 健康每一步</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="HOY 77">
-<title lang="zh">犯罪者們</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224223000 +0800" stop="20261224233000 +0800" channel="HOY 77">
-<title lang="zh">UA亞洲聯合財務呈獻: 亞洲劇場 : 殺手媽咪</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224233000 +0800" stop="20261224234500 +0800" channel="HOY 77">
-<title lang="zh">HOY娛樂</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224234500 +0800" stop="20261225003000 +0800" channel="HOY 77">
-<title lang="zh">Better Together</title>
+<programme start="20261226233000 +0800" stop="20261227000000 +0800" channel="HOY 76">
+<title lang="zh">In Good Shape</title>
 <desc lang="zh"></desc>
 </programme>
 <programme start="20261225003000 +0800" stop="20261225020000 +0800" channel="HOY 77">
@@ -520,212 +356,172 @@
 <title lang="zh">晚安晚安</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224000000 +0800" stop="20261224003000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226004500 +0800" stop="20261226021500 +0800" channel="HOY 77">
+<title lang="zh">HOY 枱啦</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224003000 +0800" stop="20261224010000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226021500 +0800" stop="20261226024500 +0800" channel="HOY 77">
+<title lang="zh">開飯啦聖誕</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224010000 +0800" stop="20261224013000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226024500 +0800" stop="20261226030000 +0800" channel="HOY 77">
+<title lang="zh">HOY娛樂</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224013000 +0800" stop="20261224020000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226030000 +0800" stop="20261226060000 +0800" channel="HOY 77">
+<title lang="zh">魚樂無限</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224020000 +0800" stop="20261224023000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226060000 +0800" stop="20261226065500 +0800" channel="HOY 77">
+<title lang="zh">道地生豆乳特約 : 健康原因講多D</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224023000 +0800" stop="20261224030000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224030000 +0800" stop="20261224033000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224033000 +0800" stop="20261224040000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224040000 +0800" stop="20261224043000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224043000 +0800" stop="20261224050000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224050000 +0800" stop="20261224053000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224053000 +0800" stop="20261224060000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224060000 +0800" stop="20261224063000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224063000 +0800" stop="20261224070000 +0800" channel="HOY 78">
-<title lang="zh">一線搜查</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224070000 +0800" stop="20261224073000 +0800" channel="HOY 78">
-<title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224073000 +0800" stop="20261224080000 +0800" channel="HOY 78">
-<title lang="zh">Cable早晨 及 周大福人壽特約：天氣全視覺</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224080000 +0800" stop="20261224082500 +0800" channel="HOY 78">
-<title lang="zh">Cable 早晨</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224082500 +0800" stop="20261224083000 +0800" channel="HOY 78">
+<programme start="20261226065500 +0800" stop="20261226070000 +0800" channel="HOY 77">
 <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224083000 +0800" stop="20261224085500 +0800" channel="HOY 78">
-<title lang="zh">Cable 早晨</title>
+<programme start="20261226070000 +0800" stop="20261226073000 +0800" channel="HOY 77">
+<title lang="zh">發酵魔法</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224085500 +0800" stop="20261224090000 +0800" channel="HOY 78">
+<programme start="20261226073000 +0800" stop="20261226080000 +0800" channel="HOY 77">
+<title lang="zh">地膽帶路日本遊</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226080000 +0800" stop="20261226083000 +0800" channel="HOY 77">
+<title lang="zh">領廚爭霸戰</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226083000 +0800" stop="20261226085500 +0800" channel="HOY 77">
+<title lang="zh">邊走邊煮滋味行</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226085500 +0800" stop="20261226090000 +0800" channel="HOY 77">
 <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224090000 +0800" stop="20261224100000 +0800" channel="HOY 78">
-<title lang="zh">股市直播室</title>
+<programme start="20261226090000 +0800" stop="20261226093000 +0800" channel="HOY 77">
+<title lang="zh">開飯啦聖誕</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224100000 +0800" stop="20261224112500 +0800" channel="HOY 78">
-<title lang="zh">時事HOY角度</title>
+<programme start="20261226093000 +0800" stop="20261226100000 +0800" channel="HOY 77">
+<title lang="zh">知整發電男</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224112500 +0800" stop="20261224113000 +0800" channel="HOY 78">
-<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<programme start="20261226100000 +0800" stop="20261226110000 +0800" channel="HOY 77">
+<title lang="zh">立邦抗甲醛淨味兒童漆系列特約 : 空間改造王</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224113000 +0800" stop="20261224120000 +0800" channel="HOY 78">
-<title lang="zh">家國天下</title>
+<programme start="20261226110000 +0800" stop="20261226113000 +0800" channel="HOY 77">
+<title lang="zh">愛知‧名古屋亞運回顧</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224120000 +0800" stop="20261224122500 +0800" channel="HOY 78">
+<programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="HOY 77">
+<title lang="zh">女神同行</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226120000 +0800" stop="20261226122500 +0800" channel="HOY 77">
 <title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224122500 +0800" stop="20261224123000 +0800" channel="HOY 78">
+<programme start="20261226122500 +0800" stop="20261226123500 +0800" channel="HOY 77">
 <title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224123000 +0800" stop="20261224130000 +0800" channel="HOY 78">
-<title lang="zh">智‧創未來</title>
+<programme start="20261226123500 +0800" stop="20261226130000 +0800" channel="HOY 77">
+<title lang="zh">地膽帶路日本遊</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224130000 +0800" stop="20261224132500 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="HOY 77">
+<title lang="zh">一線搜查</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224132500 +0800" stop="20261224133000 +0800" channel="HOY 78">
+<programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="HOY 77">
+<title lang="zh">名廚秘方</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="HOY 77">
+<title lang="zh">領廚爭霸戰</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="HOY 77">
+<title lang="zh">我間屋有嘢睇</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226150000 +0800" stop="20261226153000 +0800" channel="HOY 77">
+<title lang="zh">嘻哈馬場</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226153000 +0800" stop="20261226160000 +0800" channel="HOY 77">
+<title lang="zh">少年Z的煩惱</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="HOY 77">
+<title lang="zh">恐龍大牧場</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="HOY 77">
+<title lang="zh">神勇小白鼠</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="HOY 77">
+<title lang="zh">友夫日記</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="HOY 77">
+<title lang="zh">寶可夢 地平線：第三季 - 希望昇空</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226180000 +0800" stop="20261226183000 +0800" channel="HOY 77">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="HOY 77">
+<title lang="zh">開飯啦聖誕</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226190000 +0800" stop="20261226192500 +0800" channel="HOY 77">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226192500 +0800" stop="20261226193000 +0800" channel="HOY 77">
+<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226193000 +0800" stop="20261226200000 +0800" channel="HOY 77">
+<title lang="zh">也好吃</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226200000 +0800" stop="20261226202500 +0800" channel="HOY 77">
+<title lang="zh">西卡防水，放心！特約 : 安居樂業</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226202500 +0800" stop="20261226203000 +0800" channel="HOY 77">
 <title lang="zh">香港保險業聯會呈獻 : Action! 人生保障全就位</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224133000 +0800" stop="20261224140000 +0800" channel="HOY 78">
-<title lang="zh">一線搜查</title>
+<programme start="20261226203000 +0800" stop="20261226213000 +0800" channel="HOY 77">
+<title lang="zh">道地蜂蜜綠茶特約 : 山旮旯睇樓團</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224140000 +0800" stop="20261224143000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226213000 +0800" stop="20261226220000 +0800" channel="HOY 77">
+<title lang="zh">運動關注組</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224143000 +0800" stop="20261224150000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226220000 +0800" stop="20261226223000 +0800" channel="HOY 77">
+<title lang="zh">金牌食相</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224150000 +0800" stop="20261224152500 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226223000 +0800" stop="20261226230000 +0800" channel="HOY 77">
+<title lang="zh">日本罐頭密密食</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224152500 +0800" stop="20261224153000 +0800" channel="HOY 78">
-<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<programme start="20261226230000 +0800" stop="20261226233000 +0800" channel="HOY 77">
+<title lang="zh">HOY娛樂一周</title>
 <desc lang="zh"></desc>
 </programme>
-<programme start="20261224153000 +0800" stop="20261224160000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224160000 +0800" stop="20261224163000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224163000 +0800" stop="20261224170000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224170000 +0800" stop="20261224173000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224173000 +0800" stop="20261224180000 +0800" channel="HOY 78">
-<title lang="zh">家國天下</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224180000 +0800" stop="20261224185500 +0800" channel="HOY 78">
-<title lang="zh">六點1小時新聞 及 周大福人壽特約：天氣全視覺</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224185500 +0800" stop="20261224190000 +0800" channel="HOY 78">
-<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224190000 +0800" stop="20261224192000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224192000 +0800" stop="20261224193000 +0800" channel="HOY 78">
-<title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224193000 +0800" stop="20261224195000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224195000 +0800" stop="20261224200000 +0800" channel="HOY 78">
-<title lang="zh">28Hse搵樓App特約 : 每日樓市</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224200000 +0800" stop="20261224203000 +0800" channel="HOY 78">
-<title lang="zh">一線搜查</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224203000 +0800" stop="20261224210000 +0800" channel="HOY 78">
-<title lang="zh">手語新聞報道</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224210000 +0800" stop="20261224220000 +0800" channel="HOY 78">
-<title lang="zh">九點1小時新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224220000 +0800" stop="20261224223000 +0800" channel="HOY 78">
-<title lang="zh">國際最前線</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224223000 +0800" stop="20261224230000 +0800" channel="HOY 78">
-<title lang="zh">國際最前線</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224230000 +0800" stop="20261224233000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
-<desc lang="zh"></desc>
-</programme>
-<programme start="20261224233000 +0800" stop="20261225000000 +0800" channel="HOY 78">
-<title lang="zh">有線新聞</title>
+<programme start="20261226233000 +0800" stop="20261227000000 +0800" channel="HOY 77">
+<title lang="zh">愛知‧名古屋亞運回顧</title>
 <desc lang="zh"></desc>
 </programme>
 <programme start="20261225000000 +0800" stop="20261225003000 +0800" channel="HOY 78">
@@ -945,6 +741,222 @@
 <desc lang="zh"></desc>
 </programme>
 <programme start="20261225233000 +0800" stop="20261226000000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226000000 +0800" stop="20261226003000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226003000 +0800" stop="20261226010000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226010000 +0800" stop="20261226013000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226013000 +0800" stop="20261226020000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226020000 +0800" stop="20261226023000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226023000 +0800" stop="20261226030000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226030000 +0800" stop="20261226033000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226033000 +0800" stop="20261226040000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226040000 +0800" stop="20261226043000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226043000 +0800" stop="20261226050000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226050000 +0800" stop="20261226053000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226053000 +0800" stop="20261226060000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226060000 +0800" stop="20261226063000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226063000 +0800" stop="20261226070000 +0800" channel="HOY 78">
+<title lang="zh">一線搜查</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226070000 +0800" stop="20261226073000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226073000 +0800" stop="20261226080000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226080000 +0800" stop="20261226083000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226083000 +0800" stop="20261226090000 +0800" channel="HOY 78">
+<title lang="zh">家國天下</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226090000 +0800" stop="20261226092500 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226092500 +0800" stop="20261226093000 +0800" channel="HOY 78">
+<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226093000 +0800" stop="20261226095500 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226095500 +0800" stop="20261226100000 +0800" channel="HOY 78">
+<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226100000 +0800" stop="20261226103000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226103000 +0800" stop="20261226110000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226110000 +0800" stop="20261226113000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226113000 +0800" stop="20261226120000 +0800" channel="HOY 78">
+<title lang="zh">有理有得傾</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226120000 +0800" stop="20261226122500 +0800" channel="HOY 78">
+<title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226122500 +0800" stop="20261226123000 +0800" channel="HOY 78">
+<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226123000 +0800" stop="20261226125500 +0800" channel="HOY 78">
+<title lang="zh">午間新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226125500 +0800" stop="20261226130000 +0800" channel="HOY 78">
+<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226130000 +0800" stop="20261226133000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226133000 +0800" stop="20261226140000 +0800" channel="HOY 78">
+<title lang="zh">一線搜查</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226140000 +0800" stop="20261226143000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226143000 +0800" stop="20261226150000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226150000 +0800" stop="20261226153000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226153000 +0800" stop="20261226160000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226160000 +0800" stop="20261226163000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226163000 +0800" stop="20261226170000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226170000 +0800" stop="20261226173000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226173000 +0800" stop="20261226180000 +0800" channel="HOY 78">
+<title lang="zh">有理有得傾</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226180000 +0800" stop="20261226183000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226183000 +0800" stop="20261226190000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226190000 +0800" stop="20261226192500 +0800" channel="HOY 78">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226192500 +0800" stop="20261226193000 +0800" channel="HOY 78">
+<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226193000 +0800" stop="20261226195500 +0800" channel="HOY 78">
+<title lang="zh">有線新聞 及 周大福人壽特約：天氣全視覺</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226195500 +0800" stop="20261226200000 +0800" channel="HOY 78">
+<title lang="zh">中國建設銀行(亞洲)呈獻 : 走過2026</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="HOY 78">
+<title lang="zh">手語新聞報道</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226203000 +0800" stop="20261226210000 +0800" channel="HOY 78">
+<title lang="zh">28Hse搵樓App特約 : 講樓 ‧港巿</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226210000 +0800" stop="20261226213000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226213000 +0800" stop="20261226220000 +0800" channel="HOY 78">
+<title lang="zh">五平方Squarefoot優質樓盤專區特約 : 樓盤傳真</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226220000 +0800" stop="20261226223000 +0800" channel="HOY 78">
+<title lang="zh">智‧創未來</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226223000 +0800" stop="20261226230000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226230000 +0800" stop="20261226233000 +0800" channel="HOY 78">
+<title lang="zh">有線新聞</title>
+<desc lang="zh"></desc>
+</programme>
+<programme start="20261226233000 +0800" stop="20261227000000 +0800" channel="HOY 78">
 <title lang="zh">有線新聞</title>
 <desc lang="zh"></desc>
 </programme>
