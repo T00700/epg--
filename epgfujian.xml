@@ -3,117 +3,112 @@
   <channel id="福建綜合">
     <display-name lang="zh">福建綜合</display-name>
   </channel>
-  <programme start="20261225002500 +0800" stop="20261225005200 +0800" channel="福建綜合">
+  <programme start="20261226002500 +0800" stop="20261226005200 +0800" channel="福建綜合">
     <title lang="zh">重播：福建新闻联播</title>
     <desc lang="zh">福建綜合 - 重播：福建新闻联播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225005200 +0800" stop="20261225022200 +0800" channel="福建綜合">
+  <programme start="20261226005200 +0800" stop="20261226022200 +0800" channel="福建綜合">
     <title lang="zh">重播：帮帮团</title>
     <desc lang="zh">福建綜合 - 重播：帮帮团</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225022200 +0800" stop="20261225062500 +0800" channel="福建綜合">
-    <title lang="zh">凌晨剧场：热血兄弟连</title>
-    <desc lang="zh">福建綜合 - 凌晨剧场：热血兄弟连</desc>
+  <programme start="20261226022200 +0800" stop="20261226062500 +0800" channel="福建綜合">
+    <title lang="zh">凌晨剧场：光阴里的故事</title>
+    <desc lang="zh">福建綜合 - 凌晨剧场：光阴里的故事</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225062500 +0800" stop="20261225063500 +0800" channel="福建綜合">
+  <programme start="20261226062500 +0800" stop="20261226063500 +0800" channel="福建綜合">
     <title lang="zh">重播：新闻启示录</title>
     <desc lang="zh">福建綜合 - 重播：新闻启示录</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225063500 +0800" stop="20261225070400 +0800" channel="福建綜合">
+  <programme start="20261226063500 +0800" stop="20261226070300 +0800" channel="福建綜合">
     <title lang="zh">重播：福建新闻联播</title>
     <desc lang="zh">福建綜合 - 重播：福建新闻联播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225070400 +0800" stop="20261225115000 +0800" channel="福建綜合">
+  <programme start="20261226070300 +0800" stop="20261226114000 +0800" channel="福建綜合">
     <title lang="zh">流金剧场：血战天狼</title>
     <desc lang="zh">福建綜合 - 流金剧场：血战天狼</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225115000 +0800" stop="20261225120000 +0800" channel="福建綜合">
-    <title lang="zh">投教大讲堂</title>
-    <desc lang="zh">福建綜合 - 投教大讲堂</desc>
+  <programme start="20261226114000 +0800" stop="20261226120000 +0800" channel="福建綜合">
+    <title lang="zh">福健有一套——体检箭头别忽视</title>
+    <desc lang="zh">福建綜合 - 福健有一套——体检箭头别忽视</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="福建綜合">
+  <programme start="20261226120000 +0800" stop="20261226123000 +0800" channel="福建綜合">
     <title lang="zh">午间新时空</title>
     <desc lang="zh">福建綜合 - 午间新时空</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225123000 +0800" stop="20261225124100 +0800" channel="福建綜合">
+  <programme start="20261226123000 +0800" stop="20261226124100 +0800" channel="福建綜合">
     <title lang="zh">午间全省天气预报</title>
     <desc lang="zh">福建綜合 - 午间全省天气预报</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225124100 +0800" stop="20261225141000 +0800" channel="福建綜合">
+  <programme start="20261226124100 +0800" stop="20261226141100 +0800" channel="福建綜合">
     <title lang="zh">重播：帮帮团</title>
     <desc lang="zh">福建綜合 - 重播：帮帮团</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225141000 +0800" stop="20261225174700 +0800" channel="福建綜合">
-    <title lang="zh">流金剧场：血战天狼</title>
-    <desc lang="zh">福建綜合 - 流金剧场：血战天狼</desc>
+  <programme start="20261226141100 +0800" stop="20261226180000 +0800" channel="福建綜合">
+    <title lang="zh">流金剧场：血战天狼；公诉</title>
+    <desc lang="zh">福建綜合 - 流金剧场：血战天狼；公诉</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225174700 +0800" stop="20261225180000 +0800" channel="福建綜合">
-    <title lang="zh">2026福建省“法治为民办实事”（十）</title>
-    <desc lang="zh">福建綜合 - 2026福建省“法治为民办实事”（十）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225180000 +0800" stop="20261225192900 +0800" channel="福建綜合">
+  <programme start="20261226180000 +0800" stop="20261226192800 +0800" channel="福建綜合">
     <title lang="zh">帮帮团</title>
     <desc lang="zh">福建綜合 - 帮帮团</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225192900 +0800" stop="20261225193200 +0800" channel="福建綜合">
+  <programme start="20261226192800 +0800" stop="20261226193200 +0800" channel="福建綜合">
     <title lang="zh">全省天气预报</title>
     <desc lang="zh">福建綜合 - 全省天气预报</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225193200 +0800" stop="20261225193500 +0800" channel="福建綜合">
+  <programme start="20261226193200 +0800" stop="20261226193500 +0800" channel="福建綜合">
     <title lang="zh">全省海洋环境预报</title>
     <desc lang="zh">福建綜合 - 全省海洋环境预报</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225193500 +0800" stop="20261225200500 +0800" channel="福建綜合">
+  <programme start="20261226193500 +0800" stop="20261226200500 +0800" channel="福建綜合">
     <title lang="zh">福建新闻联播</title>
     <desc lang="zh">福建綜合 - 福建新闻联播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225200500 +0800" stop="20261225202100 +0800" channel="福建綜合">
-    <title lang="zh">新闻启示录</title>
-    <desc lang="zh">福建綜合 - 新闻启示录</desc>
+  <programme start="20261226200500 +0800" stop="20261226201600 +0800" channel="福建綜合">
+    <title lang="zh">一起检阅</title>
+    <desc lang="zh">福建綜合 - 一起检阅</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225202100 +0800" stop="20261225211200 +0800" channel="福建綜合">
-    <title lang="zh">第一剧场：我的山与海（12）</title>
-    <desc lang="zh">福建綜合 - 第一剧场：我的山与海（12）</desc>
+  <programme start="20261226201600 +0800" stop="20261226210700 +0800" channel="福建綜合">
+    <title lang="zh">第一剧场：我的山与海（14）</title>
+    <desc lang="zh">福建綜合 - 第一剧场：我的山与海（14）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225211200 +0800" stop="20261225220000 +0800" channel="福建綜合">
-    <title lang="zh">第一剧场：我的山与海（13）</title>
-    <desc lang="zh">福建綜合 - 第一剧场：我的山与海（13）</desc>
+  <programme start="20261226210700 +0800" stop="20261226215500 +0800" channel="福建綜合">
+    <title lang="zh">第一剧场：我的山与海（15）</title>
+    <desc lang="zh">福建綜合 - 第一剧场：我的山与海（15）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225220000 +0800" stop="20261225223000 +0800" channel="福建綜合">
-    <title lang="zh">寻找日意格</title>
-    <desc lang="zh">福建綜合 - 寻找日意格</desc>
+  <programme start="20261226215500 +0800" stop="20261226220000 +0800" channel="福建綜合">
+    <title lang="zh">八闽聚新 四维暖心——福建关爱服务配送员和快递员群体工作纪实</title>
+    <desc lang="zh">福建綜合 - 八闽聚新 四维暖心——福建关爱服务配送员和快递员群体工作纪实</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225223000 +0800" stop="20261225225000 +0800" channel="福建綜合">
-    <title lang="zh">厅说福建2026（8）</title>
-    <desc lang="zh">福建綜合 - 厅说福建2026（8）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225225000 +0800" stop="20261225232800 +0800" channel="福建綜合">
+  <programme start="20261226220000 +0800" stop="20261226223600 +0800" channel="福建綜合">
     <title lang="zh">闽宁纪事2026之我们的山海情</title>
     <desc lang="zh">福建綜合 - 闽宁纪事2026之我们的山海情</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225232800 +0800" stop="20261225233300 +0800" channel="福建綜合">
+  <programme start="20261226223600 +0800" stop="20261226225100 +0800" channel="福建綜合">
+    <title lang="zh">西岸财金</title>
+    <desc lang="zh">福建綜合 - 西岸财金</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226225100 +0800" stop="20261226225600 +0800" channel="福建綜合">
     <title lang="zh">精选剧场：唐朝诡事录之长安</title>
     <desc lang="zh">福建綜合 - 精选剧场：唐朝诡事录之长安</desc>
     <category lang="zh">綜合</category>
@@ -121,1418 +116,1388 @@
   <channel id="福建新聞">
     <display-name lang="zh">福建新聞</display-name>
   </channel>
-  <programme start="20261225000000 +0800" stop="20261225002500 +0800" channel="福建新聞">
+  <programme start="20261226000000 +0800" stop="20261226002500 +0800" channel="福建新聞">
     <title lang="zh">《福建卫视新闻》</title>
     <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225002500 +0800" stop="20261225003000 +0800" channel="福建新聞">
+  <programme start="20261226002500 +0800" stop="20261226003000 +0800" channel="福建新聞">
     <title lang="zh">《风物福建-短视频》</title>
     <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225003000 +0800" stop="20261225012500 +0800" channel="福建新聞">
+  <programme start="20261226003000 +0800" stop="20261226012500 +0800" channel="福建新聞">
     <title lang="zh">《现场》（精华版）</title>
     <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225012500 +0800" stop="20261225015000 +0800" channel="福建新聞">
+  <programme start="20261226012500 +0800" stop="20261226015000 +0800" channel="福建新聞">
     <title lang="zh">《福建新闻联播》</title>
     <desc lang="zh">福建新聞 - 《福建新闻联播》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225015000 +0800" stop="20261225020500 +0800" channel="福建新聞">
+  <programme start="20261226015000 +0800" stop="20261226020000 +0800" channel="福建新聞">
     <title lang="zh">《新闻启示录》</title>
     <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225020500 +0800" stop="20261225023000 +0800" channel="福建新聞">
-    <title lang="zh">《福建卫视新闻》</title>
-    <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225023000 +0800" stop="20261225032500 +0800" channel="福建新聞">
-    <title lang="zh">《现场》（精华版）</title>
-    <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225032500 +0800" stop="20261225035000 +0800" channel="福建新聞">
-    <title lang="zh">《福建新闻联播》</title>
-    <desc lang="zh">福建新聞 - 《福建新闻联播》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225035000 +0800" stop="20261225040000 +0800" channel="福建新聞">
-    <title lang="zh">《新闻启示录》</title>
-    <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225040000 +0800" stop="20261225040500 +0800" channel="福建新聞">
+  <programme start="20261226020000 +0800" stop="20261226020500 +0800" channel="福建新聞">
     <title lang="zh">《风物福建-短视频》</title>
     <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225040500 +0800" stop="20261225043000 +0800" channel="福建新聞">
+  <programme start="20261226020500 +0800" stop="20261226023000 +0800" channel="福建新聞">
     <title lang="zh">《福建卫视新闻》</title>
     <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225043000 +0800" stop="20261225052500 +0800" channel="福建新聞">
+  <programme start="20261226023000 +0800" stop="20261226032500 +0800" channel="福建新聞">
     <title lang="zh">《现场》（精华版）</title>
     <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225052500 +0800" stop="20261225054000 +0800" channel="福建新聞">
-    <title lang="zh">《新闻启示录》</title>
-    <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225054000 +0800" stop="20261225060500 +0800" channel="福建新聞">
-    <title lang="zh">《福建卫视新闻》</title>
-    <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225060500 +0800" stop="20261225070000 +0800" channel="福建新聞">
-    <title lang="zh">《现场》（精华版）</title>
-    <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225070000 +0800" stop="20261225072500 +0800" channel="福建新聞">
+  <programme start="20261226032500 +0800" stop="20261226035000 +0800" channel="福建新聞">
     <title lang="zh">《福建新闻联播》</title>
     <desc lang="zh">福建新聞 - 《福建新闻联播》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225072500 +0800" stop="20261225073000 +0800" channel="福建新聞">
+  <programme start="20261226035000 +0800" stop="20261226040500 +0800" channel="福建新聞">
+    <title lang="zh">《新闻启示录》</title>
+    <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226040500 +0800" stop="20261226043000 +0800" channel="福建新聞">
+    <title lang="zh">《福建卫视新闻》</title>
+    <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226043000 +0800" stop="20261226052500 +0800" channel="福建新聞">
+    <title lang="zh">《现场》（精华版）</title>
+    <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226052500 +0800" stop="20261226053500 +0800" channel="福建新聞">
+    <title lang="zh">《新闻启示录》</title>
+    <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226053500 +0800" stop="20261226054000 +0800" channel="福建新聞">
+    <title lang="zh">《风物福建-短视频》</title>
+    <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226054000 +0800" stop="20261226060500 +0800" channel="福建新聞">
+    <title lang="zh">《福建卫视新闻》</title>
+    <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226060500 +0800" stop="20261226070000 +0800" channel="福建新聞">
+    <title lang="zh">《现场》（精华版）</title>
+    <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226070000 +0800" stop="20261226072500 +0800" channel="福建新聞">
+    <title lang="zh">《福建新闻联播》</title>
+    <desc lang="zh">福建新聞 - 《福建新闻联播》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226072500 +0800" stop="20261226073200 +0800" channel="福建新聞">
     <title lang="zh">《午间天气快报》</title>
     <desc lang="zh">福建新聞 - 《午间天气快报》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225073000 +0800" stop="20261225073500 +0800" channel="福建新聞">
+  <programme start="20261226073200 +0800" stop="20261226073500 +0800" channel="福建新聞">
     <title lang="zh">《风物福建-短视频》</title>
     <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225073500 +0800" stop="20261225075500 +0800" channel="福建新聞">
+  <programme start="20261226073500 +0800" stop="20261226075430 +0800" channel="福建新聞">
     <title lang="zh">《新闻启示录》</title>
     <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225075500 +0800" stop="20261225082200 +0800" channel="福建新聞">
+  <programme start="20261226075430 +0800" stop="20261226082200 +0800" channel="福建新聞">
     <title lang="zh">《福建卫视新闻》</title>
     <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225082200 +0800" stop="20261225082500 +0800" channel="福建新聞">
+  <programme start="20261226082200 +0800" stop="20261226082500 +0800" channel="福建新聞">
     <title lang="zh">《风物福建-短视频》</title>
     <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225082500 +0800" stop="20261225085500 +0800" channel="福建新聞">
+  <programme start="20261226082500 +0800" stop="20261226085500 +0800" channel="福建新聞">
     <title lang="zh">《律师在现场》</title>
     <desc lang="zh">福建新聞 - 《律师在现场》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225085500 +0800" stop="20261225095500 +0800" channel="福建新聞">
+  <programme start="20261226085500 +0800" stop="20261226095500 +0800" channel="福建新聞">
     <title lang="zh">《现场》（精华版）</title>
     <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225095500 +0800" stop="20261225102130 +0800" channel="福建新聞">
+  <programme start="20261226095500 +0800" stop="20261226102000 +0800" channel="福建新聞">
     <title lang="zh">《福建新闻联播》</title>
     <desc lang="zh">福建新聞 - 《福建新闻联播》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225102130 +0800" stop="20261225104800 +0800" channel="福建新聞">
-    <title lang="zh">《律师在现场》</title>
-    <desc lang="zh">福建新聞 - 《律师在现场》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225104800 +0800" stop="20261225114300 +0800" channel="福建新聞">
-    <title lang="zh">《现场》（精华版）</title>
-    <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225114300 +0800" stop="20261225120000 +0800" channel="福建新聞">
+  <programme start="20261226102000 +0800" stop="20261226103200 +0800" channel="福建新聞">
     <title lang="zh">《新闻启示录》</title>
     <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="福建新聞">
+  <programme start="20261226103200 +0800" stop="20261226104000 +0800" channel="福建新聞">
+    <title lang="zh">《风物福建-短视频》</title>
+    <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226104000 +0800" stop="20261226110500 +0800" channel="福建新聞">
+    <title lang="zh">《律师在现场》</title>
+    <desc lang="zh">福建新聞 - 《律师在现场》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226110500 +0800" stop="20261226111800 +0800" channel="福建新聞">
+    <title lang="zh">《周闻十分》</title>
+    <desc lang="zh">福建新聞 - 《周闻十分》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226111800 +0800" stop="20261226114300 +0800" channel="福建新聞">
+    <title lang="zh">《福建卫视新闻》</title>
+    <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226114300 +0800" stop="20261226115500 +0800" channel="福建新聞">
+    <title lang="zh">《新闻启示录》</title>
+    <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226115500 +0800" stop="20261226120000 +0800" channel="福建新聞">
+    <title lang="zh">《风物福建-短视频》</title>
+    <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226120000 +0800" stop="20261226123000 +0800" channel="福建新聞">
     <title lang="zh">午间新时空</title>
     <desc lang="zh">福建新聞 - 午间新时空</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225123000 +0800" stop="20261225123500 +0800" channel="福建新聞">
+  <programme start="20261226123000 +0800" stop="20261226123700 +0800" channel="福建新聞">
     <title lang="zh">《午间天气快报》</title>
     <desc lang="zh">福建新聞 - 《午间天气快报》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225123500 +0800" stop="20261225132700 +0800" channel="福建新聞">
-    <title lang="zh">《共享大医生》</title>
-    <desc lang="zh">福建新聞 - 《共享大医生》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225132700 +0800" stop="20261225142400 +0800" channel="福建新聞">
+  <programme start="20261226123700 +0800" stop="20261226133400 +0800" channel="福建新聞">
     <title lang="zh">《现场》（精华版）</title>
     <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225142400 +0800" stop="20261225142900 +0800" channel="福建新聞">
-    <title lang="zh">《风物福建-短视频》</title>
-    <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225142900 +0800" stop="20261225144100 +0800" channel="福建新聞">
+  <programme start="20261226133400 +0800" stop="20261226134600 +0800" channel="福建新聞">
     <title lang="zh">《新闻启示录》</title>
     <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225144100 +0800" stop="20261225150800 +0800" channel="福建新聞">
+  <programme start="20261226134600 +0800" stop="20261226141300 +0800" channel="福建新聞">
     <title lang="zh">《律师在现场》</title>
     <desc lang="zh">福建新聞 - 《律师在现场》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225150800 +0800" stop="20261225153000 +0800" channel="福建新聞">
+  <programme start="20261226141300 +0800" stop="20261226151000 +0800" channel="福建新聞">
+    <title lang="zh">《现场》（精华版）</title>
+    <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226151000 +0800" stop="20261226153000 +0800" channel="福建新聞">
     <title lang="zh">八闽正春风</title>
     <desc lang="zh">福建新聞 - 八闽正春风</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225153000 +0800" stop="20261225160200 +0800" channel="福建新聞">
+  <programme start="20261226153000 +0800" stop="20261226160200 +0800" channel="福建新聞">
     <title lang="zh">午间新时空</title>
     <desc lang="zh">福建新聞 - 午间新时空</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225160200 +0800" stop="20261225160500 +0800" channel="福建新聞">
-    <title lang="zh">《风物福建-短视频》</title>
-    <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225160500 +0800" stop="20261225170200 +0800" channel="福建新聞">
+  <programme start="20261226160200 +0800" stop="20261226165900 +0800" channel="福建新聞">
     <title lang="zh">《现场》（精华版）</title>
     <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225170200 +0800" stop="20261225172200 +0800" channel="福建新聞">
+  <programme start="20261226165900 +0800" stop="20261226171400 +0800" channel="福建新聞">
     <title lang="zh">《新闻启示录》</title>
     <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225172200 +0800" stop="20261225175700 +0800" channel="福建新聞">
+  <programme start="20261226171400 +0800" stop="20261226172200 +0800" channel="福建新聞">
+    <title lang="zh">企业专题宣传片-第3期</title>
+    <desc lang="zh">福建新聞 - 企业专题宣传片-第3期</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226172200 +0800" stop="20261226175700 +0800" channel="福建新聞">
     <title lang="zh">午间新时空</title>
     <desc lang="zh">福建新聞 - 午间新时空</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225175700 +0800" stop="20261225180200 +0800" channel="福建新聞">
+  <programme start="20261226175700 +0800" stop="20261226180200 +0800" channel="福建新聞">
     <title lang="zh">《风物福建-短视频》</title>
     <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225180200 +0800" stop="20261225190000 +0800" channel="福建新聞">
+  <programme start="20261226180200 +0800" stop="20261226190000 +0800" channel="福建新聞">
     <title lang="zh">《现场》（精华版）</title>
     <desc lang="zh">福建新聞 - 《现场》（精华版）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225190000 +0800" stop="20261225200000 +0800" channel="福建新聞">
+  <programme start="20261226190000 +0800" stop="20261226200000 +0800" channel="福建新聞">
     <title lang="zh">《现场》</title>
     <desc lang="zh">福建新聞 - 《现场》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225200000 +0800" stop="20261225203000 +0800" channel="福建新聞">
+  <programme start="20261226200000 +0800" stop="20261226203000 +0800" channel="福建新聞">
     <title lang="zh">《律师在现场》</title>
     <desc lang="zh">福建新聞 - 《律师在现场》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225203000 +0800" stop="20261225204500 +0800" channel="福建新聞">
+  <programme start="20261226203000 +0800" stop="20261226204500 +0800" channel="福建新聞">
     <title lang="zh">《福建好味道》</title>
     <desc lang="zh">福建新聞 - 《福建好味道》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225204500 +0800" stop="20261225210300 +0800" channel="福建新聞">
-    <title lang="zh">海洋季风-守护蔚蓝</title>
-    <desc lang="zh">福建新聞 - 海洋季风-守护蔚蓝</desc>
+  <programme start="20261226204500 +0800" stop="20261226210300 +0800" channel="福建新聞">
+    <title lang="zh">海洋季风-山海福建</title>
+    <desc lang="zh">福建新聞 - 海洋季风-山海福建</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225210300 +0800" stop="20261225210700 +0800" channel="福建新聞">
+  <programme start="20261226210300 +0800" stop="20261226210700 +0800" channel="福建新聞">
     <title lang="zh">《福建海洋预报》</title>
     <desc lang="zh">福建新聞 - 《福建海洋预报》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225210700 +0800" stop="20261225220000 +0800" channel="福建新聞">
+  <programme start="20261226210700 +0800" stop="20261226220000 +0800" channel="福建新聞">
     <title lang="zh">《共享大医生》</title>
     <desc lang="zh">福建新聞 - 《共享大医生》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225220000 +0800" stop="20261225222500 +0800" channel="福建新聞">
+  <programme start="20261226220000 +0800" stop="20261226222500 +0800" channel="福建新聞">
     <title lang="zh">《福建卫视新闻》</title>
     <desc lang="zh">福建新聞 - 《福建卫视新闻》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225222500 +0800" stop="20261225225200 +0800" channel="福建新聞">
-    <title lang="zh">纪录片《寻找日意格》第三集</title>
-    <desc lang="zh">福建新聞 - 纪录片《寻找日意格》第三集</desc>
+  <programme start="20261226222500 +0800" stop="20261226223500 +0800" channel="福建新聞">
+    <title lang="zh">《福见保险》</title>
+    <desc lang="zh">福建新聞 - 《福见保险》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225225200 +0800" stop="20261225230000 +0800" channel="福建新聞">
+  <programme start="20261226223500 +0800" stop="20261226225700 +0800" channel="福建新聞">
+    <title lang="zh">八闽正春风</title>
+    <desc lang="zh">福建新聞 - 八闽正春风</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226225700 +0800" stop="20261226230000 +0800" channel="福建新聞">
     <title lang="zh">《风物福建-短视频》</title>
     <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225230000 +0800" stop="20261225232500 +0800" channel="福建新聞">
+  <programme start="20261226230000 +0800" stop="20261226232500 +0800" channel="福建新聞">
     <title lang="zh">《福建新闻联播》</title>
     <desc lang="zh">福建新聞 - 《福建新闻联播》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225232500 +0800" stop="20261225233000 +0800" channel="福建新聞">
+  <programme start="20261226232500 +0800" stop="20261226233000 +0800" channel="福建新聞">
     <title lang="zh">《午间天气快报》</title>
     <desc lang="zh">福建新聞 - 《午间天气快报》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225233000 +0800" stop="20261225234000 +0800" channel="福建新聞">
+  <programme start="20261226233000 +0800" stop="20261226234200 +0800" channel="福建新聞">
     <title lang="zh">《新闻启示录》</title>
     <desc lang="zh">福建新聞 - 《新闻启示录》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225234000 +0800" stop="20261225234500 +0800" channel="福建新聞">
-    <title lang="zh">八闽正春风</title>
-    <desc lang="zh">福建新聞 - 八闽正春风</desc>
+  <programme start="20261226234200 +0800" stop="20261226234500 +0800" channel="福建新聞">
+    <title lang="zh">《风物福建-短视频》</title>
+    <desc lang="zh">福建新聞 - 《风物福建-短视频》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226234500 +0800" stop="20261226235000 +0800" channel="福建新聞">
+    <title lang="zh">多彩福茶</title>
+    <desc lang="zh">福建新聞 - 多彩福茶</desc>
     <category lang="zh">綜合</category>
   </programme>
   <channel id="福建文旅體育">
     <display-name lang="zh">福建文旅體育</display-name>
   </channel>
-  <programme start="20261225000300 +0800" stop="20261225001300 +0800" channel="福建文旅體育">
+  <programme start="20261226000300 +0800" stop="20261226001300 +0800" channel="福建文旅體育">
     <title lang="zh">福建文旅发布</title>
     <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225001300 +0800" stop="20261225001900 +0800" channel="福建文旅體育">
-    <title lang="zh">2026《清新福建》 103</title>
-    <desc lang="zh">福建文旅體育 - 2026《清新福建》 103</desc>
+  <programme start="20261226001300 +0800" stop="20261226001900 +0800" channel="福建文旅體育">
+    <title lang="zh">2026《清新福建》 1</title>
+    <desc lang="zh">福建文旅體育 - 2026《清新福建》 1</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225001900 +0800" stop="20261225011900 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026周末戏相逢戏曲展播》 18</title>
-    <desc lang="zh">福建文旅體育 - 《2026周末戏相逢戏曲展播》 18</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225011900 +0800" stop="20261225015100 +0800" channel="福建文旅體育">
-    <title lang="zh">光影记山海新时代 10</title>
-    <desc lang="zh">福建文旅體育 - 光影记山海新时代 10</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225015100 +0800" stop="20261225022100 +0800" channel="福建文旅體育">
-    <title lang="zh">《世界多美丽》 54</title>
-    <desc lang="zh">福建文旅體育 - 《世界多美丽》 54</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225022100 +0800" stop="20261225024100 +0800" channel="福建文旅體育">
-    <title lang="zh">《映像福建之守艺》(文旅) 14</title>
-    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 14</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225024100 +0800" stop="20261225025100 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布 261219</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布 261219</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225025100 +0800" stop="20261225030100 +0800" channel="福建文旅體育">
-    <title lang="zh">音乐任我行</title>
-    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225030100 +0800" stop="20261225031600 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026我与海洋那些事》(文旅) 1</title>
-    <desc lang="zh">福建文旅體育 - 《2026我与海洋那些事》(文旅) 1</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225031600 +0800" stop="20261225032100 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026福建非遗档案》 78</title>
-    <desc lang="zh">福建文旅體育 - 《2026福建非遗档案》 78</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225032100 +0800" stop="20261225032700 +0800" channel="福建文旅體育">
-    <title lang="zh">2026《清新福建》 104</title>
-    <desc lang="zh">福建文旅體育 - 2026《清新福建》 104</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225032700 +0800" stop="20261225034200 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026老单走福州》 2</title>
-    <desc lang="zh">福建文旅體育 - 《2026老单走福州》 2</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225034200 +0800" stop="20261225044200 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026周末戏相逢戏曲展播》 18</title>
-    <desc lang="zh">福建文旅體育 - 《2026周末戏相逢戏曲展播》 18</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225044200 +0800" stop="20261225051400 +0800" channel="福建文旅體育">
-    <title lang="zh">光影记山海新时代 10</title>
-    <desc lang="zh">福建文旅體育 - 光影记山海新时代 10</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225051400 +0800" stop="20261225054400 +0800" channel="福建文旅體育">
-    <title lang="zh">《世界多美丽》 54</title>
-    <desc lang="zh">福建文旅體育 - 《世界多美丽》 54</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225054400 +0800" stop="20261225055900 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026我与海洋那些事》(文旅) 1</title>
-    <desc lang="zh">福建文旅體育 - 《2026我与海洋那些事》(文旅) 1</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225055900 +0800" stop="20261225060500 +0800" channel="福建文旅體育">
-    <title lang="zh">2026《清新福建》 103</title>
-    <desc lang="zh">福建文旅體育 - 2026《清新福建》 103</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225060500 +0800" stop="20261225061500 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225061500 +0800" stop="20261225062000 +0800" channel="福建文旅體育">
-    <title lang="zh">2026福州马拉松宣传片</title>
-    <desc lang="zh">福建文旅體育 - 2026福州马拉松宣传片</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225062000 +0800" stop="20261225064000 +0800" channel="福建文旅體育">
-    <title lang="zh">《映像福建之守艺》(文旅) 14</title>
-    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 14</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225064000 +0800" stop="20261225064700 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026福建非遗档案》 78</title>
-    <desc lang="zh">福建文旅體育 - 《2026福建非遗档案》 78</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225064700 +0800" stop="20261225071900 +0800" channel="福建文旅體育">
-    <title lang="zh">《世界多美丽》 54</title>
-    <desc lang="zh">福建文旅體育 - 《世界多美丽》 54</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225071900 +0800" stop="20261225073600 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026老单走福州》 2</title>
-    <desc lang="zh">福建文旅體育 - 《2026老单走福州》 2</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225073600 +0800" stop="20261225074600 +0800" channel="福建文旅體育">
-    <title lang="zh">《相伴生活》第六期</title>
-    <desc lang="zh">福建文旅體育 - 《相伴生活》第六期</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225074600 +0800" stop="20261225075300 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026福建非遗档案》 78</title>
-    <desc lang="zh">福建文旅體育 - 《2026福建非遗档案》 78</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225075300 +0800" stop="20261225075900 +0800" channel="福建文旅體育">
-    <title lang="zh">晚间旅游气象站</title>
-    <desc lang="zh">福建文旅體育 - 晚间旅游气象站</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225075900 +0800" stop="20261225080900 +0800" channel="福建文旅體育">
-    <title lang="zh">音乐任我行</title>
-    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225080900 +0800" stop="20261225081500 +0800" channel="福建文旅體育">
-    <title lang="zh">2026福州马拉松宣传片</title>
-    <desc lang="zh">福建文旅體育 - 2026福州马拉松宣传片</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225081500 +0800" stop="20261225084500 +0800" channel="福建文旅體育">
-    <title lang="zh">《青春赛场》(体育)</title>
-    <desc lang="zh">福建文旅體育 - 《青春赛场》(体育)</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225084500 +0800" stop="20261225090200 +0800" channel="福建文旅體育">
-    <title lang="zh">《金秋》(体育) 261223</title>
-    <desc lang="zh">福建文旅體育 - 《金秋》(体育) 261223</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225090200 +0800" stop="20261225091400 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布 261219</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布 261219</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225091400 +0800" stop="20261225093600 +0800" channel="福建文旅體育">
-    <title lang="zh">《映像福建之守艺》(文旅) 15</title>
-    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 15</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225093600 +0800" stop="20261225095300 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026我与海洋那些事》(文旅) 1</title>
-    <desc lang="zh">福建文旅體育 - 《2026我与海洋那些事》(文旅) 1</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225095300 +0800" stop="20261225100500 +0800" channel="福建文旅體育">
-    <title lang="zh">音乐任我行</title>
-    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225100500 +0800" stop="20261225103900 +0800" channel="福建文旅體育">
-    <title lang="zh">光影记山海新时代 10</title>
-    <desc lang="zh">福建文旅體育 - 光影记山海新时代 10</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225103900 +0800" stop="20261225111100 +0800" channel="福建文旅體育">
-    <title lang="zh">《世界多美丽》 54</title>
-    <desc lang="zh">福建文旅體育 - 《世界多美丽》 54</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225111100 +0800" stop="20261225121300 +0800" channel="福建文旅體育">
+  <programme start="20261226001900 +0800" stop="20261226011900 +0800" channel="福建文旅體育">
     <title lang="zh">《2026周末戏相逢戏曲展播》 19</title>
     <desc lang="zh">福建文旅體育 - 《2026周末戏相逢戏曲展播》 19</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225121300 +0800" stop="20261225122300 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225122300 +0800" stop="20261225122800 +0800" channel="福建文旅體育">
-    <title lang="zh">2026福州马拉松宣传片</title>
-    <desc lang="zh">福建文旅體育 - 2026福州马拉松宣传片</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225122800 +0800" stop="20261225124000 +0800" channel="福建文旅體育">
-    <title lang="zh">音乐任我行</title>
-    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225124000 +0800" stop="20261225125700 +0800" channel="福建文旅體育">
-    <title lang="zh">2026山海福建 2616</title>
-    <desc lang="zh">福建文旅體育 - 2026山海福建 2616</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225125700 +0800" stop="20261225130300 +0800" channel="福建文旅體育">
-    <title lang="zh">午间旅游气象站</title>
-    <desc lang="zh">福建文旅體育 - 午间旅游气象站</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225130300 +0800" stop="20261225132500 +0800" channel="福建文旅體育">
-    <title lang="zh">《映像福建之守艺》(文旅) 15</title>
-    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 15</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225132500 +0800" stop="20261225135900 +0800" channel="福建文旅體育">
-    <title lang="zh">光影记山海新时代 10</title>
-    <desc lang="zh">福建文旅體育 - 光影记山海新时代 10</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225135900 +0800" stop="20261225140900 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225140900 +0800" stop="20261225142700 +0800" channel="福建文旅體育">
-    <title lang="zh">2026山海福建 2616</title>
-    <desc lang="zh">福建文旅體育 - 2026山海福建 2616</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225142700 +0800" stop="20261225144300 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026老单走福州》 2</title>
-    <desc lang="zh">福建文旅體育 - 《2026老单走福州》 2</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225144300 +0800" stop="20261225145400 +0800" channel="福建文旅體育">
-    <title lang="zh">音乐任我行</title>
-    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225145400 +0800" stop="20261225152600 +0800" channel="福建文旅體育">
-    <title lang="zh">《世界多美丽》 54</title>
-    <desc lang="zh">福建文旅體育 - 《世界多美丽》 54</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225152600 +0800" stop="20261225153600 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225153600 +0800" stop="20261225154100 +0800" channel="福建文旅體育">
-    <title lang="zh">2026福州马拉松宣传片</title>
-    <desc lang="zh">福建文旅體育 - 2026福州马拉松宣传片</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225154100 +0800" stop="20261225155800 +0800" channel="福建文旅體育">
-    <title lang="zh">2026山海福建 2616</title>
-    <desc lang="zh">福建文旅體育 - 2026山海福建 2616</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225155800 +0800" stop="20261225170000 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026周末戏相逢戏曲展播》 19</title>
-    <desc lang="zh">福建文旅體育 - 《2026周末戏相逢戏曲展播》 19</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225170000 +0800" stop="20261225172200 +0800" channel="福建文旅體育">
-    <title lang="zh">《映像福建之守艺》(文旅) 15</title>
-    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 15</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225172200 +0800" stop="20261225172900 +0800" channel="福建文旅體育">
-    <title lang="zh">《2026福建非遗档案》 78</title>
-    <desc lang="zh">福建文旅體育 - 《2026福建非遗档案》 78</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225172900 +0800" stop="20261225180100 +0800" channel="福建文旅體育">
-    <title lang="zh">《世界多美丽》 55</title>
-    <desc lang="zh">福建文旅體育 - 《世界多美丽》 55</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225180100 +0800" stop="20261225184800 +0800" channel="福建文旅體育">
-    <title lang="zh">文旅-《浴血荣光》 37</title>
-    <desc lang="zh">福建文旅體育 - 文旅-《浴血荣光》 37</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225184800 +0800" stop="20261225193500 +0800" channel="福建文旅體育">
-    <title lang="zh">文旅-《浴血荣光》 38</title>
-    <desc lang="zh">福建文旅體育 - 文旅-《浴血荣光》 38</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225193500 +0800" stop="20261225194500 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225194500 +0800" stop="20261225195000 +0800" channel="福建文旅體育">
-    <title lang="zh">2026福州马拉松宣传片</title>
-    <desc lang="zh">福建文旅體育 - 2026福州马拉松宣传片</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225195000 +0800" stop="20261225195600 +0800" channel="福建文旅體育">
-    <title lang="zh">晚间旅游气象站</title>
-    <desc lang="zh">福建文旅體育 - 晚间旅游气象站</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225195600 +0800" stop="20261225201800 +0800" channel="福建文旅體育">
-    <title lang="zh">《映像福建之守艺》(文旅) 15</title>
-    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 15</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225201800 +0800" stop="20261225203000 +0800" channel="福建文旅體育">
-    <title lang="zh">音乐任我行</title>
-    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225203000 +0800" stop="20261225204000 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225204000 +0800" stop="20261225204500 +0800" channel="福建文旅體育">
-    <title lang="zh">2026福州马拉松宣传片</title>
-    <desc lang="zh">福建文旅體育 - 2026福州马拉松宣传片</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225204500 +0800" stop="20261225210000 +0800" channel="福建文旅體育">
-    <title lang="zh">《心中有片海》(体育)</title>
-    <desc lang="zh">福建文旅體育 - 《心中有片海》(体育)</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225210000 +0800" stop="20261225211000 +0800" channel="福建文旅體育">
-    <title lang="zh">《我为车狂》(体育）</title>
-    <desc lang="zh">福建文旅體育 - 《我为车狂》(体育）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225211000 +0800" stop="20261225211500 +0800" channel="福建文旅體育">
-    <title lang="zh">《福文化》(体育) 287</title>
-    <desc lang="zh">福建文旅體育 - 《福文化》(体育) 287</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225211500 +0800" stop="20261225213200 +0800" channel="福建文旅體育">
-    <title lang="zh">《心中有片海》（体育）</title>
-    <desc lang="zh">福建文旅體育 - 《心中有片海》（体育）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225213200 +0800" stop="20261225214400 +0800" channel="福建文旅體育">
-    <title lang="zh">福建文旅发布</title>
-    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225214400 +0800" stop="20261225221800 +0800" channel="福建文旅體育">
+  <programme start="20261226011900 +0800" stop="20261226015100 +0800" channel="福建文旅體育">
     <title lang="zh">光影记山海新时代 11</title>
     <desc lang="zh">福建文旅體育 - 光影记山海新时代 11</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225221800 +0800" stop="20261225223000 +0800" channel="福建文旅體育">
-    <title lang="zh">音乐任我行</title>
-    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225223000 +0800" stop="20261225224100 +0800" channel="福建文旅體育">
-    <title lang="zh">《天天体彩》(体育)</title>
-    <desc lang="zh">福建文旅體育 - 《天天体彩》(体育)</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225224100 +0800" stop="20261225224500 +0800" channel="福建文旅體育">
-    <title lang="zh">宣传片4段（体育）</title>
-    <desc lang="zh">福建文旅體育 - 宣传片4段（体育）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225224500 +0800" stop="20261225230200 +0800" channel="福建文旅體育">
-    <title lang="zh">《心中有片海》（体育）</title>
-    <desc lang="zh">福建文旅體育 - 《心中有片海》（体育）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225230200 +0800" stop="20261225230800 +0800" channel="福建文旅體育">
-    <title lang="zh">晚间旅游气象站</title>
-    <desc lang="zh">福建文旅體育 - 晚间旅游气象站</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225230800 +0800" stop="20261225232500 +0800" channel="福建文旅體育">
-    <title lang="zh">2026山海福建</title>
-    <desc lang="zh">福建文旅體育 - 2026山海福建</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225232500 +0800" stop="20261225235700 +0800" channel="福建文旅體育">
+  <programme start="20261226015100 +0800" stop="20261226022100 +0800" channel="福建文旅體育">
     <title lang="zh">《世界多美丽》 55</title>
     <desc lang="zh">福建文旅體育 - 《世界多美丽》 55</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225235700 +0800" stop="20261226000200 +0800" channel="福建文旅體育">
-    <title lang="zh">2026《清新福建》 103</title>
-    <desc lang="zh">福建文旅體育 - 2026《清新福建》 103</desc>
+  <programme start="20261226022100 +0800" stop="20261226024100 +0800" channel="福建文旅體育">
+    <title lang="zh">《映像福建之守艺》(文旅) 15</title>
+    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 15</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226024100 +0800" stop="20261226025100 +0800" channel="福建文旅體育">
+    <title lang="zh">福建文旅发布</title>
+    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226025100 +0800" stop="20261226030100 +0800" channel="福建文旅體育">
+    <title lang="zh">音乐任我行</title>
+    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226030100 +0800" stop="20261226031600 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226031600 +0800" stop="20261226032100 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026福建非遗档案》 79</title>
+    <desc lang="zh">福建文旅體育 - 《2026福建非遗档案》 79</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226032100 +0800" stop="20261226032700 +0800" channel="福建文旅體育">
+    <title lang="zh">2026《清新福建》 2</title>
+    <desc lang="zh">福建文旅體育 - 2026《清新福建》 2</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226032700 +0800" stop="20261226034200 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026老单走福州》 3</title>
+    <desc lang="zh">福建文旅體育 - 《2026老单走福州》 3</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226034200 +0800" stop="20261226044200 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026周末戏相逢戏曲展播》 19</title>
+    <desc lang="zh">福建文旅體育 - 《2026周末戏相逢戏曲展播》 19</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226044200 +0800" stop="20261226051400 +0800" channel="福建文旅體育">
+    <title lang="zh">光影记山海新时代 11</title>
+    <desc lang="zh">福建文旅體育 - 光影记山海新时代 11</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226051400 +0800" stop="20261226054400 +0800" channel="福建文旅體育">
+    <title lang="zh">《世界多美丽》 55</title>
+    <desc lang="zh">福建文旅體育 - 《世界多美丽》 55</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226054400 +0800" stop="20261226055900 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226055900 +0800" stop="20261226060500 +0800" channel="福建文旅體育">
+    <title lang="zh">2026《清新福建》 1</title>
+    <desc lang="zh">福建文旅體育 - 2026《清新福建》 1</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226060500 +0800" stop="20261226062000 +0800" channel="福建文旅體育">
+    <title lang="zh">福建文旅发布</title>
+    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226062000 +0800" stop="20261226064000 +0800" channel="福建文旅體育">
+    <title lang="zh">《映像福建之守艺》(文旅) 15</title>
+    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 15</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226064000 +0800" stop="20261226064700 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026福建非遗档案》 79</title>
+    <desc lang="zh">福建文旅體育 - 《2026福建非遗档案》 79</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226064700 +0800" stop="20261226071900 +0800" channel="福建文旅體育">
+    <title lang="zh">《世界多美丽》 55</title>
+    <desc lang="zh">福建文旅體育 - 《世界多美丽》 55</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226071900 +0800" stop="20261226073600 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026老单走福州》 3</title>
+    <desc lang="zh">福建文旅體育 - 《2026老单走福州》 3</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226073600 +0800" stop="20261226075300 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226075300 +0800" stop="20261226075900 +0800" channel="福建文旅體育">
+    <title lang="zh">晚间旅游气象站</title>
+    <desc lang="zh">福建文旅體育 - 晚间旅游气象站</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226075900 +0800" stop="20261226081500 +0800" channel="福建文旅體育">
+    <title lang="zh">音乐任我行</title>
+    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226081500 +0800" stop="20261226083000 +0800" channel="福建文旅體育">
+    <title lang="zh">《心中有片海》(体育)</title>
+    <desc lang="zh">福建文旅體育 - 《心中有片海》(体育)</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226083000 +0800" stop="20261226083500 +0800" channel="福建文旅體育">
+    <title lang="zh">《福文化》(体育) 287</title>
+    <desc lang="zh">福建文旅體育 - 《福文化》(体育) 287</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226083500 +0800" stop="20261226084500 +0800" channel="福建文旅體育">
+    <title lang="zh">《我为车狂》(体育）</title>
+    <desc lang="zh">福建文旅體育 - 《我为车狂》(体育）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226084500 +0800" stop="20261226090200 +0800" channel="福建文旅體育">
+    <title lang="zh">《心中有片海》（体育）</title>
+    <desc lang="zh">福建文旅體育 - 《心中有片海》（体育）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226090200 +0800" stop="20261226091400 +0800" channel="福建文旅體育">
+    <title lang="zh">福建文旅发布</title>
+    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226091400 +0800" stop="20261226093600 +0800" channel="福建文旅體育">
+    <title lang="zh">《映像福建之守艺》(文旅) 16</title>
+    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 16</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226093600 +0800" stop="20261226095300 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226095300 +0800" stop="20261226100500 +0800" channel="福建文旅體育">
+    <title lang="zh">音乐任我行</title>
+    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226100500 +0800" stop="20261226103900 +0800" channel="福建文旅體育">
+    <title lang="zh">光影记山海新时代 11</title>
+    <desc lang="zh">福建文旅體育 - 光影记山海新时代 11</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226103900 +0800" stop="20261226111100 +0800" channel="福建文旅體育">
+    <title lang="zh">《世界多美丽》 55</title>
+    <desc lang="zh">福建文旅體育 - 《世界多美丽》 55</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226111100 +0800" stop="20261226121300 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026周末戏相逢戏曲展播》 20</title>
+    <desc lang="zh">福建文旅體育 - 《2026周末戏相逢戏曲展播》 20</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226121300 +0800" stop="20261226122800 +0800" channel="福建文旅體育">
+    <title lang="zh">福建文旅发布</title>
+    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226122800 +0800" stop="20261226124000 +0800" channel="福建文旅體育">
+    <title lang="zh">音乐任我行</title>
+    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226124000 +0800" stop="20261226125700 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建 2617</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建 2617</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226125700 +0800" stop="20261226130300 +0800" channel="福建文旅體育">
+    <title lang="zh">午间旅游气象站</title>
+    <desc lang="zh">福建文旅體育 - 午间旅游气象站</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226130300 +0800" stop="20261226132500 +0800" channel="福建文旅體育">
+    <title lang="zh">《映像福建之守艺》(文旅) 16</title>
+    <desc lang="zh">福建文旅體育 - 《映像福建之守艺》(文旅) 16</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226132500 +0800" stop="20261226135900 +0800" channel="福建文旅體育">
+    <title lang="zh">光影记山海新时代 11</title>
+    <desc lang="zh">福建文旅體育 - 光影记山海新时代 11</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226135900 +0800" stop="20261226140900 +0800" channel="福建文旅體育">
+    <title lang="zh">福建文旅发布</title>
+    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226140900 +0800" stop="20261226142700 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建 2617</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建 2617</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226142700 +0800" stop="20261226144500 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026老单走福州》 3</title>
+    <desc lang="zh">福建文旅體育 - 《2026老单走福州》 3</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226144500 +0800" stop="20261226145700 +0800" channel="福建文旅體育">
+    <title lang="zh">《善行八闽 福泽万家》 8</title>
+    <desc lang="zh">福建文旅體育 - 《善行八闽 福泽万家》 8</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226145700 +0800" stop="20261226152900 +0800" channel="福建文旅體育">
+    <title lang="zh">《世界多美丽》 55</title>
+    <desc lang="zh">福建文旅體育 - 《世界多美丽》 55</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226152900 +0800" stop="20261226154100 +0800" channel="福建文旅體育">
+    <title lang="zh">福建文旅发布</title>
+    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226154100 +0800" stop="20261226155800 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建 2617</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建 2617</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226155800 +0800" stop="20261226160500 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026福建非遗档案》 79</title>
+    <desc lang="zh">福建文旅體育 - 《2026福建非遗档案》 79</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226160500 +0800" stop="20261226163700 +0800" channel="福建文旅體育">
+    <title lang="zh">《世界多美丽》 56</title>
+    <desc lang="zh">福建文旅體育 - 《世界多美丽》 56</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226163700 +0800" stop="20261226172400 +0800" channel="福建文旅體育">
+    <title lang="zh">文旅-《浴血荣光》 39</title>
+    <desc lang="zh">福建文旅體育 - 文旅-《浴血荣光》 39</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226172400 +0800" stop="20261226181400 +0800" channel="福建文旅體育">
+    <title lang="zh">文旅-《浴血荣光》 40</title>
+    <desc lang="zh">福建文旅體育 - 文旅-《浴血荣光》 40</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226181400 +0800" stop="20261226203400 +0800" channel="福建文旅體育">
+    <title lang="zh">《2026闽南语金曲颁奖盛典全球王中王争霸赛》</title>
+    <desc lang="zh">福建文旅體育 - 《2026闽南语金曲颁奖盛典全球王中王争霸赛》</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226203400 +0800" stop="20261226204500 +0800" channel="福建文旅體育">
+    <title lang="zh">晚间旅游气象站</title>
+    <desc lang="zh">福建文旅體育 - 晚间旅游气象站</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226204500 +0800" stop="20261226213200 +0800" channel="福建文旅體育">
+    <title lang="zh">《ONE冠军赛》（体育）</title>
+    <desc lang="zh">福建文旅體育 - 《ONE冠军赛》（体育）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226213200 +0800" stop="20261226214400 +0800" channel="福建文旅體育">
+    <title lang="zh">福建文旅发布</title>
+    <desc lang="zh">福建文旅體育 - 福建文旅发布</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226214400 +0800" stop="20261226221800 +0800" channel="福建文旅體育">
+    <title lang="zh">光影记山海新时代 12</title>
+    <desc lang="zh">福建文旅體育 - 光影记山海新时代 12</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226221800 +0800" stop="20261226223000 +0800" channel="福建文旅體育">
+    <title lang="zh">音乐任我行</title>
+    <desc lang="zh">福建文旅體育 - 音乐任我行</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226223000 +0800" stop="20261226224100 +0800" channel="福建文旅體育">
+    <title lang="zh">《天天体彩》(体育)</title>
+    <desc lang="zh">福建文旅體育 - 《天天体彩》(体育)</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226224100 +0800" stop="20261226224500 +0800" channel="福建文旅體育">
+    <title lang="zh">宣传片4段（体育）</title>
+    <desc lang="zh">福建文旅體育 - 宣传片4段（体育）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226224500 +0800" stop="20261226225500 +0800" channel="福建文旅體育">
+    <title lang="zh">《全景福建》（体育）</title>
+    <desc lang="zh">福建文旅體育 - 《全景福建》（体育）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226225500 +0800" stop="20261226230200 +0800" channel="福建文旅體育">
+    <title lang="zh">《福文化》(体育) 278</title>
+    <desc lang="zh">福建文旅體育 - 《福文化》(体育) 278</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226230200 +0800" stop="20261226230800 +0800" channel="福建文旅體育">
+    <title lang="zh">晚间旅游气象站</title>
+    <desc lang="zh">福建文旅體育 - 晚间旅游气象站</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226230800 +0800" stop="20261226232500 +0800" channel="福建文旅體育">
+    <title lang="zh">2026山海福建 2617</title>
+    <desc lang="zh">福建文旅體育 - 2026山海福建 2617</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226232500 +0800" stop="20261226235700 +0800" channel="福建文旅體育">
+    <title lang="zh">《世界多美丽》 56</title>
+    <desc lang="zh">福建文旅體育 - 《世界多美丽》 56</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226235700 +0800" stop="20261227000200 +0800" channel="福建文旅體育">
+    <title lang="zh">2026《清新福建》 1</title>
+    <desc lang="zh">福建文旅體育 - 2026《清新福建》 1</desc>
     <category lang="zh">綜合</category>
   </programme>
   <channel id="福建少兒頻道">
     <display-name lang="zh">福建少兒頻道</display-name>
   </channel>
-  <programme start="20261225070000 +0800" stop="20261225071138 +0800" channel="福建少兒頻道">
-    <title lang="zh">中国熊猫之守护传说（64）</title>
-    <desc lang="zh">福建少兒頻道 - 中国熊猫之守护传说（64）</desc>
+  <programme start="20261226070000 +0800" stop="20261226071141 +0800" channel="福建少兒頻道">
+    <title lang="zh">中国熊猫之守护传说（67）</title>
+    <desc lang="zh">福建少兒頻道 - 中国熊猫之守护传说（67）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225071138 +0800" stop="20261225072319 +0800" channel="福建少兒頻道">
-    <title lang="zh">中国熊猫之守护传说（65）</title>
-    <desc lang="zh">福建少兒頻道 - 中国熊猫之守护传说（65）</desc>
+  <programme start="20261226071141 +0800" stop="20261226072322 +0800" channel="福建少兒頻道">
+    <title lang="zh">中国熊猫之守护传说（68）</title>
+    <desc lang="zh">福建少兒頻道 - 中国熊猫之守护传说（68）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225072319 +0800" stop="20261225073458 +0800" channel="福建少兒頻道">
-    <title lang="zh">中国熊猫之守护传说（66）</title>
-    <desc lang="zh">福建少兒頻道 - 中国熊猫之守护传说（66）</desc>
+  <programme start="20261226072322 +0800" stop="20261226073503 +0800" channel="福建少兒頻道">
+    <title lang="zh">中国熊猫之守护传说（69）</title>
+    <desc lang="zh">福建少兒頻道 - 中国熊猫之守护传说（69）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225073458 +0800" stop="20261225073958 +0800" channel="福建少兒頻道">
+  <programme start="20261226073503 +0800" stop="20261226074003 +0800" channel="福建少兒頻道">
     <title lang="zh">歌曲-请放心吧祖国</title>
     <desc lang="zh">福建少兒頻道 - 歌曲-请放心吧祖国</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225073958 +0800" stop="20261225074322 +0800" channel="福建少兒頻道">
+  <programme start="20261226074003 +0800" stop="20261226074327 +0800" channel="福建少兒頻道">
     <title lang="zh">歌曲-丰收中国年</title>
     <desc lang="zh">福建少兒頻道 - 歌曲-丰收中国年</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225074322 +0800" stop="20261225075121 +0800" channel="福建少兒頻道">
+  <programme start="20261226074327 +0800" stop="20261226075126 +0800" channel="福建少兒頻道">
     <title lang="zh">歌曲-拾光曲</title>
     <desc lang="zh">福建少兒頻道 - 歌曲-拾光曲</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225075121 +0800" stop="20261225080232 +0800" channel="福建少兒頻道">
-    <title lang="zh">乐比悠悠之快乐小伙伴（70）重播</title>
-    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（70）重播</desc>
+  <programme start="20261226075126 +0800" stop="20261226080237 +0800" channel="福建少兒頻道">
+    <title lang="zh">乐比悠悠之快乐小伙伴（73）重播</title>
+    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（73）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225080232 +0800" stop="20261225081738 +0800" channel="福建少兒頻道">
-    <title lang="zh">乐比悠悠之快乐小伙伴（71）重播</title>
-    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（71）重播</desc>
+  <programme start="20261226080237 +0800" stop="20261226081758 +0800" channel="福建少兒頻道">
+    <title lang="zh">乐比悠悠之快乐小伙伴（74）重播</title>
+    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（74）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225081738 +0800" stop="20261225082849 +0800" channel="福建少兒頻道">
-    <title lang="zh">乐比悠悠之快乐小伙伴（72）</title>
-    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（72）</desc>
+  <programme start="20261226081758 +0800" stop="20261226082909 +0800" channel="福建少兒頻道">
+    <title lang="zh">乐比悠悠之快乐小伙伴（75）</title>
+    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（75）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225082849 +0800" stop="20261225084000 +0800" channel="福建少兒頻道">
-    <title lang="zh">乐比悠悠之快乐小伙伴（73）</title>
-    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（73）</desc>
+  <programme start="20261226082909 +0800" stop="20261226084020 +0800" channel="福建少兒頻道">
+    <title lang="zh">乐比悠悠之快乐小伙伴（76）</title>
+    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（76）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225084000 +0800" stop="20261225085311 +0800" channel="福建少兒頻道">
-    <title lang="zh">乐比悠悠之快乐小伙伴（74）</title>
-    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（74）</desc>
+  <programme start="20261226084020 +0800" stop="20261226085345 +0800" channel="福建少兒頻道">
+    <title lang="zh">乐比悠悠之快乐小伙伴（77）</title>
+    <desc lang="zh">福建少兒頻道 - 乐比悠悠之快乐小伙伴（77）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225085311 +0800" stop="20261225090518 +0800" channel="福建少兒頻道">
-    <title lang="zh">风速少年团2（1）</title>
-    <desc lang="zh">福建少兒頻道 - 风速少年团2（1）</desc>
+  <programme start="20261226085345 +0800" stop="20261226090602 +0800" channel="福建少兒頻道">
+    <title lang="zh">风速少年团2（4）重播</title>
+    <desc lang="zh">福建少兒頻道 - 风速少年团2（4）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225090518 +0800" stop="20261225091924 +0800" channel="福建少兒頻道">
-    <title lang="zh">风速少年团2（2）</title>
-    <desc lang="zh">福建少兒頻道 - 风速少年团2（2）</desc>
+  <programme start="20261226090602 +0800" stop="20261226092022 +0800" channel="福建少兒頻道">
+    <title lang="zh">风速少年团2（5）重播</title>
+    <desc lang="zh">福建少兒頻道 - 风速少年团2（5）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225091924 +0800" stop="20261225093158 +0800" channel="福建少兒頻道">
-    <title lang="zh">风速少年团2（3）</title>
-    <desc lang="zh">福建少兒頻道 - 风速少年团2（3）</desc>
+  <programme start="20261226092022 +0800" stop="20261226093211 +0800" channel="福建少兒頻道">
+    <title lang="zh">风速少年团2（6）</title>
+    <desc lang="zh">福建少兒頻道 - 风速少年团2（6）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225093158 +0800" stop="20261225094415 +0800" channel="福建少兒頻道">
-    <title lang="zh">风速少年团2（4）</title>
-    <desc lang="zh">福建少兒頻道 - 风速少年团2（4）</desc>
+  <programme start="20261226093211 +0800" stop="20261226094433 +0800" channel="福建少兒頻道">
+    <title lang="zh">风速少年团2（7）</title>
+    <desc lang="zh">福建少兒頻道 - 风速少年团2（7）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225094415 +0800" stop="20261225095625 +0800" channel="福建少兒頻道">
-    <title lang="zh">风速少年团2（5）</title>
-    <desc lang="zh">福建少兒頻道 - 风速少年团2（5）</desc>
+  <programme start="20261226094433 +0800" stop="20261226095640 +0800" channel="福建少兒頻道">
+    <title lang="zh">风速少年团2（8）</title>
+    <desc lang="zh">福建少兒頻道 - 风速少年团2（8）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225095625 +0800" stop="20261225095802 +0800" channel="福建少兒頻道">
+  <programme start="20261226095640 +0800" stop="20261226095817 +0800" channel="福建少兒頻道">
     <title lang="zh">长征-永远在路上1</title>
     <desc lang="zh">福建少兒頻道 - 长征-永远在路上1</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225095802 +0800" stop="20261225100126 +0800" channel="福建少兒頻道">
+  <programme start="20261226095817 +0800" stop="20261226100141 +0800" channel="福建少兒頻道">
     <title lang="zh">歌曲-丰收中国年</title>
     <desc lang="zh">福建少兒頻道 - 歌曲-丰收中国年</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225100126 +0800" stop="20261225100549 +0800" channel="福建少兒頻道">
+  <programme start="20261226100141 +0800" stop="20261226100604 +0800" channel="福建少兒頻道">
     <title lang="zh">2026福州马拉松宣传1</title>
     <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传1</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225100549 +0800" stop="20261225105119 +0800" channel="福建少兒頻道">
-    <title lang="zh">西北岁月（9）重播</title>
-    <desc lang="zh">福建少兒頻道 - 西北岁月（9）重播</desc>
+  <programme start="20261226100604 +0800" stop="20261226105135 +0800" channel="福建少兒頻道">
+    <title lang="zh">西北岁月（11）重播</title>
+    <desc lang="zh">福建少兒頻道 - 西北岁月（11）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225105119 +0800" stop="20261225113625 +0800" channel="福建少兒頻道">
-    <title lang="zh">西北岁月（10）重播</title>
-    <desc lang="zh">福建少兒頻道 - 西北岁月（10）重播</desc>
+  <programme start="20261226105135 +0800" stop="20261226113652 +0800" channel="福建少兒頻道">
+    <title lang="zh">西北岁月（12）重播</title>
+    <desc lang="zh">福建少兒頻道 - 西北岁月（12）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225113625 +0800" stop="20261225114531 +0800" channel="福建少兒頻道">
-    <title lang="zh">小刺猬吉吉第五季（10）重播</title>
-    <desc lang="zh">福建少兒頻道 - 小刺猬吉吉第五季（10）重播</desc>
+  <programme start="20261226113652 +0800" stop="20261226114629 +0800" channel="福建少兒頻道">
+    <title lang="zh">小刺猬吉吉第六季（1）</title>
+    <desc lang="zh">福建少兒頻道 - 小刺猬吉吉第六季（1）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225114531 +0800" stop="20261225115441 +0800" channel="福建少兒頻道">
-    <title lang="zh">小刺猬吉吉第五季（11）</title>
-    <desc lang="zh">福建少兒頻道 - 小刺猬吉吉第五季（11）</desc>
+  <programme start="20261226114629 +0800" stop="20261226115654 +0800" channel="福建少兒頻道">
+    <title lang="zh">小刺猬吉吉第六季（2）</title>
+    <desc lang="zh">福建少兒頻道 - 小刺猬吉吉第六季（2）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225115441 +0800" stop="20261225120342 +0800" channel="福建少兒頻道">
-    <title lang="zh">小刺猬吉吉第五季（12）</title>
-    <desc lang="zh">福建少兒頻道 - 小刺猬吉吉第五季（12）</desc>
+  <programme start="20261226115654 +0800" stop="20261226120634 +0800" channel="福建少兒頻道">
+    <title lang="zh">小刺猬吉吉第六季（3）</title>
+    <desc lang="zh">福建少兒頻道 - 小刺猬吉吉第六季（3）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225120342 +0800" stop="20261225121243 +0800" channel="福建少兒頻道">
-    <title lang="zh">小刺猬吉吉第五季（13）</title>
-    <desc lang="zh">福建少兒頻道 - 小刺猬吉吉第五季（13）</desc>
+  <programme start="20261226120634 +0800" stop="20261226120958 +0800" channel="福建少兒頻道">
+    <title lang="zh">歌曲-丰收中国年</title>
+    <desc lang="zh">福建少兒頻道 - 歌曲-丰收中国年</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225121243 +0800" stop="20261225121724 +0800" channel="福建少兒頻道">
-    <title lang="zh">2026福州马拉松宣传2</title>
-    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传2</desc>
+  <programme start="20261226120958 +0800" stop="20261226121439 +0800" channel="福建少兒頻道">
+    <title lang="zh">2026福州马拉松宣传1</title>
+    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传1</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225121724 +0800" stop="20261225122324 +0800" channel="福建少兒頻道">
-    <title lang="zh">大玩家（2381）重播</title>
-    <desc lang="zh">福建少兒頻道 - 大玩家（2381）重播</desc>
+  <programme start="20261226121439 +0800" stop="20261226122039 +0800" channel="福建少兒頻道">
+    <title lang="zh">大玩家（2382）重播</title>
+    <desc lang="zh">福建少兒頻道 - 大玩家（2382）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225122324 +0800" stop="20261225123649 +0800" channel="福建少兒頻道">
-    <title lang="zh">李哪吒上学记（11）重播</title>
-    <desc lang="zh">福建少兒頻道 - 李哪吒上学记（11）重播</desc>
+  <programme start="20261226122039 +0800" stop="20261226123459 +0800" channel="福建少兒頻道">
+    <title lang="zh">霸王龙雷奇（1）</title>
+    <desc lang="zh">福建少兒頻道 - 霸王龙雷奇（1）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225123649 +0800" stop="20261225124754 +0800" channel="福建少兒頻道">
-    <title lang="zh">李哪吒上学记（12）重播</title>
-    <desc lang="zh">福建少兒頻道 - 李哪吒上学记（12）重播</desc>
+  <programme start="20261226123459 +0800" stop="20261226124658 +0800" channel="福建少兒頻道">
+    <title lang="zh">霸王龙雷奇（3）</title>
+    <desc lang="zh">福建少兒頻道 - 霸王龙雷奇（3）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225124754 +0800" stop="20261225125827 +0800" channel="福建少兒頻道">
-    <title lang="zh">李哪吒上学记（13）重播</title>
-    <desc lang="zh">福建少兒頻道 - 李哪吒上学记（13）重播</desc>
+  <programme start="20261226124658 +0800" stop="20261226125857 +0800" channel="福建少兒頻道">
+    <title lang="zh">霸王龙雷奇（5）</title>
+    <desc lang="zh">福建少兒頻道 - 霸王龙雷奇（5）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225125827 +0800" stop="20261225130048 +0800" channel="福建少兒頻道">
+  <programme start="20261226125857 +0800" stop="20261226130118 +0800" channel="福建少兒頻道">
     <title lang="zh">超高清视界宣传</title>
     <desc lang="zh">福建少兒頻道 - 超高清视界宣传</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225130048 +0800" stop="20261225130348 +0800" channel="福建少兒頻道">
+  <programme start="20261226130118 +0800" stop="20261226130418 +0800" channel="福建少兒頻道">
     <title lang="zh">禁毒25-青青稞稞篇</title>
     <desc lang="zh">福建少兒頻道 - 禁毒25-青青稞稞篇</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225130348 +0800" stop="20261225130701 +0800" channel="福建少兒頻道">
+  <programme start="20261226130418 +0800" stop="20261226130731 +0800" channel="福建少兒頻道">
     <title lang="zh">校园安全-《应急MV》</title>
     <desc lang="zh">福建少兒頻道 - 校园安全-《应急MV》</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225130701 +0800" stop="20261225130838 +0800" channel="福建少兒頻道">
+  <programme start="20261226130731 +0800" stop="20261226130908 +0800" channel="福建少兒頻道">
     <title lang="zh">长征-山河作证精神永续2</title>
     <desc lang="zh">福建少兒頻道 - 长征-山河作证精神永续2</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225130838 +0800" stop="20261225131522 +0800" channel="福建少兒頻道">
+  <programme start="20261226130908 +0800" stop="20261226131552 +0800" channel="福建少兒頻道">
     <title lang="zh">歌曲-拾光曲</title>
     <desc lang="zh">福建少兒頻道 - 歌曲-拾光曲</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225131522 +0800" stop="20261225132635 +0800" channel="福建少兒頻道">
-    <title lang="zh">李哪吒上学记（14）</title>
-    <desc lang="zh">福建少兒頻道 - 李哪吒上学记（14）</desc>
+  <programme start="20261226131552 +0800" stop="20261226132751 +0800" channel="福建少兒頻道">
+    <title lang="zh">霸王龙雷奇（7）</title>
+    <desc lang="zh">福建少兒頻道 - 霸王龙雷奇（7）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225132635 +0800" stop="20261225133704 +0800" channel="福建少兒頻道">
-    <title lang="zh">李哪吒上学记（15）</title>
-    <desc lang="zh">福建少兒頻道 - 李哪吒上学记（15）</desc>
+  <programme start="20261226132751 +0800" stop="20261226133950 +0800" channel="福建少兒頻道">
+    <title lang="zh">霸王龙雷奇（9）</title>
+    <desc lang="zh">福建少兒頻道 - 霸王龙雷奇（9）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225133704 +0800" stop="20261225134817 +0800" channel="福建少兒頻道">
-    <title lang="zh">李哪吒上学记（16）</title>
-    <desc lang="zh">福建少兒頻道 - 李哪吒上学记（16）</desc>
+  <programme start="20261226133950 +0800" stop="20261226135149 +0800" channel="福建少兒頻道">
+    <title lang="zh">霸王龙雷奇（11）</title>
+    <desc lang="zh">福建少兒頻道 - 霸王龙雷奇（11）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225134817 +0800" stop="20261225135035 +0800" channel="福建少兒頻道">
+  <programme start="20261226135149 +0800" stop="20261226135407 +0800" channel="福建少兒頻道">
     <title lang="zh">2026福州马拉松宣传3</title>
     <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传3</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225135035 +0800" stop="20261225135327 +0800" channel="福建少兒頻道">
+  <programme start="20261226135407 +0800" stop="20261226135659 +0800" channel="福建少兒頻道">
     <title lang="zh">王文教杯羽毛球公开赛宣传2-12.5</title>
     <desc lang="zh">福建少兒頻道 - 王文教杯羽毛球公开赛宣传2-12.5</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225135327 +0800" stop="20261225135918 +0800" channel="福建少兒頻道">
-    <title lang="zh">盒子联盟之坦克大作战二（22）重播</title>
-    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（22）重播</desc>
+  <programme start="20261226135659 +0800" stop="20261226140250 +0800" channel="福建少兒頻道">
+    <title lang="zh">盒子联盟之坦克大作战二（25）重播</title>
+    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（25）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225135918 +0800" stop="20261225140509 +0800" channel="福建少兒頻道">
-    <title lang="zh">盒子联盟之坦克大作战二（23）重播</title>
-    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（23）重播</desc>
+  <programme start="20261226140250 +0800" stop="20261226140841 +0800" channel="福建少兒頻道">
+    <title lang="zh">盒子联盟之坦克大作战二（26）重播</title>
+    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（26）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225140509 +0800" stop="20261225141100 +0800" channel="福建少兒頻道">
-    <title lang="zh">盒子联盟之坦克大作战二（24）</title>
-    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（24）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225141100 +0800" stop="20261225141651 +0800" channel="福建少兒頻道">
-    <title lang="zh">盒子联盟之坦克大作战二（25）</title>
-    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（25）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225141651 +0800" stop="20261225142242 +0800" channel="福建少兒頻道">
-    <title lang="zh">盒子联盟之坦克大作战二（26）</title>
-    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（26）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225142242 +0800" stop="20261225143043 +0800" channel="福建少兒頻道">
+  <programme start="20261226140841 +0800" stop="20261226141432 +0800" channel="福建少兒頻道">
     <title lang="zh">盒子联盟之坦克大作战二（27）</title>
     <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（27）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225143043 +0800" stop="20261225144214 +0800" channel="福建少兒頻道">
-    <title lang="zh">天眼归来梦想之旅（13）重播</title>
-    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（13）重播</desc>
+  <programme start="20261226141432 +0800" stop="20261226142023 +0800" channel="福建少兒頻道">
+    <title lang="zh">盒子联盟之坦克大作战二（28）</title>
+    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（28）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225144214 +0800" stop="20261225145343 +0800" channel="福建少兒頻道">
-    <title lang="zh">天眼归来梦想之旅（14）</title>
-    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（14）</desc>
+  <programme start="20261226142023 +0800" stop="20261226142614 +0800" channel="福建少兒頻道">
+    <title lang="zh">盒子联盟之坦克大作战二（29）</title>
+    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（29）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225145343 +0800" stop="20261225150740 +0800" channel="福建少兒頻道">
-    <title lang="zh">天眼归来梦想之旅（15）</title>
-    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（15）</desc>
+  <programme start="20261226142614 +0800" stop="20261226143430 +0800" channel="福建少兒頻道">
+    <title lang="zh">盒子联盟之坦克大作战二（30）</title>
+    <desc lang="zh">福建少兒頻道 - 盒子联盟之坦克大作战二（30）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225150740 +0800" stop="20261225151911 +0800" channel="福建少兒頻道">
-    <title lang="zh">天眼归来梦想之旅（16）</title>
-    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（16）</desc>
+  <programme start="20261226143430 +0800" stop="20261226144601 +0800" channel="福建少兒頻道">
+    <title lang="zh">天眼归来梦想之旅（16）重播</title>
+    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（16）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225151911 +0800" stop="20261225153038 +0800" channel="福建少兒頻道">
-    <title lang="zh">开心超人联盟之勇敢之城2超人计划（1）</title>
-    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（1）</desc>
+  <programme start="20261226144601 +0800" stop="20261226145732 +0800" channel="福建少兒頻道">
+    <title lang="zh">天眼归来梦想之旅（17）</title>
+    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（17）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225153038 +0800" stop="20261225154207 +0800" channel="福建少兒頻道">
-    <title lang="zh">开心超人联盟之勇敢之城2超人计划（2）</title>
-    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（2）</desc>
+  <programme start="20261226145732 +0800" stop="20261226151144 +0800" channel="福建少兒頻道">
+    <title lang="zh">天眼归来梦想之旅（18）</title>
+    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（18）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225154207 +0800" stop="20261225154707 +0800" channel="福建少兒頻道">
-    <title lang="zh">歌曲-请放心吧祖国</title>
-    <desc lang="zh">福建少兒頻道 - 歌曲-请放心吧祖国</desc>
+  <programme start="20261226151144 +0800" stop="20261226152315 +0800" channel="福建少兒頻道">
+    <title lang="zh">天眼归来梦想之旅（19）</title>
+    <desc lang="zh">福建少兒頻道 - 天眼归来梦想之旅（19）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225154707 +0800" stop="20261225155144 +0800" channel="福建少兒頻道">
-    <title lang="zh">2026福州马拉松宣传4</title>
-    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传4</desc>
+  <programme start="20261226152315 +0800" stop="20261226153446 +0800" channel="福建少兒頻道">
+    <title lang="zh">开心超人联盟之勇敢之城2超人计划（4）重播</title>
+    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（4）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225155144 +0800" stop="20261225160309 +0800" channel="福建少兒頻道">
-    <title lang="zh">开心超人联盟之勇敢之城2超人计划（3）</title>
-    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（3）</desc>
+  <programme start="20261226153446 +0800" stop="20261226154611 +0800" channel="福建少兒頻道">
+    <title lang="zh">开心超人联盟之勇敢之城2超人计划（5）重播</title>
+    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（5）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225160309 +0800" stop="20261225161440 +0800" channel="福建少兒頻道">
-    <title lang="zh">开心超人联盟之勇敢之城2超人计划（4）</title>
-    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（4）</desc>
+  <programme start="20261226154611 +0800" stop="20261226155048 +0800" channel="福建少兒頻道">
+    <title lang="zh">2026福州马拉松宣传3</title>
+    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传3</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225161440 +0800" stop="20261225162813 +0800" channel="福建少兒頻道">
-    <title lang="zh">开心超人联盟之勇敢之城2超人计划（5）</title>
-    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（5）</desc>
+  <programme start="20261226155048 +0800" stop="20261226160212 +0800" channel="福建少兒頻道">
+    <title lang="zh">开心超人联盟之勇敢之城2超人计划（6）</title>
+    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（6）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225162813 +0800" stop="20261225163950 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊熊帮帮团4（22）重播</title>
-    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团4（22）重播</desc>
+  <programme start="20261226160212 +0800" stop="20261226161340 +0800" channel="福建少兒頻道">
+    <title lang="zh">开心超人联盟之勇敢之城2超人计划（7）</title>
+    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（7）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225163950 +0800" stop="20261225165127 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊熊帮帮团4（23）重播</title>
-    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团4（23）重播</desc>
+  <programme start="20261226161340 +0800" stop="20261226162729 +0800" channel="福建少兒頻道">
+    <title lang="zh">开心超人联盟之勇敢之城2超人计划（8）</title>
+    <desc lang="zh">福建少兒頻道 - 开心超人联盟之勇敢之城2超人计划（8）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225165127 +0800" stop="20261225170511 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊熊帮帮团4（24）</title>
-    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团4（24）</desc>
+  <programme start="20261226162729 +0800" stop="20261226163911 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊熊帮帮团5（1）</title>
+    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团5（1）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225170511 +0800" stop="20261225171648 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊熊帮帮团4（25）</title>
-    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团4（25）</desc>
+  <programme start="20261226163911 +0800" stop="20261226165053 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊熊帮帮团5（2）</title>
+    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团5（2）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225171648 +0800" stop="20261225173025 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊熊帮帮团4（26）</title>
-    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团4（26）</desc>
+  <programme start="20261226165053 +0800" stop="20261226170442 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊熊帮帮团5（3）</title>
+    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团5（3）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225173025 +0800" stop="20261225173040 +0800" channel="福建少兒頻道">
+  <programme start="20261226170442 +0800" stop="20261226171624 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊熊帮帮团5（4）</title>
+    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团5（4）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226171624 +0800" stop="20261226173021 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊熊帮帮团5（5）</title>
+    <desc lang="zh">福建少兒頻道 - 熊熊帮帮团5（5）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226173021 +0800" stop="20261226173036 +0800" channel="福建少兒頻道">
     <title lang="zh">偶们来了片头</title>
     <desc lang="zh">福建少兒頻道 - 偶们来了片头</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225173040 +0800" stop="20261225174238 +0800" channel="福建少兒頻道">
-    <title lang="zh">海底小纵队第十季（17）重播</title>
-    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（17）重播</desc>
+  <programme start="20261226173036 +0800" stop="20261226174234 +0800" channel="福建少兒頻道">
+    <title lang="zh">海底小纵队第十季（20）重播</title>
+    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（20）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225174238 +0800" stop="20261225175601 +0800" channel="福建少兒頻道">
-    <title lang="zh">海底小纵队第十季（18）重播</title>
-    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（18）重播</desc>
+  <programme start="20261226174234 +0800" stop="20261226175557 +0800" channel="福建少兒頻道">
+    <title lang="zh">海底小纵队第十季（21）重播</title>
+    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（21）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225175601 +0800" stop="20261225180759 +0800" channel="福建少兒頻道">
-    <title lang="zh">海底小纵队第十季（19）重播</title>
-    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（19）重播</desc>
+  <programme start="20261226175557 +0800" stop="20261226180755 +0800" channel="福建少兒頻道">
+    <title lang="zh">海底小纵队第十季（22）重播</title>
+    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（22）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225180759 +0800" stop="20261225181957 +0800" channel="福建少兒頻道">
-    <title lang="zh">海底小纵队第十季（20）</title>
-    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（20）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225181957 +0800" stop="20261225183341 +0800" channel="福建少兒頻道">
-    <title lang="zh">海底小纵队第十季（21）</title>
-    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（21）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225183341 +0800" stop="20261225184539 +0800" channel="福建少兒頻道">
-    <title lang="zh">海底小纵队第十季（22）</title>
-    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（22）</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225184539 +0800" stop="20261225185952 +0800" channel="福建少兒頻道">
+  <programme start="20261226180755 +0800" stop="20261226181953 +0800" channel="福建少兒頻道">
     <title lang="zh">海底小纵队第十季（23）</title>
     <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（23）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225185952 +0800" stop="20261225190552 +0800" channel="福建少兒頻道">
+  <programme start="20261226181953 +0800" stop="20261226183347 +0800" channel="福建少兒頻道">
+    <title lang="zh">海底小纵队第十季（24）</title>
+    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（24）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226183347 +0800" stop="20261226184545 +0800" channel="福建少兒頻道">
+    <title lang="zh">海底小纵队第十季（25）</title>
+    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（25）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226184545 +0800" stop="20261226185958 +0800" channel="福建少兒頻道">
+    <title lang="zh">海底小纵队第十季（26）</title>
+    <desc lang="zh">福建少兒頻道 - 海底小纵队第十季（26）</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226185958 +0800" stop="20261226190558 +0800" channel="福建少兒頻道">
     <title lang="zh">大玩家（2382）</title>
     <desc lang="zh">福建少兒頻道 - 大玩家（2382）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225190552 +0800" stop="20261225190810 +0800" channel="福建少兒頻道">
+  <programme start="20261226190558 +0800" stop="20261226190816 +0800" channel="福建少兒頻道">
     <title lang="zh">2026福州马拉松宣传5</title>
     <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传5</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225190810 +0800" stop="20261225190840 +0800" channel="福建少兒頻道">
+  <programme start="20261226190816 +0800" stop="20261226190846 +0800" channel="福建少兒頻道">
     <title lang="zh">王文教杯羽毛球公开赛宣传2-12.5</title>
     <desc lang="zh">福建少兒頻道 - 王文教杯羽毛球公开赛宣传2-12.5</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225190840 +0800" stop="20261225191010 +0800" channel="福建少兒頻道">
+  <programme start="20261226190846 +0800" stop="20261226191016 +0800" channel="福建少兒頻道">
     <title lang="zh">长征-山河的回信3</title>
     <desc lang="zh">福建少兒頻道 - 长征-山河的回信3</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225191010 +0800" stop="20261225192309 +0800" channel="福建少兒頻道">
-    <title lang="zh">超级飞侠21之动物守护任务 上（2）重播</title>
-    <desc lang="zh">福建少兒頻道 - 超级飞侠21之动物守护任务 上（2）重播</desc>
+  <programme start="20261226191016 +0800" stop="20261226192315 +0800" channel="福建少兒頻道">
+    <title lang="zh">超级飞侠21之动物守护任务 上（3）重播</title>
+    <desc lang="zh">福建少兒頻道 - 超级飞侠21之动物守护任务 上（3）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225192309 +0800" stop="20261225193748 +0800" channel="福建少兒頻道">
-    <title lang="zh">超级飞侠21之动物守护任务 上（3）</title>
-    <desc lang="zh">福建少兒頻道 - 超级飞侠21之动物守护任务 上（3）</desc>
+  <programme start="20261226192315 +0800" stop="20261226193759 +0800" channel="福建少兒頻道">
+    <title lang="zh">超级飞侠21之动物守护任务 上（4）</title>
+    <desc lang="zh">福建少兒頻道 - 超级飞侠21之动物守护任务 上（4）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225193748 +0800" stop="20261225194928 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊出没之小小世界2（46）重播</title>
-    <desc lang="zh">福建少兒頻道 - 熊出没之小小世界2（46）重播</desc>
+  <programme start="20261226193759 +0800" stop="20261226194939 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊出没之神奇宝物2（1）</title>
+    <desc lang="zh">福建少兒頻道 - 熊出没之神奇宝物2（1）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225194928 +0800" stop="20261225200308 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊出没之小小世界2（47）</title>
-    <desc lang="zh">福建少兒頻道 - 熊出没之小小世界2（47）</desc>
+  <programme start="20261226194939 +0800" stop="20261226200319 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊出没之神奇宝物2（2）</title>
+    <desc lang="zh">福建少兒頻道 - 熊出没之神奇宝物2（2）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225200308 +0800" stop="20261225201448 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊出没之小小世界2（48）</title>
-    <desc lang="zh">福建少兒頻道 - 熊出没之小小世界2（48）</desc>
+  <programme start="20261226200319 +0800" stop="20261226201459 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊出没之神奇宝物2（3）</title>
+    <desc lang="zh">福建少兒頻道 - 熊出没之神奇宝物2（3）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225201448 +0800" stop="20261225202628 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊出没之小小世界2（49）</title>
-    <desc lang="zh">福建少兒頻道 - 熊出没之小小世界2（49）</desc>
+  <programme start="20261226201459 +0800" stop="20261226202639 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊出没之神奇宝物2（4）</title>
+    <desc lang="zh">福建少兒頻道 - 熊出没之神奇宝物2（4）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225202628 +0800" stop="20261225203948 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊出没之小小世界2（50）</title>
-    <desc lang="zh">福建少兒頻道 - 熊出没之小小世界2（50）</desc>
+  <programme start="20261226202639 +0800" stop="20261226203959 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊出没之神奇宝物2（5）</title>
+    <desc lang="zh">福建少兒頻道 - 熊出没之神奇宝物2（5）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225203948 +0800" stop="20261225205128 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊出没之小小世界2（51）</title>
-    <desc lang="zh">福建少兒頻道 - 熊出没之小小世界2（51）</desc>
+  <programme start="20261226203959 +0800" stop="20261226205139 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊出没之神奇宝物2（6）</title>
+    <desc lang="zh">福建少兒頻道 - 熊出没之神奇宝物2（6）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225205128 +0800" stop="20261225210308 +0800" channel="福建少兒頻道">
-    <title lang="zh">熊出没之小小世界2（52）</title>
-    <desc lang="zh">福建少兒頻道 - 熊出没之小小世界2（52）</desc>
+  <programme start="20261226205139 +0800" stop="20261226210319 +0800" channel="福建少兒頻道">
+    <title lang="zh">熊出没之神奇宝物2（7）</title>
+    <desc lang="zh">福建少兒頻道 - 熊出没之神奇宝物2（7）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225210308 +0800" stop="20261225211008 +0800" channel="福建少兒頻道">
-    <title lang="zh">原来是这样（9）</title>
-    <desc lang="zh">福建少兒頻道 - 原来是这样（9）</desc>
+  <programme start="20261226210319 +0800" stop="20261226211019 +0800" channel="福建少兒頻道">
+    <title lang="zh">原来是这样（9）重播</title>
+    <desc lang="zh">福建少兒頻道 - 原来是这样（9）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225211008 +0800" stop="20261225211226 +0800" channel="福建少兒頻道">
-    <title lang="zh">2026福州马拉松宣传6</title>
-    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传6</desc>
+  <programme start="20261226211019 +0800" stop="20261226211237 +0800" channel="福建少兒頻道">
+    <title lang="zh">2026福州马拉松宣传8</title>
+    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传8</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225211226 +0800" stop="20261225211256 +0800" channel="福建少兒頻道">
+  <programme start="20261226211237 +0800" stop="20261226211307 +0800" channel="福建少兒頻道">
     <title lang="zh">王文教杯羽毛球公开赛宣传2-12.5</title>
     <desc lang="zh">福建少兒頻道 - 王文教杯羽毛球公开赛宣传2-12.5</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225211256 +0800" stop="20261225211551 +0800" channel="福建少兒頻道">
+  <programme start="20261226211307 +0800" stop="20261226211602 +0800" channel="福建少兒頻道">
     <title lang="zh">长征-长征精神薪火永续4</title>
     <desc lang="zh">福建少兒頻道 - 长征-长征精神薪火永续4</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225211551 +0800" stop="20261225212818 +0800" channel="福建少兒頻道">
-    <title lang="zh">猪猪侠之超星五灵侠8（7）重播</title>
-    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（7）重播</desc>
+  <programme start="20261226211602 +0800" stop="20261226212815 +0800" channel="福建少兒頻道">
+    <title lang="zh">猪猪侠之超星五灵侠8（9）重播</title>
+    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（9）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225212818 +0800" stop="20261225214236 +0800" channel="福建少兒頻道">
-    <title lang="zh">猪猪侠之超星五灵侠8（8）</title>
-    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（8）</desc>
+  <programme start="20261226212815 +0800" stop="20261226214230 +0800" channel="福建少兒頻道">
+    <title lang="zh">猪猪侠之超星五灵侠8（10）</title>
+    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（10）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225214236 +0800" stop="20261225215449 +0800" channel="福建少兒頻道">
-    <title lang="zh">猪猪侠之超星五灵侠8（9）</title>
-    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（9）</desc>
+  <programme start="20261226214230 +0800" stop="20261226215459 +0800" channel="福建少兒頻道">
+    <title lang="zh">猪猪侠之超星五灵侠8（11）</title>
+    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（11）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225215449 +0800" stop="20261225215616 +0800" channel="福建少兒頻道">
+  <programme start="20261226215459 +0800" stop="20261226215626 +0800" channel="福建少兒頻道">
     <title lang="zh">超高清视界 让生活变得更美好宣传</title>
     <desc lang="zh">福建少兒頻道 - 超高清视界 让生活变得更美好宣传</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225215616 +0800" stop="20261225215749 +0800" channel="福建少兒頻道">
+  <programme start="20261226215626 +0800" stop="20261226215759 +0800" channel="福建少兒頻道">
     <title lang="zh">长征-灯影长征5</title>
     <desc lang="zh">福建少兒頻道 - 长征-灯影长征5</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225215749 +0800" stop="20261225220348 +0800" channel="福建少兒頻道">
-    <title lang="zh">2026福州马拉松宣传7</title>
-    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传7</desc>
+  <programme start="20261226215759 +0800" stop="20261226220356 +0800" channel="福建少兒頻道">
+    <title lang="zh">2026福州马拉松宣传8</title>
+    <desc lang="zh">福建少兒頻道 - 2026福州马拉松宣传8</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225220348 +0800" stop="20261225224928 +0800" channel="福建少兒頻道">
-    <title lang="zh">西北岁月（11）</title>
-    <desc lang="zh">福建少兒頻道 - 西北岁月（11）</desc>
+  <programme start="20261226220356 +0800" stop="20261226224935 +0800" channel="福建少兒頻道">
+    <title lang="zh">西北岁月（13）</title>
+    <desc lang="zh">福建少兒頻道 - 西北岁月（13）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225224928 +0800" stop="20261225233226 +0800" channel="福建少兒頻道">
-    <title lang="zh">西北岁月（12）</title>
-    <desc lang="zh">福建少兒頻道 - 西北岁月（12）</desc>
+  <programme start="20261226224935 +0800" stop="20261226233233 +0800" channel="福建少兒頻道">
+    <title lang="zh">西北岁月（14）</title>
+    <desc lang="zh">福建少兒頻道 - 西北岁月（14）</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225233226 +0800" stop="20261225233353 +0800" channel="福建少兒頻道">
+  <programme start="20261226233233 +0800" stop="20261226233400 +0800" channel="福建少兒頻道">
     <title lang="zh">超高清视界 让生活变得更美好宣传</title>
     <desc lang="zh">福建少兒頻道 - 超高清视界 让生活变得更美好宣传</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225233353 +0800" stop="20261225233718 +0800" channel="福建少兒頻道">
+  <programme start="20261226233400 +0800" stop="20261226233725 +0800" channel="福建少兒頻道">
     <title lang="zh">王文教杯羽毛球公开赛宣传2-12.5</title>
     <desc lang="zh">福建少兒頻道 - 王文教杯羽毛球公开赛宣传2-12.5</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225233718 +0800" stop="20261225234941 +0800" channel="福建少兒頻道">
-    <title lang="zh">猪猪侠之超星五灵侠8（8）重播</title>
-    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（8）重播</desc>
+  <programme start="20261226233725 +0800" stop="20261226234945 +0800" channel="福建少兒頻道">
+    <title lang="zh">猪猪侠之超星五灵侠8（10）重播</title>
+    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（10）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225234941 +0800" stop="20261225235441 +0800" channel="福建少兒頻道">
-    <title lang="zh">猪猪侠之超星五灵侠8（9）重播</title>
-    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（9）重播</desc>
+  <programme start="20261226234945 +0800" stop="20261226235445 +0800" channel="福建少兒頻道">
+    <title lang="zh">猪猪侠之超星五灵侠8（11）重播</title>
+    <desc lang="zh">福建少兒頻道 - 猪猪侠之超星五灵侠8（11）重播</desc>
     <category lang="zh">綜合</category>
   </programme>
   <channel id="海峽衛視">
     <display-name lang="zh">海峽衛視</display-name>
   </channel>
-  <programme start="20261225000000 +0800" stop="20261225004200 +0800" channel="海峽衛視">
+  <programme start="20261226000000 +0800" stop="20261226004200 +0800" channel="海峽衛視">
     <title lang="zh">重播今日海峡</title>
     <desc lang="zh">海峽衛視 - 重播今日海峡</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225004200 +0800" stop="20261225010600 +0800" channel="海峽衛視">
-    <title lang="zh">重播宝岛，报到！</title>
-    <desc lang="zh">海峽衛視 - 重播宝岛，报到！</desc>
+  <programme start="20261226004200 +0800" stop="20261226010600 +0800" channel="海峽衛視">
+    <title lang="zh">重播海峡拼经济</title>
+    <desc lang="zh">海峽衛視 - 重播海峡拼经济</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225010600 +0800" stop="20261225011400 +0800" channel="海峽衛視">
+  <programme start="20261226010600 +0800" stop="20261226011300 +0800" channel="海峽衛視">
     <title lang="zh">重播早餐中国第一季</title>
     <desc lang="zh">海峽衛視 - 重播早餐中国第一季</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225011400 +0800" stop="20261225013900 +0800" channel="海峽衛視">
+  <programme start="20261226011300 +0800" stop="20261226013800 +0800" channel="海峽衛視">
     <title lang="zh">重播精品纪录片</title>
     <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225013900 +0800" stop="20261225020400 +0800" channel="海峽衛視">
+  <programme start="20261226013800 +0800" stop="20261226020300 +0800" channel="海峽衛視">
     <title lang="zh">重播精品纪录片</title>
     <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225020400 +0800" stop="20261225022100 +0800" channel="海峽衛視">
-    <title lang="zh">重播山海福建</title>
-    <desc lang="zh">海峽衛視 - 重播山海福建</desc>
+  <programme start="20261226020300 +0800" stop="20261226022000 +0800" channel="海峽衛視">
+    <title lang="zh">重播心中有片海</title>
+    <desc lang="zh">海峽衛視 - 重播心中有片海</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225022100 +0800" stop="20261225030500 +0800" channel="海峽衛視">
-    <title lang="zh">重播青春剧场:野狗骨头 第32集</title>
-    <desc lang="zh">海峽衛視 - 重播青春剧场:野狗骨头 第32集</desc>
+  <programme start="20261226022000 +0800" stop="20261226030400 +0800" channel="海峽衛視">
+    <title lang="zh">重播青春剧场:太平年 第3集</title>
+    <desc lang="zh">海峽衛視 - 重播青春剧场:太平年 第3集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225030500 +0800" stop="20261225034900 +0800" channel="海峽衛視">
-    <title lang="zh">重播青春剧场:太平年 第1集</title>
-    <desc lang="zh">海峽衛視 - 重播青春剧场:太平年 第1集</desc>
+  <programme start="20261226030400 +0800" stop="20261226034800 +0800" channel="海峽衛視">
+    <title lang="zh">重播青春剧场:太平年 第4集</title>
+    <desc lang="zh">海峽衛視 - 重播青春剧场:太平年 第4集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225034900 +0800" stop="20261225043300 +0800" channel="海峽衛視">
-    <title lang="zh">重播青春剧场:太平年 第2集</title>
-    <desc lang="zh">海峽衛視 - 重播青春剧场:太平年 第2集</desc>
+  <programme start="20261226034800 +0800" stop="20261226043200 +0800" channel="海峽衛視">
+    <title lang="zh">重播青春剧场:太平年 第5集</title>
+    <desc lang="zh">海峽衛視 - 重播青春剧场:太平年 第5集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225043300 +0800" stop="20261225045800 +0800" channel="海峽衛視">
+  <programme start="20261226043200 +0800" stop="20261226045700 +0800" channel="海峽衛視">
     <title lang="zh">重播精品纪录片</title>
     <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225045800 +0800" stop="20261225054000 +0800" channel="海峽衛視">
+  <programme start="20261226045700 +0800" stop="20261226053900 +0800" channel="海峽衛視">
     <title lang="zh">重播今日海峡</title>
     <desc lang="zh">海峽衛視 - 重播今日海峡</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225054000 +0800" stop="20261225060400 +0800" channel="海峽衛視">
-    <title lang="zh">重播宝岛，报到！</title>
-    <desc lang="zh">海峽衛視 - 重播宝岛，报到！</desc>
+  <programme start="20261226053900 +0800" stop="20261226060300 +0800" channel="海峽衛視">
+    <title lang="zh">重播海峡拼经济</title>
+    <desc lang="zh">海峽衛視 - 重播海峡拼经济</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225060400 +0800" stop="20261225062200 +0800" channel="海峽衛視">
-    <title lang="zh">重播山海福建</title>
-    <desc lang="zh">海峽衛視 - 重播山海福建</desc>
+  <programme start="20261226060300 +0800" stop="20261226062100 +0800" channel="海峽衛視">
+    <title lang="zh">重播心中有片海</title>
+    <desc lang="zh">海峽衛視 - 重播心中有片海</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225062200 +0800" stop="20261225064700 +0800" channel="海峽衛視">
+  <programme start="20261226062100 +0800" stop="20261226064600 +0800" channel="海峽衛視">
     <title lang="zh">重播精品纪录片</title>
     <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225064700 +0800" stop="20261225071200 +0800" channel="海峽衛視">
+  <programme start="20261226064600 +0800" stop="20261226071100 +0800" channel="海峽衛視">
     <title lang="zh">重播精品纪录片</title>
     <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225071200 +0800" stop="20261225075600 +0800" channel="海峽衛視">
+  <programme start="20261226071100 +0800" stop="20261226075500 +0800" channel="海峽衛視">
     <title lang="zh">重播今日海峡</title>
     <desc lang="zh">海峽衛視 - 重播今日海峡</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225075600 +0800" stop="20261225082100 +0800" channel="海峽衛視">
+  <programme start="20261226075500 +0800" stop="20261226082000 +0800" channel="海峽衛視">
     <title lang="zh">重播精品纪录片</title>
     <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225082100 +0800" stop="20261225084500 +0800" channel="海峽衛視">
-    <title lang="zh">重播宝岛，报到！</title>
-    <desc lang="zh">海峽衛視 - 重播宝岛，报到！</desc>
+  <programme start="20261226082000 +0800" stop="20261226084400 +0800" channel="海峽衛視">
+    <title lang="zh">重播海峡拼经济</title>
+    <desc lang="zh">海峽衛視 - 重播海峡拼经济</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225084500 +0800" stop="20261225090200 +0800" channel="海峽衛視">
-    <title lang="zh">重播山海福建</title>
-    <desc lang="zh">海峽衛視 - 重播山海福建</desc>
+  <programme start="20261226084400 +0800" stop="20261226090200 +0800" channel="海峽衛視">
+    <title lang="zh">重播心中有片海</title>
+    <desc lang="zh">海峽衛視 - 重播心中有片海</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225090200 +0800" stop="20261225090700 +0800" channel="海峽衛視">
+  <programme start="20261226090200 +0800" stop="20261226090700 +0800" channel="海峽衛視">
     <title lang="zh">重播早餐中国第一季</title>
     <desc lang="zh">海峽衛視 - 重播早餐中国第一季</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225090700 +0800" stop="20261225095100 +0800" channel="海峽衛視">
-    <title lang="zh">时代剧场:前途无量 第4集</title>
-    <desc lang="zh">海峽衛視 - 时代剧场:前途无量 第4集</desc>
+  <programme start="20261226090700 +0800" stop="20261226095100 +0800" channel="海峽衛視">
+    <title lang="zh">时代剧场:前途无量 第7集</title>
+    <desc lang="zh">海峽衛視 - 时代剧场:前途无量 第7集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225095100 +0800" stop="20261225103500 +0800" channel="海峽衛視">
-    <title lang="zh">时代剧场:前途无量 第5集</title>
-    <desc lang="zh">海峽衛視 - 时代剧场:前途无量 第5集</desc>
+  <programme start="20261226095100 +0800" stop="20261226103500 +0800" channel="海峽衛視">
+    <title lang="zh">时代剧场:前途无量 第8集</title>
+    <desc lang="zh">海峽衛視 - 时代剧场:前途无量 第8集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225103500 +0800" stop="20261225111900 +0800" channel="海峽衛視">
-    <title lang="zh">时代剧场:前途无量 第6集</title>
-    <desc lang="zh">海峽衛視 - 时代剧场:前途无量 第6集</desc>
+  <programme start="20261226103500 +0800" stop="20261226111900 +0800" channel="海峽衛視">
+    <title lang="zh">时代剧场:前途无量 第9集</title>
+    <desc lang="zh">海峽衛視 - 时代剧场:前途无量 第9集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225111900 +0800" stop="20261225113400 +0800" channel="海峽衛視">
-    <title lang="zh">重播山海福建</title>
-    <desc lang="zh">海峽衛視 - 重播山海福建</desc>
+  <programme start="20261226111900 +0800" stop="20261226113400 +0800" channel="海峽衛視">
+    <title lang="zh">重播心中有片海</title>
+    <desc lang="zh">海峽衛視 - 重播心中有片海</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225113400 +0800" stop="20261225120000 +0800" channel="海峽衛視">
+  <programme start="20261226113400 +0800" stop="20261226120000 +0800" channel="海峽衛視">
     <title lang="zh">重播精品纪录片</title>
     <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225120000 +0800" stop="20261225123000 +0800" channel="海峽衛視">
+  <programme start="20261226120000 +0800" stop="20261226123000 +0800" channel="海峽衛視">
     <title lang="zh">海峡午报</title>
     <desc lang="zh">海峽衛視 - 海峡午报</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225123000 +0800" stop="20261225125400 +0800" channel="海峽衛視">
-    <title lang="zh">重播宝岛，报到！</title>
-    <desc lang="zh">海峽衛視 - 重播宝岛，报到！</desc>
+  <programme start="20261226123000 +0800" stop="20261226125400 +0800" channel="海峽衛視">
+    <title lang="zh">重播海峡拼经济</title>
+    <desc lang="zh">海峽衛視 - 重播海峡拼经济</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225125400 +0800" stop="20261225131200 +0800" channel="海峽衛視">
-    <title lang="zh">重播山海福建</title>
-    <desc lang="zh">海峽衛視 - 重播山海福建</desc>
+  <programme start="20261226125400 +0800" stop="20261226130900 +0800" channel="海峽衛視">
+    <title lang="zh">福建一百吃</title>
+    <desc lang="zh">海峽衛視 - 福建一百吃</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225131200 +0800" stop="20261225135500 +0800" channel="海峽衛視">
-    <title lang="zh">家庭剧场:仁心俱乐部 第17集</title>
-    <desc lang="zh">海峽衛視 - 家庭剧场:仁心俱乐部 第17集</desc>
+  <programme start="20261226130900 +0800" stop="20261226132700 +0800" channel="海峽衛視">
+    <title lang="zh">福建一百吃</title>
+    <desc lang="zh">海峽衛視 - 福建一百吃</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225135500 +0800" stop="20261225143800 +0800" channel="海峽衛視">
-    <title lang="zh">家庭剧场:仁心俱乐部 第18集</title>
-    <desc lang="zh">海峽衛視 - 家庭剧场:仁心俱乐部 第18集</desc>
+  <programme start="20261226132700 +0800" stop="20261226141000 +0800" channel="海峽衛視">
+    <title lang="zh">家庭剧场:仁心俱乐部 第20集</title>
+    <desc lang="zh">海峽衛視 - 家庭剧场:仁心俱乐部 第20集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225143800 +0800" stop="20261225152200 +0800" channel="海峽衛視">
-    <title lang="zh">家庭剧场:仁心俱乐部 第19集</title>
-    <desc lang="zh">海峽衛視 - 家庭剧场:仁心俱乐部 第19集</desc>
+  <programme start="20261226141000 +0800" stop="20261226145300 +0800" channel="海峽衛視">
+    <title lang="zh">家庭剧场:仁心俱乐部 第21集</title>
+    <desc lang="zh">海峽衛視 - 家庭剧场:仁心俱乐部 第21集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225152200 +0800" stop="20261225154700 +0800" channel="海峽衛視">
-    <title lang="zh">重播精品纪录片</title>
-    <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
+  <programme start="20261226145300 +0800" stop="20261226153800 +0800" channel="海峽衛視">
+    <title lang="zh">家庭剧场:仁心俱乐部 第22集</title>
+    <desc lang="zh">海峽衛視 - 家庭剧场:仁心俱乐部 第22集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225154700 +0800" stop="20261225155200 +0800" channel="海峽衛視">
+  <programme start="20261226153800 +0800" stop="20261226155300 +0800" channel="海峽衛視">
+    <title lang="zh">重播心中有片海</title>
+    <desc lang="zh">海峽衛視 - 重播心中有片海</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226155300 +0800" stop="20261226161700 +0800" channel="海峽衛視">
+    <title lang="zh">重播海峡拼经济</title>
+    <desc lang="zh">海峽衛視 - 重播海峡拼经济</desc>
+    <category lang="zh">綜合</category>
+  </programme>
+  <programme start="20261226161700 +0800" stop="20261226162400 +0800" channel="海峽衛視">
     <title lang="zh">重播早餐中国第一季</title>
     <desc lang="zh">海峽衛視 - 重播早餐中国第一季</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225155200 +0800" stop="20261225161600 +0800" channel="海峽衛視">
-    <title lang="zh">重播宝岛，报到！</title>
-    <desc lang="zh">海峽衛視 - 重播宝岛，报到！</desc>
+  <programme start="20261226162400 +0800" stop="20261226170700 +0800" channel="海峽衛視">
+    <title lang="zh">重播海峡剧场:老舅 第7集</title>
+    <desc lang="zh">海峽衛視 - 重播海峡剧场:老舅 第7集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225161600 +0800" stop="20261225163400 +0800" channel="海峽衛視">
-    <title lang="zh">重播山海福建</title>
-    <desc lang="zh">海峽衛視 - 重播山海福建</desc>
+  <programme start="20261226170700 +0800" stop="20261226175200 +0800" channel="海峽衛視">
+    <title lang="zh">重播海峡剧场:老舅 第8集</title>
+    <desc lang="zh">海峽衛視 - 重播海峡剧场:老舅 第8集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225163400 +0800" stop="20261225171700 +0800" channel="海峽衛視">
-    <title lang="zh">重播海峡剧场:老舅 第5集</title>
-    <desc lang="zh">海峽衛視 - 重播海峡剧场:老舅 第5集</desc>
+  <programme start="20261226175200 +0800" stop="20261226180000 +0800" channel="海峽衛視">
+    <title lang="zh">从7只到1.2万只-朱鹮保护的中国答卷</title>
+    <desc lang="zh">海峽衛視 - 从7只到1.2万只-朱鹮保护的中国答卷</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225171700 +0800" stop="20261225180000 +0800" channel="海峽衛視">
-    <title lang="zh">重播海峡剧场:老舅 第6集</title>
-    <desc lang="zh">海峽衛視 - 重播海峡剧场:老舅 第6集</desc>
+  <programme start="20261226180000 +0800" stop="20261226182500 +0800" channel="海峽衛視">
+    <title lang="zh">寻找日意格:1</title>
+    <desc lang="zh">海峽衛視 - 寻找日意格:1</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225180000 +0800" stop="20261225182500 +0800" channel="海峽衛視">
-    <title lang="zh">精品纪录片</title>
-    <desc lang="zh">海峽衛視 - 精品纪录片</desc>
+  <programme start="20261226182500 +0800" stop="20261226184300 +0800" channel="海峽衛視">
+    <title lang="zh">向海图强</title>
+    <desc lang="zh">海峽衛視 - 向海图强</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225182500 +0800" stop="20261225184300 +0800" channel="海峽衛視">
-    <title lang="zh">心中有片海</title>
-    <desc lang="zh">海峽衛視 - 心中有片海</desc>
+  <programme start="20261226184300 +0800" stop="20261226192700 +0800" channel="海峽衛視">
+    <title lang="zh">青春剧场:太平年 第6集</title>
+    <desc lang="zh">海峽衛視 - 青春剧场:太平年 第6集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225184300 +0800" stop="20261225192700 +0800" channel="海峽衛視">
-    <title lang="zh">青春剧场:太平年 第3集</title>
-    <desc lang="zh">海峽衛視 - 青春剧场:太平年 第3集</desc>
+  <programme start="20261226192700 +0800" stop="20261226201100 +0800" channel="海峽衛視">
+    <title lang="zh">青春剧场:太平年 第7集</title>
+    <desc lang="zh">海峽衛視 - 青春剧场:太平年 第7集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225192700 +0800" stop="20261225201100 +0800" channel="海峽衛視">
-    <title lang="zh">青春剧场:太平年 第4集</title>
-    <desc lang="zh">海峽衛視 - 青春剧场:太平年 第4集</desc>
+  <programme start="20261226201100 +0800" stop="20261226205500 +0800" channel="海峽衛視">
+    <title lang="zh">青春剧场:太平年 第8集</title>
+    <desc lang="zh">海峽衛視 - 青春剧场:太平年 第8集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225201100 +0800" stop="20261225205500 +0800" channel="海峽衛視">
-    <title lang="zh">青春剧场:太平年 第5集</title>
-    <desc lang="zh">海峽衛視 - 青春剧场:太平年 第5集</desc>
-    <category lang="zh">綜合</category>
-  </programme>
-  <programme start="20261225205500 +0800" stop="20261225210000 +0800" channel="海峽衛視">
+  <programme start="20261226205500 +0800" stop="20261226210000 +0800" channel="海峽衛視">
     <title lang="zh">早餐中国第一季</title>
     <desc lang="zh">海峽衛視 - 早餐中国第一季</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225210000 +0800" stop="20261225214200 +0800" channel="海峽衛視">
+  <programme start="20261226210000 +0800" stop="20261226214200 +0800" channel="海峽衛視">
     <title lang="zh">今日海峡</title>
     <desc lang="zh">海峽衛視 - 今日海峡</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225214200 +0800" stop="20261225220900 +0800" channel="海峽衛視">
-    <title lang="zh">海峡拼经济</title>
-    <desc lang="zh">海峽衛視 - 海峡拼经济</desc>
+  <programme start="20261226214200 +0800" stop="20261226222700 +0800" channel="海峽衛視">
+    <title lang="zh">自然公开课2</title>
+    <desc lang="zh">海峽衛視 - 自然公开课2</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225220900 +0800" stop="20261225225200 +0800" channel="海峽衛視">
-    <title lang="zh">海峡剧场:老舅 第7集</title>
-    <desc lang="zh">海峽衛視 - 海峡剧场:老舅 第7集</desc>
+  <programme start="20261226222700 +0800" stop="20261226231000 +0800" channel="海峽衛視">
+    <title lang="zh">海峡剧场:老舅 第9集</title>
+    <desc lang="zh">海峽衛視 - 海峡剧场:老舅 第9集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225225200 +0800" stop="20261225233500 +0800" channel="海峽衛視">
-    <title lang="zh">海峡剧场:老舅 第8集</title>
-    <desc lang="zh">海峽衛視 - 海峡剧场:老舅 第8集</desc>
+  <programme start="20261226231000 +0800" stop="20261226235400 +0800" channel="海峽衛視">
+    <title lang="zh">海峡剧场:老舅 第10集</title>
+    <desc lang="zh">海峽衛視 - 海峡剧场:老舅 第10集</desc>
     <category lang="zh">綜合</category>
   </programme>
-  <programme start="20261225233500 +0800" stop="20261225234000 +0800" channel="海峽衛視">
-    <title lang="zh">重播精品纪录片</title>
-    <desc lang="zh">海峽衛視 - 重播精品纪录片</desc>
+  <programme start="20261226235400 +0800" stop="20261226235900 +0800" channel="海峽衛視">
+    <title lang="zh">重播早餐中国第一季</title>
+    <desc lang="zh">海峽衛視 - 重播早餐中国第一季</desc>
     <category lang="zh">綜合</category>
   </programme>
 </tv>
