@@ -4,22 +4,6 @@
   <channel id="看看新聞直播">
     <display-name lang="zh">看看新聞直播</display-name>
   </channel>
-  <programme start="20261226100000 +0800" stop="20261226110000 +0800" channel="看看新聞直播">
-    <title lang="zh">原创申康科普直播间｜精准微创守护肺健康</title>
-    <desc lang="zh">原创申康科普直播间｜精准微创守护肺健康</desc>
-  </programme>
-  <programme start="20261226110000 +0800" stop="20261226133000 +0800" channel="看看新聞直播">
-    <title lang="zh">原创决战珠江！2026中国乒乓球俱乐部超级联赛总决赛火热开打</title>
-    <desc lang="zh">原创决战珠江！2026中国乒乓球俱乐部超级联赛总决赛火热开打</desc>
-  </programme>
-  <programme start="20261226133000 +0800" stop="20261226150000 +0800" channel="看看新聞直播">
-    <title lang="zh">原创侧耳有声·遇见图书馆 | 2026侧耳有声藏书楼收官场</title>
-    <desc lang="zh">原创侧耳有声·遇见图书馆 | 2026侧耳有声藏书楼收官场</desc>
-  </programme>
-  <programme start="20261226150000 +0800" stop="20261226170000 +0800" channel="看看新聞直播">
-    <title lang="zh">原创名医话养生｜掌握冬季护心诀窍 降温也能不“寒心”！</title>
-    <desc lang="zh">原创名医话养生｜掌握冬季护心诀窍 降温也能不“寒心”！</desc>
-  </programme>
   <programme start="20261227135000 +0800" stop="20261227150000 +0800" channel="看看新聞直播">
     <title lang="zh">原创申康科普直播间｜鼾声交响曲：睡眠里的健康暗号 打呼是不是病？一场关于好睡眠的对谈</title>
     <desc lang="zh">原创申康科普直播间｜鼾声交响曲：睡眠里的健康暗号 打呼是不是病？一场关于好睡眠的对谈</desc>
